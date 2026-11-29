@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**8,188 open right now · updated 2026-11-29.** The list below shows the 300 newest. Jobs come from
+**8,180 open right now · updated 2026-11-29.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -264,7 +264,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Intermountain Health** | [Advanced Practice Provider Adult Behavioral Health Inpatient](https://jobseveryhour.com/job/advanced-practice-provider-adult-behavioral-health-inpatient-intermountain-health/) | Good Samaritan Hospital | $68.59 - $87.64 an hour | 2026-11-25 |
 | **Yotta Energy** | [Principal Systems Engineer](https://jobseveryhour.com/job/principal-systems-engineer-yotta-energy/) | Austin, TX | — | 2026-11-25 |
 | **Alliant Energy** | [Senior Freight Solutions Consultant](https://jobseveryhour.com/job/senior-freight-solutions-consultant-alliant-energy/) | Fairfax, IA | $50K - $70K | 2026-11-25 |
-| **Sumo Logic** | [Principal Product Marketing Manager](https://jobseveryhour.com/job/principal-product-marketing-manager-sumo-logic/) | Remote US | $198K - $232K | 2026-11-24 |
 | **Recidiviz** | [Manager, Executive Operations](https://jobseveryhour.com/job/manager-executive-operations-recidiviz/) | New York, New York, United States, Oakland, California, United States, Remote | $112K | 2026-11-24 |
 | **Anthropic** | [Manager, Compliance & Regulatory Operations](https://jobseveryhour.com/job/manager-compliance-regulatory-operations-anthropic/) | San Francisco, CA / New York City, NY / Washington, DC | $270K - $345K | 2026-11-24 |
 | **Fal Ai** | [General Ledger Manager, Accounting](https://jobseveryhour.com/job/general-ledger-manager-accounting-fal-ai/) | Remote | — | 2026-11-24 |
@@ -310,6 +309,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **University of Massachusetts Medical School** | [Solutions Architect](https://jobseveryhour.com/job/solutions-architect-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
 | **University of Massachusetts Medical School** | [Data Architect](https://jobseveryhour.com/job/data-architect-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
 | **University of Massachusetts Medical School** | [Lead Disability Assistant - Remote Admin](https://jobseveryhour.com/job/lead-disability-assistant-remote-admin-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
+| **Graham Packaging** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-graham-packaging/) | UNAVAILABLE | — | 2026-11-24 |
 
 ## More
 
