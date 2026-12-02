@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,997 open right now · updated 2026-12-01.** The list below shows the 300 newest. Jobs come from
+**7,971 open right now · updated 2026-12-02.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,21 +10,223 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| **Osmo** | [Head of IT](https://jobseveryhour.com/job/head-of-it-osmo/) | Elizabeth, NJ | $124K - $170K | 2026-11-30 |
-| **Kodiak** | [Operations Specialist](https://jobseveryhour.com/job/operations-specialist-kodiak-2/) | Lancaster, TX | — | 2026-11-30 |
+| **Anthropic** | [Treasury, FX Risk Management](https://jobseveryhour.com/job/treasury-fx-risk-management-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $300K - $385K | 2026-12-01 |
+| **Scopely** | [MBA Product Leadership Rotational Program (2026-2027 Grads) - Live Games](https://jobseveryhour.com/job/mba-product-leadership-rotational-program-2026-2027-grads-li-scopely/) | ES - Barcelona, Spain | — | 2026-12-01 |
+| **Kodiak** | [DevOps Engineer - Infrastructure](https://jobseveryhour.com/job/devops-engineer-infrastructure-kodiak-2/) | Mountain View, CA | $160K - $180K | 2026-12-01 |
+| **Anthropic** | [Product Policy Manager, Product Risk](https://jobseveryhour.com/job/product-policy-manager-product-risk-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $245K - $285K | 2026-12-01 |
+| **Anthropic** | [Product Policy Manager, Access Programs](https://jobseveryhour.com/job/product-policy-manager-access-programs-anthropic/) | San Francisco, CA; Seattle, WA | $245K - $285K | 2026-12-01 |
+| **Anthropic** | [Product Manager, GTM Agents](https://jobseveryhour.com/job/product-manager-gtm-agents-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $305K - $385K | 2026-12-01 |
+| **Anthropic** | [Senior Director, Technical Accounting - Financial Instruments](https://jobseveryhour.com/job/senior-director-technical-accounting-financial-instruments-anthropic/) | San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC | $300K - $385K | 2026-12-01 |
+| **Anthropic** | [Community Engagement Manager, Data Centers (Ohio)](https://jobseveryhour.com/job/community-engagement-manager-data-centers-ohio-anthropic/) | Remote-Friendly (Travel Required), United States | $265K - $295K | 2026-12-01 |
+| **Volunteers of America Colorado** | [Janitor; Affordable Housing](https://jobseveryhour.com/job/janitor-affordable-housing-volunteers-of-america-colorado-2/) | Denver, CO, USA | $19 an hour | 2026-12-01 |
+| **Mammoth Brands** | [Creative Director (Harry’s)](https://jobseveryhour.com/job/creative-director-harry-s-mammoth-brands/) | New York, NY | $220K - $250K | 2026-12-01 |
+| **Archer** | [Senior Director, AI Research](https://jobseveryhour.com/job/senior-director-ai-research-archer/) | San Jose, California, United States | $273K - $410K | 2026-12-01 |
+| **Wayve** | [NPI Engineer](https://jobseveryhour.com/job/npi-engineer-wayve/) | Tokyo, Japan | — | 2026-12-01 |
+| **Anthropic** | [Content Marketing Manager, Enterprise](https://jobseveryhour.com/job/content-marketing-manager-enterprise-anthropic/) | San Francisco, CA / New York City, NY | $255K | 2026-12-01 |
+| **n8n** | [Senior Solutions Engineer, West Coast - Remote](https://jobseveryhour.com/job/senior-solutions-engineer-west-coast-remote-n8n/) | California, United States · Remote | $275K - $295K | 2026-12-01 |
+| **n8n** | [Senior Solutions Engineer, East Coast/Central - Remote](https://jobseveryhour.com/job/senior-solutions-engineer-east-coast-central-remote-n8n/) | Boston, Massachusetts, United States · Remote | $275K - $295K | 2026-12-01 |
+| **n8n** | [Head of Product Marketing (Remote Europe / East Coast US)](https://jobseveryhour.com/job/head-of-product-marketing-remote-europe-east-coast-us-n8n/) | Berlin, Germany | — | 2026-12-01 |
+| **Anthropic** | [Staff Forward Deployed Engineer, Life Sciences](https://jobseveryhour.com/job/staff-forward-deployed-engineer-life-sciences-anthropic/) | San Francisco, CA / New York City, NY | $320K - $405K | 2026-12-01 |
+| **Airbnb** | [Legal Intern, General Counsel](https://jobseveryhour.com/job/legal-intern-general-counsel-airbnb/) | United States | $48 an hour | 2026-12-01 |
+| **Anthropic** | [Partner Account Manager, DACH](https://jobseveryhour.com/job/partner-account-manager-dach-anthropic/) | Munich, Germany | €160K - €220K | 2026-12-01 |
+| **Anthropic** | [Google Cloud GTM Partnerships Lead](https://jobseveryhour.com/job/google-cloud-gtm-partnerships-lead-anthropic/) | Paris, France | €220K - €260K | 2026-12-01 |
+| **Anthropic** | [Enterprise Account Executive, Financial Services, CEE](https://jobseveryhour.com/job/enterprise-account-executive-financial-services-cee-anthropic/) | Munich, Germany | €265K - €310K | 2026-12-01 |
+| **Anthropic** | [Enterprise Account Executive, Pharma, Healthcare & Life Science](https://jobseveryhour.com/job/enterprise-account-executive-pharma-healthcare-life-science-anthropic/) | Munich, Germany | €265K - €310K | 2026-12-01 |
+| **Far.ai** | [Digital Content Specialist](https://jobseveryhour.com/job/digital-content-specialist-far-ai/) | Remote (International) | $90K - $150K | 2026-12-01 |
+| **Wayve** | [Hardware Architect](https://jobseveryhour.com/job/hardware-architect-wayve/) | Sunnyvale, California USA | $315K - $385K | 2026-12-01 |
+| **Anthropic** | [Strategy & Operations Lead, Marketplace and Tech Partnerships](https://jobseveryhour.com/job/strategy-operations-lead-marketplace-and-tech-partnerships-anthropic/) | San Francisco, CA / New York City, NY / Seattle, WA | $270K - $310K | 2026-12-01 |
+| **Anthropic** | [Partnership Strategy & Operations, Reseller Partnerships](https://jobseveryhour.com/job/partnership-strategy-operations-reseller-partnerships-anthropic/) | New York City, NY | $270K - $310K | 2026-12-01 |
+| **Anthropic** | [Customer Marketing Manager, Enterprise Tech](https://jobseveryhour.com/job/customer-marketing-manager-enterprise-tech-anthropic/) | San Francisco, CA / New York City, NY | $255K - $320K | 2026-12-01 |
+| **Wayve** | [Director of Security](https://jobseveryhour.com/job/director-of-security-wayve-2/) | Sunnyvale, California USA | $298K - $370K | 2026-12-01 |
+| **Osmo** | [Lab & Manufacturing IT Support Specialist](https://jobseveryhour.com/job/lab-manufacturing-it-support-specialist-osmo/) | Elizabeth, NJ | — | 2026-12-01 |
+| **Cresco Labs** | [Packaging Supervisor](https://jobseveryhour.com/job/packaging-supervisor-cresco-labs-2/) | Fall River, MA | $60K - $62K | 2026-12-01 |
+| **Gotion** | [HR Director](https://jobseveryhour.com/job/hr-director-gotion/) | Manteno, Illinois | $150K - $180K | 2026-12-01 |
+| **DensityAI** | [Office Manager](https://jobseveryhour.com/job/office-manager-densityai/) | Mountain View, CA | $95K - $115K | 2026-12-01 |
+| **n8n** | [Team Lead of FDE - US](https://jobseveryhour.com/job/team-lead-of-fde-us-n8n-2/) | Massachusetts, United States · Remote | — | 2026-12-01 |
+| **n8n** | [Head of Field & Partner Marketing (Remote Europe / East Coast)](https://jobseveryhour.com/job/head-of-field-partner-marketing-remote-europe-east-coast-n8n/) | Germany · Remote | — | 2026-12-01 |
+| **Anthropic** | [Community Engagement Manager, Data Centres (Australia)](https://jobseveryhour.com/job/community-engagement-manager-data-centres-australia-anthropic-2/) | Victoria, Australia / Remote-Friendly, Australia | — | 2026-12-01 |
+| **Samsara** | [Outbound Account Development Representative - BeNeLux](https://jobseveryhour.com/job/outbound-account-development-representative-benelux-samsara/) | Remote - Netherlands | — | 2026-12-01 |
+| **Wayve** | [Director of Security](https://jobseveryhour.com/job/director-of-security-wayve/) | London, United Kingdom | — | 2026-12-01 |
+| **Providence** | [RN Resident - Sacred Heart](https://jobseveryhour.com/job/rn-resident-sacred-heart-providence/) | Spokane, WA, United States | — | 2026-12-01 |
+| **Providence** | [RN Resident - Holy Family](https://jobseveryhour.com/job/rn-resident-holy-family-providence/) | Spokane, WA, United States | — | 2026-12-01 |
+| **Providence** | [RN Resident - St. Lukes](https://jobseveryhour.com/job/rn-resident-st-lukes-providence/) | Spokane, WA, United States | — | 2026-12-01 |
+| **Airbnb** | [Legal Intern, Tax](https://jobseveryhour.com/job/legal-intern-tax-airbnb/) | United States | $48 an hour | 2026-12-01 |
+| **Anthropic** | [Analyst Relations Lead, Enterprise Marketing](https://jobseveryhour.com/job/analyst-relations-lead-enterprise-marketing-anthropic/) | San Francisco, CA / New York City, NY | $400K | 2026-12-01 |
+| **Anthropic** | [Business Development Representative](https://jobseveryhour.com/job/business-development-representative-anthropic-2/) | Tokyo, Japan | — | 2026-11-30 |
+| **Volunteers of America Colorado** | [Food Service and Warehouse Floater](https://jobseveryhour.com/job/food-service-and-warehouse-floater-volunteers-of-america-colorado/) | Commerce City, CO, USA | $20 - $20 an hour | 2026-11-30 |
+| **Volunteers of America Colorado** | [Food Service and Dishwasher Floater](https://jobseveryhour.com/job/food-service-and-dishwasher-floater-volunteers-of-america-colorado/) | Commerce City, CO, USA | $20 - $20 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-5/) | Detroit, MI, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-2/) | Salt Lake City, UT, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-20/) | Seattle, WA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-21/) | Phoenix, AZ, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-23/) | Indianapolis, IN, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-25/) | Buffalo, NY, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-26/) | Milwaukee, WI, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-27/) | Cleveland, OH, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-3/) | BOSTON, MA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-4/) | Dallas, TX, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-6/) | Raleigh, NC, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-7/) | Norfolk, VA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-8/) | Minneapolis, MN, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-9/) | St. Louis, MO, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-10/) | Houston, TX, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-11/) | Baltimore, MD, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-12/) | New Orleans, LA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-13/) | KANSAS CITY, MO, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-14/) | Atalnta, GA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-15/) | Tampa, FL, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-17/) | Chicago, IL, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-18/) | San Antonio, TX, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-19/) | San Francisco, CA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-22/) | Pittsburgh, PA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-24/) | Des Moines, IA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-28/) | San Diego, MA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **Anthropic** | [New Hire Onboarding Operations Coordinator](https://jobseveryhour.com/job/onboarding-operations-coordinator-anthropic/) | San Francisco, CA / New York City, NY | $140K - $175K | 2026-11-30 |
+| **Parallel** | [Analytics Engineer](https://jobseveryhour.com/job/analytics-engineer-parallel/) | Palo Alto | $150K - $300K | 2026-12-01 |
+| **Astroscale** | [IT Operations & Delivery Lead (FTC - 12 months)](https://jobseveryhour.com/job/it-operations-delivery-lead-ftc-12-months-astroscale/) | Oxfordshire UK, Didcot, United Kingdom | £70K - £90K | 2026-12-01 |
+| **Cambridge Spark** | [IT Support Technician](https://jobseveryhour.com/job/it-support-technician-cambridge-spark/) | United Kingdom | — | 2026-12-01 |
+| **Flexcar** | [Risk Data Scientist](https://jobseveryhour.com/job/risk-data-scientist-flexcar-2/) | Downtown Boston, MA | $112K - $155K | 2026-12-01 |
+| **Guardian Life** | [Head of Data Governance Product](https://jobseveryhour.com/job/head-of-data-governance-product-guardian-life/) | New York; Holmdel | $155K - $255K | 2026-12-01 |
+| **Wells Fargo** | [Digital Product Management Senior Manager - EMM & Agent Orchestration](https://jobseveryhour.com/job/digital-product-management-senior-manager-emm-agent-orchestr-wells-fargo/) | SAN FRANCISCO, CA; IRVING, TX; CHARLOTTE, NC | $159K - $305K | 2026-12-01 |
+| **Wells Fargo** | [Vice President ( Lead Securities Python Quantitative Developer )](https://jobseveryhour.com/job/vice-president-lead-securities-python-quantitative-developer-wells-fargo/) | CHARLOTTE, NC | — | 2026-12-01 |
+| **AIR Control Concepts** | [General Manager](https://jobseveryhour.com/job/general-manager-air-control-concepts/) | Memphis, TN | $175K - $205K | 2026-12-01 |
+| **Naver U.Hub** | [HR Specialist](https://jobseveryhour.com/job/hr-specialist-naver-u-hub-2/) | El Segundo, CA | $65K - $76K | 2026-12-01 |
+| **Anthropic** | [IT Support Engineer](https://jobseveryhour.com/job/it-support-engineer-anthropic-5/) | Sydney, Australia | — | 2026-11-30 |
+| **Comfy Org** | [Head of Sales](https://jobseveryhour.com/job/head-of-sales-comfy-org/) | San Francisco | $300K - $400K | 2026-11-30 |
+| **Openart** | [Senior/Staff Software Engineer, Agent](https://jobseveryhour.com/job/senior-staff-software-engineer-agent-openart/) | San Carlos, California, USA | $300K - $600K | 2026-11-30 |
+| **Openart** | [Senior/Staff Software Engineer, Enterprise AI Platform](https://jobseveryhour.com/job/senior-staff-software-engineer-enterprise-ai-platform-openart/) | San Carlos, California, USA | — | 2026-11-30 |
+| **Archer** | [Senior Engineer, Interiors](https://jobseveryhour.com/job/senior-engineer-interiors-archer/) | San Jose, California, United States | $127K - $158K | 2026-11-30 |
+| **Anthropic** | [Engineering Manager, Engineering Trust](https://jobseveryhour.com/job/engineering-manager-engineering-trust-anthropic/) | San Francisco, CA / New York City, NY | $405K - $485K | 2026-11-30 |
+| **American Institutes for Research** | [Senior Researcher, Evidence Synthesis & Meta-Analysis](https://jobseveryhour.com/job/senior-researcher-evidence-synthesis-meta-analysis-american-institutes-for-research/) | US-Remote | $120K - $150K | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-25/) | Stroudsburg, Pennsylvania, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-21/) | Edinburg, Texas, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Periodontist Opening](https://jobseveryhour.com/job/periodontist-opening-specialty1-partners-5/) | San Francisco, California, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Endodontist Opening](https://jobseveryhour.com/job/endodontist-opening-specialty1-partners-31/) | Lake Jackson, Texas, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-26/) | Las Cruces, New Mexico, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-30/) | Defiance, Ohio, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-31/) | Asheboro, North Carolina, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Periodontist Opening](https://jobseveryhour.com/job/periodontist-opening-specialty1-partners-6/) | Watertown, New York, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-27/) | Watertown, New York, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-24/) | Stamford, Connecticut, United States | — | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-29/) | Blacksburg, Virginia, United States | — | 2026-11-30 |
+| **Wayve** | [Machine Learning Engineer](https://jobseveryhour.com/job/machine-learning-engineer-wayve/) | Vancouver, Canada | CA$255K - CA$320K | 2026-11-30 |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-22/) | Springfield, Missouri, United States | — | 2026-11-30 |
+| **Ennoble Care** | [Hospice Chaplain (Philadelphia, PA)](https://jobseveryhour.com/job/hospice-chaplain-philadelphia-pa-ennoble-care/) | Philadelphia, PA | $52K | 2026-11-30 |
+| **n8n** | [Digital Programs and Webinar Manager](https://jobseveryhour.com/job/digital-programs-and-webinar-manager-n8n/) | Germany · Remote | — | 2026-11-30 |
+| **Cresco Labs** | [Director of Design & Creative Services](https://jobseveryhour.com/job/director-of-design-creative-services-cresco-labs-2/) | Chicago, IL | $140K - $150K | 2026-11-30 |
+| **Parallel** | [Help Desk Admin](https://jobseveryhour.com/job/help-desk-admin-parallel/) | New York, New York | $120K - $170K | 2026-11-30 |
+| **n8n** | [Integrated Campaigns Manager](https://jobseveryhour.com/job/integrated-campaigns-manager-n8n/) | Germany · Remote | — | 2026-11-30 |
+| **n8n** | [Enterprise Content Marketing Manager (Remote Europe)](https://jobseveryhour.com/job/enterprise-content-marketing-manager-remote-europe-n8n/) | Germany · Remote | — | 2026-11-30 |
+| **Siepe** | [FP&A Senior Analyst](https://jobseveryhour.com/job/fp-a-senior-analyst-siepe/) | Dallas, TX | — | 2026-11-30 |
+| **Osmo** | [Senior Sensory Scientist](https://jobseveryhour.com/job/senior-sensory-scientist-osmo/) | Elizabeth, NJ | $115K - $150K | 2026-11-30 |
+| **n8n** | [Partner Delivery Manager, Remote, Europe](https://jobseveryhour.com/job/partner-delivery-manager-remote-europe-n8n/) | Germany · Remote | — | 2026-11-30 |
+| **Batoncorporation** | [Staff Data Scientist, Marketing Science ($400k - $500k salary + bonus)](https://jobseveryhour.com/job/staff-data-scientist-marketing-science-400k-500k-salary-bonu-batoncorporation/) | New York | $400K - $500K | 2026-11-30 |
+| **Osmo** | [Head of IT & Security](https://jobseveryhour.com/job/head-of-it-osmo/) | Elizabeth, NJ | — | 2026-11-30 |
+| **Kernel** | [Sales Manager](https://jobseveryhour.com/job/sales-manager-kernel/) | London | £180K - £210K | 2026-11-30 |
+| **Cresco Labs** | [Packaging Supervisor](https://jobseveryhour.com/job/packaging-supervisor-cresco-labs/) | Uxbridge, MA | $60K - $62K | 2026-11-30 |
+| **Cresco Labs** | [Processing Agent](https://jobseveryhour.com/job/processing-agent-cresco-labs-5/) | Uxbridge, MA | $20 an hour | 2026-11-30 |
 | **Anthropic** | [GTM Strategy and Operations, EMEA](https://jobseveryhour.com/job/gtm-strategy-and-operations-emea-anthropic/) | London, UK | £170K - £195K | 2026-11-30 |
 | **Sumo Logic** | [Principal Product Manager](https://jobseveryhour.com/job/principal-product-manager-sumo-logic-4/) | Remote USA | $185K - $217K | 2026-11-30 |
+| **Ennoble Care** | [$3000 Sign on Bonus - Nurse Practitioner/Physician Assistant (Philadelphia County)](https://jobseveryhour.com/job/3000-sign-on-bonus-nurse-practitioner-physician-assistant-ph-ennoble-care-3/) | Philadelphia, PA | $150K | 2026-11-30 |
+| **Cresco Labs** | [Packaging Agent - 2nd Shift](https://jobseveryhour.com/job/packaging-agent-2nd-shift-cresco-labs-5/) | Brookville, PA | $17 an hour | 2026-11-30 |
 | **Monzo** | [Senior Director, Commercial Operations](https://jobseveryhour.com/job/senior-director-commercial-operations-monzo/) | London | — | 2026-11-30 |
 | **n8n** | [GTM Engineer](https://jobseveryhour.com/job/gtm-engineer-n8n/) | Germany · Remote | — | 2026-11-30 |
 | **n8n** | [Low-touch Customer Success Manager (Remote - EMEA)](https://jobseveryhour.com/job/low-touch-customer-success-manager-remote-emea-n8n/) | Germany · Remote | — | 2026-11-30 |
+| **University of Massachusetts Medical School** | [Research Coordinator I](https://jobseveryhour.com/job/research-coordinator-i-university-of-massachusetts-medical-school/) | Shrewsbury, MA, US | — | 2026-11-30 |
 | **Hud** | [Research Engineer, Simulation](https://jobseveryhour.com/job/research-engineer-simulation-hud/) | San Francisco | $135K - $230K | 2026-11-30 |
 | **Periodic Labs** | [Controls Engineer](https://jobseveryhour.com/job/controls-engineer-periodic-labs/) | Menlo Park, CA | $150K - $200K | 2026-11-30 |
+| **University of Arkansas System** | [RN - Adult ICU, Med/Surg, Oncology - PRN](https://jobseveryhour.com/job/rn-adult-icu-med-surg-oncology-prn-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Adjunct Instructor - Sociology Pool](https://jobseveryhour.com/job/adjunct-instructor-sociology-pool-university-of-arkansas-system/) | North Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [RN - Adult ICU, Med/Surg, Oncology - PRN](https://jobseveryhour.com/job/rn-adult-icu-med-surg-oncology-prn-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Events Manager - Garvan Woodland Gardens](https://jobseveryhour.com/job/events-manager-garvan-woodland-gardens-university-of-arkansas-system/) | Hot Springs | $44K | 2026-11-30 |
+| **University of Arkansas System** | [Cardiovascular Technologist - Cardiac Cath Lab](https://jobseveryhour.com/job/cardiovascular-technologist-cardiac-cath-lab-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Cardiovascular Technologist - Cardiac Cath Lab](https://jobseveryhour.com/job/cardiovascular-technologist-cardiac-cath-lab-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [RN - GI Clinic](https://jobseveryhour.com/job/rn-gi-clinic-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Clinical Services Manager - UAMS Health Benton/Bryant](https://jobseveryhour.com/job/clinical-services-manager-university-of-arkansas-system/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Instructor/Assistant Professor - Clinical Services Librarian](https://jobseveryhour.com/job/instructor-asstant-professor-clinical-services-librarian-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Clinical Services Manager - UAMS Health Benton/Bryant](https://jobseveryhour.com/job/clinical-services-manager-university-of-arkansas-for-medical-sciences/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-30 |
+| **University of Arkansas System** | [Instructor/Assistant Professor - Clinical Services Librarian](https://jobseveryhour.com/job/instructor-asstant-professor-clinical-services-librarian-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Adjunct Faculty - Psychology](https://jobseveryhour.com/job/adjunct-faculty-psychology-university-of-arkansas-system/) | North Little Rock | — | 2026-11-30 |
+| **DUAL North America** | [Associate Director](https://jobseveryhour.com/job/associate-director-dual-north-america-4/) | London, United Kingdom | — | 2026-11-30 |
+| **Merck (MSD)** | [ServiceNow Senior Developer, Manager](https://jobseveryhour.com/job/servicenow-senior-developer-manager-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-30 |
+| **Merck (MSD)** | [Spclst , Cloud Engineering](https://jobseveryhour.com/job/spclst-cloud-engineering-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-30 |
+| **Merck (MSD)** | [Spclst , Infrastructure Engineering](https://jobseveryhour.com/job/spclst-infrastructure-engineering-merck-msd-6/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-30 |
+| **Merck (MSD)** | [Spclst , Software Engineering](https://jobseveryhour.com/job/spclst-software-engineering-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-30 |
+| **Centene** | [Marketing Undergraduate Summer Intern](https://jobseveryhour.com/job/marketing-analytics-undergraduate-summer-intern-centene/) | Remote-IL | $18 - $26 an hour | 2026-11-30 |
 | **ICF** | [Internal Audit Manager](https://jobseveryhour.com/job/internal-audit-manager-icf/) | Nationwide Remote Office (US99) | $108K - $184K | 2026-11-30 |
 | **Organon** | [Trade Compliance Specialist, EMEA](https://jobseveryhour.com/job/trade-compliance-specialist-emea-organon/) | NLD - Amsterdam; ESP - Madrid - Madrid; BEL - Brussels | — | 2026-11-30 |
 | **Organon** | [Medical Science Laison - Neurology & Derma Line - KSA](https://jobseveryhour.com/job/medical-science-laison-neurology-derma-line-ksa-organon/) | SAU - Riyadh - Riyadh | — | 2026-11-30 |
 | **Organon** | [Sr. Pharmaceutical Info Specialist](https://jobseveryhour.com/job/sr-pharmaceutical-info-specialist-organon-2/) | CHN - Chengdu | — | 2026-11-30 |
 | **Intermountain Health** | [Advanced Practice Provider Neonatology](https://jobseveryhour.com/job/advanced-practice-provider-neonatology-intermountain-health/) | Intermountain Health Utah Valley Hospital | $68.42 - $87.42 an hour | 2026-11-30 |
+| **Boeing** | [Senior Seat Structures Engineer (m/f/d)](https://jobseveryhour.com/job/senior-seat-structures-engineer-m-f-d-boeing/) | DEU - Hamburg, Germany | — | 2026-11-30 |
+| **Boeing** | [Supply Chain Specialist (Supply Chain Management)](https://jobseveryhour.com/job/supply-chain-specialist-supply-chain-management-boeing-2/) | ARE - Abu Dhabi, United Arab Emirates | — | 2026-11-30 |
+| **Boeing** | [Plans and Schedules P&S - Maintenance Controller (Acft Maint Control)](https://jobseveryhour.com/job/plans-and-schedules-p-s-maintenance-controller-acft-maint-co-boeing/) | QAT - Al Udeid AB, Qatar | — | 2026-11-30 |
+| **University of Arkansas System** | [Licensed Social Worker - UAMS Health Benton/Bryant](https://jobseveryhour.com/job/licensed-social-worker-uams-health-benton-bryant-university-of-arkansas-system/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-30 |
+| **University of Arkansas System** | [Telemedic](https://jobseveryhour.com/job/telemedic-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Procurement Coordinator](https://jobseveryhour.com/job/procurement-coordinator-university-of-arkansas-system/) | Fayetteville, AR | $56K | 2026-11-30 |
+| **University of Arkansas System** | [Assistant Clinical Services Manager - Endoscopy Lab](https://jobseveryhour.com/job/assistant-clinical-services-manager-endoscopy-lab-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Instrument Technician I - Freeway Medical Center](https://jobseveryhour.com/job/instrument-technician-i-freeway-medical-center-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Sports Nutrition Fellow](https://jobseveryhour.com/job/sports-nutrition-fellow-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-30 |
+| **University of Arkansas System** | [Community Health Worker II -ACWIH (Carroll County)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-carroll-county-university-of-arkansas-system/) | UAMS | $50K | 2026-11-30 |
+| **University of Arkansas System** | [Community Health Worker II -ACWIH (Hot Spring County)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-hot-spring-county-university-of-arkansas-system/) | UAMS | $50K | 2026-11-30 |
+| **University of Arkansas System** | [Community Health Worker II -ACWIH (Perry CO.)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-perry-co-university-of-arkansas-system/) | UAMS | — | 2026-11-30 |
+| **University of Arkansas System** | [Community Health Worker II -ACWIH (Phillips CO.)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-phillips-co-university-of-arkansas-system/) | UAMS | $50K | 2026-11-30 |
+| **University of Arkansas System** | [Administrative Assistant](https://jobseveryhour.com/job/administrative-assistant-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Poultry Farm Animal Care Technologist](https://jobseveryhour.com/job/poultry-farm-animal-care-technologist-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-30 |
+| **University of Arkansas System** | [Accounts Payable Specialist](https://jobseveryhour.com/job/accounts-payable-specialist-university-of-arkansas-system/) | Fayetteville, AR | $57K | 2026-11-30 |
+| **University of Arkansas System** | [Senior Research Associate](https://jobseveryhour.com/job/senior-research-associate-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-30 |
+| **University of Arkansas System** | [Postdoctoral Fellow in Physics](https://jobseveryhour.com/job/postdoctoral-fellow-in-physics-university-of-arkansas-system/) | Fayetteville, AR | $46K | 2026-11-30 |
+| **University of Arkansas System** | [Institutional Assistant](https://jobseveryhour.com/job/institutional-assistant-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Skilled Trades Helper](https://jobseveryhour.com/job/skilled-trades-helper-university-of-arkansas-system/) | North Little Rock | $31K | 2026-11-30 |
+| **University of Arkansas System** | [Budget Director](https://jobseveryhour.com/job/budget-director-university-of-arkansas-system/) | University of Arkansas at Pine Bluff | $69K - $74K | 2026-11-30 |
+| **University of Arkansas System** | [Counseling Program Coordinator - Associate Professor - 12 MONTH](https://jobseveryhour.com/job/counseling-program-coordinator-associate-professor-12-month-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Director of Student Pathways](https://jobseveryhour.com/job/director-of-student-pathways-university-of-arkansas-system/) | University of Arkansas Community College at Batesville; Batesville | $50K - $54K | 2026-11-30 |
+| **University of Arkansas System** | [Adjunct/Part-time Lecturer (Multiple Positions)](https://jobseveryhour.com/job/adjunct-part-time-lecturer-multiple-positions-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Adjunct Faculty Math](https://jobseveryhour.com/job/adjunct-faculty-math-university-of-arkansas-system/) | — | — | 2026-11-30 |
+| **University of Arkansas System** | [RN - GI Clinic](https://jobseveryhour.com/job/rn-gi-clinic-university-of-arkansas-system-2/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Medical Assistant - SUSL - ENT](https://jobseveryhour.com/job/medical-assistant-susl-ent-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Associate Telecom Systems Administrator](https://jobseveryhour.com/job/associate-telecom-systems-administrator-university-of-arkansas-system/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas System** | [Administrative Specialist II - Registrar](https://jobseveryhour.com/job/administrative-specialist-ii-registrar-university-of-arkansas-system/) | Morrilton; University of Arkansas Community College at Morrilton | $27K - $30K | 2026-11-30 |
+| **Genus** | [Reproduction Management Specialist (South and South West England)](https://jobseveryhour.com/job/reproduction-management-specialist-south-and-south-west-engl-genus/) | South and South West England, UK | £30K | 2026-11-30 |
+| **Organon** | [Regional Biosimilar Account Director - Great Lakes Region (MI, Greater Chicago, IL area)](https://jobseveryhour.com/job/regional-biosimilar-account-director-great-lakes-region-mi-g-organon/) | USA - Pennsylvania - Plymouth Meeting; USA - Michigan - Detroit; USA - Michigan - Grand Rapids | $138K - $235K | 2026-11-30 |
+| **Organon** | [Associate Director Financial Planning & Analysis](https://jobseveryhour.com/job/associate-director-financial-planning-analysis-organon/) | NLD - Amsterdam; CHE - Lucerne - Weystrasse; PRT - Lisbon - Lisbon | — | 2026-11-30 |
+| **ICF** | [Facilities Operations Specialist](https://jobseveryhour.com/job/facilities-operations-specialist-icf/) | Reston, VA | $61K - $104K | 2026-11-30 |
+| **ICF** | [Senior Integration Engineer](https://jobseveryhour.com/job/senior-integration-engineer-icf/) | Reston, VA | $131K - $222K | 2026-11-30 |
+| **ICF** | [ServiceNow Test Engineer](https://jobseveryhour.com/job/servicenow-test-engineer-icf/) | Reston, VA | $67K - $115K | 2026-11-30 |
+| **ICF** | [AI Delivery Lead – Scrum Master & Business Analyst - Remote](https://jobseveryhour.com/job/ai-delivery-lead-scrum-master-business-analyst-remote-icf/) | Reston, VA | $81K - $139K | 2026-11-30 |
+| **ICF** | [RISE Applicant Specialist - Disaster Management - Los Angeles, California](https://jobseveryhour.com/job/rise-applicant-specialist-disaster-management-los-angeles-ca-icf/) | Sacramento, CA | $46K - $78K | 2026-11-30 |
+| **ICF** | [Senior Data Scientist](https://jobseveryhour.com/job/senior-data-scientist-icf-2/) | Bethesda, MD | $131K - $223K | 2026-11-30 |
+| **Wellbe Senior Medical** | [Nurse Practitioner - Evans City PA](https://jobseveryhour.com/job/nurse-practitioner-evans-city-pa-wellbe-senior-medical/) | Evans City, PA, US | $105K - $167K | 2026-11-30 |
+| **Northeastern University** | [Part Time Lecturer - Regulatory Affairs (Online)](https://jobseveryhour.com/job/part-time-lecturer-regulatory-affairs-online-northeastern-university/) | Boston, MA (Main Campus) | — | 2026-11-30 |
+| **Northeastern University** | [Part Time Lecturer - Applied Logistics (Boston)](https://jobseveryhour.com/job/part-time-lecturer-applied-logistics-boston-northeastern-university/) | Boston, MA (Main Campus) | — | 2026-11-30 |
+| **(Cts) Crown Texas** | [Production Supervisor - Modular Buildings (2nd shift)](https://jobseveryhour.com/job/production-supervisor-modular-buildings-2nd-shift-cts-crown-texas/) | USA, TX, Dallas | — | 2026-11-30 |
+| **(Cts) Crown Texas** | [Production Supervisor - Modular Buildings (2nd shift)](https://jobseveryhour.com/job/production-supervisor-modular-buildings-2nd-shift-cts-crown-texas-2/) | USA, TX, Dallas | — | 2026-11-30 |
+| **Rochester Regional Health** | [Physician - Obstetrics & Gynecology](https://jobseveryhour.com/job/physician-obstetrics-gynecology-rochester-regional-health/) | Women's Care Center - Alexander Park | $300K - $350K | 2026-11-30 |
+| **Vanguard** | [Cloud Security Engineer, Specialist](https://jobseveryhour.com/job/cloud-security-engineer-specialist-vanguard-2/) | Malvern, PA | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Licensed Social Worker - UAMS Health Benton/Bryant](https://jobseveryhour.com/job/licensed-social-worker-uams-health-benton-bryant-university-of-arkansas-for-medical-sciences/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Telemedic](https://jobseveryhour.com/job/telemedic-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Assistant Clinical Services Manager - Endoscopy Lab](https://jobseveryhour.com/job/assistant-clinical-services-manager-endoscopy-lab-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Instrument Technician I - Freeway Medical Center](https://jobseveryhour.com/job/instrument-technician-i-freeway-medical-center-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Community Health Worker II -ACWIH (Carroll County)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-carroll-county-university-of-arkansas-for-medical-sciences/) | UAMS | $50K | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Community Health Worker II -ACWIH (Hot Spring County)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-hot-spring-county-university-of-arkansas-for-medical-sciences/) | UAMS | $50K | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Community Health Worker II -ACWIH (Perry CO.)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-perry-co-university-of-arkansas-for-medical-sciences/) | UAMS | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Community Health Worker II -ACWIH (Phillips CO.)](https://jobseveryhour.com/job/community-health-worker-ii-acwih-phillips-co-university-of-arkansas-for-medical-sciences/) | UAMS | $50K | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Medical Assistant - SUSL - ENT](https://jobseveryhour.com/job/medical-assistant-susl-ent-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **University of Arkansas for Medical Sciences** | [Associate Telecom Systems Administrator](https://jobseveryhour.com/job/associate-telecom-systems-administrator-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-30 |
+| **Centene** | [IT Data Analyst II](https://jobseveryhour.com/job/it-data-analyst-ii-centene/) | Remote-FL | $64K - $115K | 2026-11-30 |
+| **Centene** | [Customer Service Advocate II - Outbound](https://jobseveryhour.com/job/customer-service-advocate-ii-outbound-centene/) | Remote-TX | $17.84 - $28.02 an hour | 2026-11-30 |
+| **Centene** | [Manager, Value Based Payment Provider Engagement](https://jobseveryhour.com/job/manager-value-based-payment-provider-engagement-centene/) | Remote-NY | $88K - $158K | 2026-11-30 |
+| **Centene** | [Authorization Specialist II](https://jobseveryhour.com/job/authorization-specialist-ii-centene-2/) | Remote-NY | $17.84 - $28.02 an hour | 2026-11-30 |
+| **Centene** | [Supervisor, Workforce Management](https://jobseveryhour.com/job/supervisor-workforce-management-centene/) | Remote-MO | $75K - $135K | 2026-11-30 |
+| **Centene** | [Authorization Specialist I](https://jobseveryhour.com/job/authorization-specialist-i-centene/) | Remote-NY; Remote-FL; Remote-MO | $16.35 - $23.46 an hour | 2026-11-30 |
+| **Centene** | [Business Analyst II Hospital Provider Engagement](https://jobseveryhour.com/job/business-analyst-ii-hospital-provider-engagement-centene/) | Remote-FL | $56K - $101K | 2026-11-30 |
+| **Centene** | [Supervisor, Enrollment Operations](https://jobseveryhour.com/job/supervisor-enrollment-operations-centene/) | Remote-MO; Remote-TN; Remote-KS | $70K - $126K | 2026-11-30 |
+| **Centene** | [Project Manager III](https://jobseveryhour.com/job/project-manager-iii-centene/) | Remote-FL; Remote-MO; Remote-TX | $88K - $158K | 2026-11-30 |
+| **Guardian Life** | [Life Claims Specialist, FPRS (Hybrid)](https://jobseveryhour.com/job/life-claims-specialist-fprs-hybrid-guardian-life/) | Bethlehem, United States; Pittsfield | $43K | 2026-11-30 |
+| **Guardian Life** | [Product Owner, Purchase (Hybrid)](https://jobseveryhour.com/job/product-owner-purchase-hybrid-guardian-life/) | Boston, United States; Bethlehem; New York | $97K - $159K | 2026-11-30 |
+| **Revere Health** | [Data Analyst II](https://jobseveryhour.com/job/data-analyst-ii-revere-health/) | Provo, Utah, United States | $86K - $101K | 2026-11-30 |
 | **Latent** | [Senior People Operations Generalist](https://jobseveryhour.com/job/senior-people-operations-generalist-latent/) | San Francisco | $165K - $195K | 2026-11-29 |
+| **Merck (MSD)** | [Dir., Clinical Research-PK Head](https://jobseveryhour.com/job/dir-clinical-research-pk-head-merck-msd/) | CHN - Shanghai - Shanghai (Tower A) | — | 2026-11-29 |
 | **n8n** | [Group Product Manager - AI Experience](https://jobseveryhour.com/job/group-product-manager-ai-experience-n8n/) | Germany · Remote | €124K - €197K | 2026-11-27 |
 | **ABACUS** | [Disaster Recovery Engineer](https://jobseveryhour.com/job/disaster-recovery-engineer-abacus/) | Chennai, Tamil Nadu, India | — | 2026-11-27 |
 | **Wayve** | [Software Engineer, Simulation](https://jobseveryhour.com/job/software-engineer-simulation-wayve-3/) | Sunnyvale, California USA | $209K - $310K | 2026-11-27 |
@@ -34,15 +236,33 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Organon** | [Utility Engineer (Civiel)](https://jobseveryhour.com/job/utility-engineer-organon/) | NLD - Oss - Molenstraat; NLD - Oss - Vollenhovermeer | — | 2026-11-27 |
 | **Organon** | [Utility Engineer (Fire, safety & security)](https://jobseveryhour.com/job/utility-engineer-organon-2/) | NLD - Oss - Molenstraat; NLD - Oss - Vollenhovermeer | — | 2026-11-27 |
 | **Organon** | [Utility Engineer (Cooling & Compressed / WTB)](https://jobseveryhour.com/job/utility-engineer-organon-3/) | NLD - Oss - Molenstraat; NLD - Oss - Vollenhovermeer | — | 2026-11-27 |
+| **Merck (MSD)** | [Associate Director, External Manufacturing](https://jobseveryhour.com/job/associate-director-external-manufacturing-merck-msd/) | IND - Maharashtra - Mumbai (WeWork); IND - Andhra Pradesh - Vizag · Remote | — | 2026-11-27 |
+| **Merck (MSD)** | [Spclst, Market Access](https://jobseveryhour.com/job/spclst-market-access-merck-msd/) | KOR - Seoul - Seoul (Seoul Square) | — | 2026-11-27 |
+| **Merck (MSD)** | [Operador(a) de Qualidade - Prazo determinado - Turno Manhã](https://jobseveryhour.com/job/operador-a-de-qualidade-prazo-determinado-turno-manh-merck-msd/) | BRA - Santa Catarina - Joinville (Bairro Distrito Industrial) | — | 2026-11-27 |
+| **Merck (MSD)** | [Product Manager](https://jobseveryhour.com/job/product-manager-merck-msd-3/) | CZE - Central Bohemian - Prague (IT Riverview) | — | 2026-11-27 |
+| **Merck (MSD)** | [Clinical Research Associate](https://jobseveryhour.com/job/clinical-research-associate-merck-msd-2/) | GBR - London - London (Moorgate WeWork) · Remote | — | 2026-11-27 |
+| **Merck (MSD)** | [Director, SAP SCM EWM Lead](https://jobseveryhour.com/job/director-sap-scm-ewm-lead-merck-msd/) | IND - Telangana - Hyderabad | — | 2026-11-27 |
+| **Merck (MSD)** | [Pharm Ops Technical Lead (AD)](https://jobseveryhour.com/job/pharm-ops-technical-lead-ad-merck-msd/) | IRL - Tipperary - Ballydine | — | 2026-11-27 |
+| **Merck (MSD)** | [Senior Specialist Medical Affairs Oncolo](https://jobseveryhour.com/job/senior-specialist-medical-affairs-oncolo-merck-msd/) | BEL - Brussels - Brussels (Souverain) | — | 2026-11-27 |
+| **Merck (MSD)** | [Brand and Customer Manager - Oncology](https://jobseveryhour.com/job/brand-and-customer-manager-oncology-merck-msd/) | PRT - Lisbon - Paço de Arcos (Head) | — | 2026-11-27 |
+| **Merck (MSD)** | [Associate Director, Central delivery office - transformation](https://jobseveryhour.com/job/associate-director-central-delivery-office-transformation-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-27 |
+| **Merck (MSD)** | [Building Management Solution Specialist](https://jobseveryhour.com/job/building-management-solution-specialist-merck-msd/) | NLD - North Brabant - Boxmeer | — | 2026-11-27 |
+| **Merck (MSD)** | [Quality Digital Platforms Specialist](https://jobseveryhour.com/job/quality-digital-platforms-specialist-merck-msd/) | NLD - North Brabant - Boxmeer | — | 2026-11-27 |
+| **Merck (MSD)** | [Serialization & Packaging Automation Platform Specialist](https://jobseveryhour.com/job/serialization-packaging-automation-platform-specialist-merck-msd/) | NLD - North Brabant - Boxmeer | — | 2026-11-27 |
+| **Merck (MSD)** | [Financial Analyst Cost Accounting](https://jobseveryhour.com/job/financial-analyst-cost-accounting-merck-msd/) | NLD - North Holland - Haarlem | — | 2026-11-27 |
+| **Merck (MSD)** | [Senior Specialist , Data Science](https://jobseveryhour.com/job/senior-specialist-data-science-merck-msd/) | IND - Maharashtra - Pune (Wework) | — | 2026-11-27 |
+| **Merck (MSD)** | [Specialist, Software Engineering (FinOps)](https://jobseveryhour.com/job/specialist-software-engineering-finops-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-27 |
 | **Boeing Subsidiaries** | [Supplier Quality Specialist (Supplier Quality Systems)](https://jobseveryhour.com/job/supplier-quality-specialist-supplier-quality-systems-boeing-subsidiaries-2/) | CHE - Emmen, Switzerland | — | 2026-11-27 |
 | **ICF** | [2027 Summer Intern, Human Capital and Learning (Remote from DC, MD or VA)](https://jobseveryhour.com/job/2027-summer-intern-human-capital-and-learning-remote-from-dc-icf/) | Richmond, VA; Maryland Remote Office (MD99); DC Remote Office (DC99) | $35K - $59K | 2026-11-27 |
 | **athenahealth** | [Senior IAM Engineer - IdentityIQ](https://jobseveryhour.com/job/senior-iam-engineer-identityiq-athenahealth/) | Remote USA | $119K - $203K | 2026-11-27 |
 | **Animal Trust** | [Veterinary Surgeon](https://jobseveryhour.com/job/veterinary-surgeon-animal-trust-12/) | Glasgow, Glasgow City, United Kingdom | £72K | 2026-11-27 |
+| **Merck (MSD)** | [Sr. Spclst, Regional Medical Information](https://jobseveryhour.com/job/sr-spclst-regional-medical-information-merck-msd/) | COL - Cundinamarca - Bogotá (Colpatria); COL - Colombia - Colombia | — | 2026-11-27 |
+| **Merck (MSD)** | [GenAI Solution Architect](https://jobseveryhour.com/job/genai-solution-architect-merck-msd/) | CZE - Central Bohemian - Prague (Five) | — | 2026-11-27 |
+| **Merck (MSD)** | [Junior Data Scientist](https://jobseveryhour.com/job/junior-data-scientist-merck-msd/) | CZE - Central Bohemian - Prague (Five) | — | 2026-11-27 |
 | **Astroscale** | [Senior Mechanical Design Engineer](https://jobseveryhour.com/job/senior-mechanical-design-engineer-astroscale/) | Oxfordshire UK, Didcot, United Kingdom | £65K - £80K | 2026-11-27 |
-| **Astroscale** | [IT Operations & Delivery Lead (FTC - 12 months)](https://jobseveryhour.com/job/it-operations-delivery-lead-ftc-12-months-astroscale/) | Oxfordshire UK, Didcot, United Kingdom | £70K - £90K | 2026-11-27 |
 | **Bassett Healthcare Network** | [Nephrology Physician](https://jobseveryhour.com/job/nephrology-physician-bassett-healthcare-network/) | Cooperstown, New York, United States | $310K | 2026-11-27 |
 | **Pima County** | [Administrative Specialist I - Economic Development](https://jobseveryhour.com/job/administrative-specialist-i-economic-development-pima-county/) | Tucson, AZ | $21.76 - $25.56 an hour | 2026-11-27 |
-| **Change Grow Live** | [Social Worker](https://jobseveryhour.com/job/social-worker-change-grow-live/) | UNAVAILABLE | £38K - £46K | 2026-11-27 |
+| **Change Grow Live** | [Social Worker](https://jobseveryhour.com/job/social-worker-change-grow-live/) | — | £38K - £46K | 2026-11-27 |
 | **Organon** | [Sales Representative - Women's Health](https://jobseveryhour.com/job/sales-representative-women-s-health-organon/) | JPN - Tokyo - Tokyo | — | 2026-11-27 |
 | **Organon** | [Associate Principal Scientist, Regulatory CMC Japan](https://jobseveryhour.com/job/associate-principal-scientist-regulatory-cmc-japan-organon/) | JPN - Tokyo - Tokyo | — | 2026-11-27 |
 | **Organon** | [Pharmaceutical Information Specialist](https://jobseveryhour.com/job/pharmaceutical-information-specialist-organon-2/) | CHN - Chengdu | — | 2026-11-27 |
@@ -56,10 +276,29 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Wayve** | [Full-Stack Software Engineer](https://jobseveryhour.com/job/full-stack-software-engineer-wayve/) | London, United Kingdom | — | 2026-11-26 |
 | **Typesafe Ai** | [Founding Account Executive](https://jobseveryhour.com/job/founding-account-executive-typesafe-ai/) | San Francisco Office | $180K - $252K | 2026-11-26 |
 | **Ennoble Care** | [Behavioral Health Care Coordinator / Scheduler](https://jobseveryhour.com/job/behavioral-health-care-coordinator-scheduler-ennoble-care/) | Oklahoma City, OK | $18 an hour | 2026-11-25 |
-| **Northwest Permanente** | [Family Medicine Physician/Internal Medicine Physician](https://jobseveryhour.com/job/family-medicine-physician-internal-medicine-physician-northwest-permanente/) | UNAVAILABLE | $338K - $377K | 2026-11-26 |
-| **Northwest Permanente** | [Family Medicine Physician/Internal Medicine Physician](https://jobseveryhour.com/job/family-medicine-physician-internal-medicine-physician-northwest-permanente-2/) | UNAVAILABLE | $326K - $363K | 2026-11-26 |
+| **Northwest Permanente** | [Family Medicine Physician/Internal Medicine Physician](https://jobseveryhour.com/job/family-medicine-physician-internal-medicine-physician-northwest-permanente/) | — | $338K - $377K | 2026-11-26 |
+| **Northwest Permanente** | [Family Medicine Physician/Internal Medicine Physician](https://jobseveryhour.com/job/family-medicine-physician-internal-medicine-physician-northwest-permanente-2/) | — | $326K - $363K | 2026-11-26 |
 | **Organon** | [Supply Chain Operations Specialist](https://jobseveryhour.com/job/supply-chain-operations-specialist-remote-organon/) | GBR - London - London; GBR - Northumberland - Cramlington | — | 2026-11-26 |
 | **Trilon** | [Utility CAD Technician](https://jobseveryhour.com/job/utility-cad-technician-trilon/) | Glen Allen, Virginia | $26 - $32 an hour |  |
+| **Merck (MSD)** | [Business Unit Director, Poultry](https://jobseveryhour.com/job/business-unit-director-poultry-merck-msd/) | TWN - Taipei - Taipei City | — | 2026-11-26 |
+| **Merck (MSD)** | [Assoc. Tech, Operations (WDA)](https://jobseveryhour.com/job/assoc-tech-operations-wda-merck-msd/) | SGP - Singapore - Singapore (70 Tuas West Dr) | — | 2026-11-26 |
+| **Merck (MSD)** | [Sr. IEI Specialist, DB](https://jobseveryhour.com/job/sr-iei-specialist-db-merck-msd/) | CHN - Zhejiang - Hangzhou (Zhejiang Fo) | — | 2026-11-26 |
+| **Merck (MSD)** | [Maintenance and Reliability Engineer](https://jobseveryhour.com/job/maintenance-and-reliability-engineer-merck-msd/) | AUS - Queensland - Murarrie | — | 2026-11-26 |
+| **Merck (MSD)** | [Customer Success Specialist, Technology Dairy Solutions (Emilia Romagna)](https://jobseveryhour.com/job/customer-success-specialist-technology-dairy-solutions-emili-merck-msd/) | ITA - Lombardia - Milano Segrate (Palazzo) | €37K - €64K | 2026-11-26 |
+| **Merck (MSD)** | [Customer Success Specialist, Technology Dairy Solutions (Lombardia)](https://jobseveryhour.com/job/customer-success-specialist-technology-dairy-solutions-lomba-merck-msd/) | ITA - Lombardia - Milano Segrate (Palazzo) | €37K - €64K | 2026-11-26 |
+| **Merck (MSD)** | [Patent Paralegal](https://jobseveryhour.com/job/patent-paralegal-merck-msd/) | GBR - London - London (Moorgate WeWork) | — | 2026-11-26 |
+| **Merck (MSD)** | [Vaccine Customer Specialist](https://jobseveryhour.com/job/vaccine-customer-specialist-merck-msd/) | POL - Mazowieckie Wojewodztwo - Warsaw (Trade Center) | — | 2026-11-26 |
+| **Merck (MSD)** | [Senior System Engineer](https://jobseveryhour.com/job/senior-system-engineer-merck-msd/) | ISR - North Central District - Netanya; GBR - Cambridgeshire - Cambridge (ANTELLIQ) | — | 2026-11-26 |
+| **Merck (MSD)** | [Associate Specialist Data Science](https://jobseveryhour.com/job/associate-specialist-data-science-merck-msd/) | IND - Maharashtra - Pune (Wework); IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-26 |
+| **Merck (MSD)** | [Specialist - Brand Strategy Analytics (BSA)](https://jobseveryhour.com/job/specialist-brand-strategy-analytics-bsa-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg); IND - Maharashtra - Pune (Wework) | — | 2026-11-26 |
+| **Merck (MSD)** | [Associate Specialist, Accounting to Reporting (AtR) - Costa Rica](https://jobseveryhour.com/job/associate-specialist-accounting-to-reporting-atr-costa-rica-merck-msd/) | CRI - San Jose - San Jose (City Place) | — | 2026-11-26 |
+| **Merck (MSD)** | [Standards & Guardrails Product Manager (Associate Director)](https://jobseveryhour.com/job/standards-guardrails-product-manager-associate-director-merck-msd/) | CZE - Central Bohemian - Prague (IT Riverview) | — | 2026-11-26 |
+| **Merck (MSD)** | [Computational Biologist Project Manager](https://jobseveryhour.com/job/computational-biologist-project-manager-merck-msd/) | NLD - North Brabant - Boxmeer; CZE - Central Bohemian - Prague (Five) | — | 2026-11-26 |
+| **Merck (MSD)** | [PMO Manager, GBS Enterprise Services](https://jobseveryhour.com/job/pmo-manager-gbs-enterprise-services-merck-msd/) | CZE - Central Bohemian - Prague (Five) | — | 2026-11-26 |
+| **Merck (MSD)** | [Associate Director, Regional Scientific Content Lead](https://jobseveryhour.com/job/associate-director-regional-scientific-content-lead-merck-msd/) | BRA - Sao Paulo - Sao Paulo (Torre Z) | — | 2026-11-26 |
+| **Merck (MSD)** | [Senior Specialist, Market Research Transformation](https://jobseveryhour.com/job/senior-specialist-market-research-transformation-merck-msd/) | IND - Maharashtra - Pune (Wework) | — | 2026-11-26 |
+| **Merck (MSD)** | [Senior Specialist, Market Research](https://jobseveryhour.com/job/senior-specialist-market-research-merck-msd/) | IND - Telangana - Hyderabad (Hitec City Raidurg) | — | 2026-11-26 |
+| **Merck (MSD)** | [Site Operational Readiness Lead](https://jobseveryhour.com/job/site-operational-readiness-lead-merck-msd/) | IRL - Louth County - Dundalk | — | 2026-11-26 |
 | **Animal Trust** | [A&E / Inpatient Veterinary Surgeon](https://jobseveryhour.com/job/a-e-inpatient-veterinary-surgeon-animal-trust-4/) | Ellesmere Port, Cheshire, United Kingdom | — | 2026-11-26 |
 | **Northeastern University London** | [Postdoctoral Research Associate in Reliable Neuromorphic, Classical, and Quantum AI](https://jobseveryhour.com/job/postdoctoral-research-associate-in-reliable-neuromorphic-cla-northeastern-university-london/) | London, UK | £44K - £48K | 2026-11-26 |
 | **Astroscale** | [Technical Buyer](https://jobseveryhour.com/job/technical-buyer-astroscale/) | Oxfordshire UK, Didcot, United Kingdom | — | 2026-11-26 |
@@ -71,245 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **ABACUS** | [Senior Analyst, Enterprise Service Desk](https://jobseveryhour.com/job/senior-analyst-enterprise-service-desk-abacus/) | Frisco, Texas, United States | — | 2026-11-25 |
 | **Familia Dental & Vivid Smiles** | [General Dentist - Lubbock, Texas](https://jobseveryhour.com/job/general-dentist-lubbock-texas-familia-dental-vivid-smiles/) | Lubbock, TX, USA | $250K - $500K | 2026-11-25 |
 | **Familia Dental & Vivid Smiles** | [General Dentist - Midland, Texas](https://jobseveryhour.com/job/general-dentist-midland-texas-familia-dental-vivid-smiles/) | Midland, TX, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist Opportunity – Peoria, IL](https://jobseveryhour.com/job/general-dentist-opportunity-peoria-il-familia-dental-vivid-smiles/) | PEORIA, IL, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist Opportunity – Terre Haute, Indiana](https://jobseveryhour.com/job/general-dentist-opportunity-terre-haute-indiana-familia-dental-vivid-smiles/) | TERRE HAUTE, IN, USA | — | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – Abilene, Texas](https://jobseveryhour.com/job/general-dentist-abilene-texas-familia-dental-vivid-smiles/) | ABILENE, TX, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – Carlsbad, NM](https://jobseveryhour.com/job/general-dentist-carlsbad-nm-familia-dental-vivid-smiles/) | CARLSBAD, NM, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – Clovis, NM](https://jobseveryhour.com/job/general-dentist-clovis-nm-familia-dental-vivid-smiles/) | CLOVIS, NM, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – Hobbs, NM](https://jobseveryhour.com/job/general-dentist-hobbs-nm-familia-dental-vivid-smiles/) | HOBBS, NM, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – Odessa, Texas](https://jobseveryhour.com/job/general-dentist-odessa-texas-familia-dental-vivid-smiles/) | ODESSA, TX, USA | $250K - $500K | 2026-11-25 |
-| **Sumo Logic** | [Partner Marketing Program Manager](https://jobseveryhour.com/job/partner-marketing-program-manager-sumo-logic/) | Remote USA | $130K | 2026-11-25 |
-| **Parallel** | [Early Career Software Engineer, Developer Experience](https://jobseveryhour.com/job/early-career-software-engineer-developer-experience-parallel/) | San Francisco | $150K - $300K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – East St. Louis, IL, Clinical Autonomy & Career Growth](https://jobseveryhour.com/job/general-dentist-east-st-louis-il-clinical-autonomy-career-gr-familia-dental-vivid-smiles/) | East St Louis, IL, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist – Las Cruces, NM](https://jobseveryhour.com/job/general-dentist-las-cruces-nm-familia-dental-vivid-smiles/) | LAS CRUCES, NM, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist - Las Cruces, NM](https://jobseveryhour.com/job/general-dentist-las-cruces-nm-familia-dental-vivid-smiles-2/) | El Paso, TX, USA | $250K - $500K | 2026-11-25 |
-| **Familia Dental & Vivid Smiles** | [General Dentist Opportunity – Fort Wayne, IN](https://jobseveryhour.com/job/general-dentist-opportunity-fort-wayne-in-familia-dental-vivid-smiles/) | FT WAYNE, IN, USA | $250K - $500K | 2026-11-25 |
-| **Ennoble Care** | [Certified Home Health Aide (Hunterdon / Warren County, NJ)](https://jobseveryhour.com/job/certified-home-health-aide-hunterdon-warren-county-nj-ennoble-care/) | Hunterdon / Warren County, NJ | $19.50 an hour | 2026-11-25 |
-| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander-2/) | Chicago, IL, USA | $200K - $220K | 2026-11-25 |
-| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander-4/) | San Francisco, CA, USA | $200K - $220K | 2026-11-25 |
-| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander/) | Atlanta, GA, USA | $200K - $220K | 2026-11-25 |
-| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander-3/) | New York, NY, USA | $200K - $220K | 2026-11-25 |
-| **Dualentry** | [Account Executive](https://jobseveryhour.com/job/account-executive-dualentry-2/) | London, UK (Hybrid) | £60K - £80K | 2026-11-25 |
-| **Halter** | [Production Equipment Engineering Manager](https://jobseveryhour.com/job/production-equipment-engineering-manager-halter/) | Auckland | — | 2026-11-25 |
-| **Siepe** | [Business Development Lead - MSP](https://jobseveryhour.com/job/business-development-lead-msp-siepe/) | New York, NY | $144K - $170K | 2026-11-25 |
-| **Astera** | [Research Scientist — Computational Connectomics](https://jobseveryhour.com/job/research-scientist-computational-connectomics-astera/) | Emeryville HQ | $120K - $180K | 2026-11-25 |
-| **Anthropic** | [Area Lead, Data Center Security Operations (NORAM - North East)](https://jobseveryhour.com/job/area-lead-data-center-security-operations-noram-north-east-anthropic/) | New York City, NY | $270K - $290K | 2026-11-25 |
-| **The Segerdahl** | [Director of Maintenance](https://jobseveryhour.com/job/director-of-maintenance-the-segerdahl/) | Wheeling, IL, USA | — | 2026-11-25 |
-| **Parallel** | [Engineering Lead, DevEx](https://jobseveryhour.com/job/engineering-lead-devex-parallel/) | San Francisco | $150K - $300K | 2026-11-25 |
-| **Parallel** | [Engineering Lead, Core Infrastructure](https://jobseveryhour.com/job/engineering-lead-core-infrastructure-parallel/) | San Francisco | $150K - $300K | 2026-11-25 |
-| **Plasma** | [KYB Onboarding Analyst](https://jobseveryhour.com/job/senior-compliance-operations-analyst-kyb-plasma/) | London, United Kingdom | £40K - £55K | 2026-11-25 |
-| **Reflectionai** | [Senior Counsel, Government Contracts & Technology Transactions](https://jobseveryhour.com/job/senior-counsel-government-contracts-technology-transactions-reflectionai/) | New York, NY | — | 2026-11-25 |
-| **n8n** | [Enterprise Sales Leader, DACH](https://jobseveryhour.com/job/enterprise-sales-leader-dach-n8n-2/) | Germany · Remote | — | 2026-11-25 |
-| **n8n** | [Strategic Account Executive US West](https://jobseveryhour.com/job/strategic-account-executive-us-west-n8n/) | California, United States · Remote | — | 2026-11-25 |
-| **n8n** | [Strategic Account Executive US East](https://jobseveryhour.com/job/strategic-account-executive-us-east-n8n/) | New York, United States · Remote | — | 2026-11-25 |
-| **n8n** | [Strategic Account Executive Rest of Region](https://jobseveryhour.com/job/strategic-account-executive-rest-of-region-n8n/) | Spain · Remote | — | 2026-11-25 |
-| **n8n** | [Strategic Account Executive DACH](https://jobseveryhour.com/job/strategic-account-executive-dach-n8n/) | Germany · Remote | — | 2026-11-25 |
-| **Far.ai** | [Governance Lead (Frontier Safety)](https://jobseveryhour.com/job/governance-lead-frontier-safety-far-ai/) | Washington, DC | $200K - $275K | 2026-11-25 |
-| **Flamingo** | [Paid Social Video Editor](https://jobseveryhour.com/job/paid-social-video-editor-flamingo/) | Mexico, Colombia, El Salvador, Argentina | — | 2026-11-25 |
-| **Mammoth Brands** | [Paid Social Video Editor](https://jobseveryhour.com/job/paid-social-video-editor-mammoth-brands/) | Mexico, Colombia, El Salvador, Argentina | — | 2026-11-25 |
-| **Lume Deodorant** | [Paid Social Video Editor](https://jobseveryhour.com/job/paid-social-video-editor-lume-deodorant/) | Mexico, Colombia, El Salvador, Argentina | — | 2026-11-25 |
-| **Harry's** | [Paid Social Video Editor](https://jobseveryhour.com/job/paid-social-video-editor-harry-s/) | Mexico, Colombia, El Salvador, Argentina | — | 2026-11-25 |
-| **Reflectionai** | [Deployment Strategist, U.S. Government](https://jobseveryhour.com/job/deployment-strategist-u-s-government-reflectionai/) | Washington, D.C. | — | 2026-11-25 |
-| **Reflectionai** | [Account Executive, U.S. Government](https://jobseveryhour.com/job/account-executive-u-s-government-reflectionai/) | Washington, D.C. | — | 2026-11-25 |
-| **Wheely** | [Training & Service Quality Manager](https://jobseveryhour.com/job/training-service-quality-manager-wheely/) | New York, New York, United States | $90K - $110K | 2026-11-25 |
-| **Monzo** | [Staff Backend Engineer](https://jobseveryhour.com/job/staff-backend-engineer-monzo-3/) | London | — | 2026-11-25 |
-| **Monzo** | [Senior Backend Engineer](https://jobseveryhour.com/job/senior-backend-engineer-monzo-2/) | Cardiff, London or Remote (UK) | — | 2026-11-25 |
-| **n8n** | [Mid-Market Sales Leader EMEA (Remote)](https://jobseveryhour.com/job/mid-market-sales-leader-emea-remote-n8n/) | United Kingdom · Remote | — | 2026-11-25 |
-| **Appier** | [Technical Program Manager, AdCloud AI Bidding (Mandarin Speaking) – Tokyo, Japan](https://jobseveryhour.com/job/technical-program-manager-adcloud-ai-bidding-mandarin-speaki-appier/) | Tokyo, Japan | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Psychiatric Mental Health Nurse Practitioner (PMHNP) -Adult WRCH](https://jobseveryhour.com/job/psychiatric-mental-health-nurse-practitioner-pmhnp-adult-wrc-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Bursar's Office Operation Specialist II](https://jobseveryhour.com/job/bursar-s-office-operation-specialist-ii-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Education and Clinical Services Librarian](https://jobseveryhour.com/job/education-and-clinical-services-librarian-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Clinical Research Coordinator - Open Rank](https://jobseveryhour.com/job/clinical-research-coordinator-open-rank-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Research Coordinator - Open Rank](https://jobseveryhour.com/job/research-coordinator-open-rank-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Grant & Contract Specialist III](https://jobseveryhour.com/job/grant-contract-specialist-iii-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Psychiatric Mental Health Nurse Practitioner (PMHNP)](https://jobseveryhour.com/job/psychiatric-mental-health-nurse-practitioner-pmhnp-university-of-massachusetts-medical-school/) | Taunton, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Research Associate I](https://jobseveryhour.com/job/research-associate-i-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Grant & Contract Specialist III](https://jobseveryhour.com/job/grant-contract-specialist-iii-university-of-massachusetts-medical-school-2/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Clinical Research Coordinator II](https://jobseveryhour.com/job/clinical-research-coordinator-ii-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Clinical Research Coordinator III](https://jobseveryhour.com/job/clinical-research-coordinator-iii-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Executive Director Infrastructure Services](https://jobseveryhour.com/job/executive-director-infrastructure-services-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Senior Desktop Technician – Executive Support](https://jobseveryhour.com/job/senior-desktop-technician-executive-support-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Recovery Support Specialist, Per Diem](https://jobseveryhour.com/job/recovery-support-specialist-per-diem-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Recovery Support Specialist II](https://jobseveryhour.com/job/recovery-support-specialist-ii-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **University of Massachusetts Medical School** | [Recovery Support Specialist](https://jobseveryhour.com/job/recovery-support-specialist-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-25 |
-| **Anthropic** | [Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance](https://jobseveryhour.com/job/safeguards-enforcement-analyst-targeting-tracking-surveillan-anthropic/) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC | $245K - $285K | 2026-11-24 |
-| **Docker** | [Senior Principal Forward Deployed Engineer](https://jobseveryhour.com/job/senior-principal-forward-deployed-engineer-docker/) | United States · Remote | $219K - $352K | 2026-11-25 |
-| **Ennoble Care** | [RN Case Manager (Atlantic / Cape May County, NJ)](https://jobseveryhour.com/job/rn-case-manager-atlantic-cape-may-county-nj-ennoble-care/) | Atlantic / Cape May County, NJ | $85K | 2026-11-24 |
-| **Ennoble Care** | [Hospice Per Diem RN (Arlington County, VA)](https://jobseveryhour.com/job/hospice-per-diem-rn-arlington-county-va-ennoble-care/) | Arlington County, VA | — | 2026-11-24 |
-| **Ennoble Care** | [Hospice RN Case Manager (Loudoun / Fairfax County, VA)](https://jobseveryhour.com/job/hospice-rn-case-manager-loudoun-fairfax-county-va-ennoble-care/) | Loudoun / Fairfax County, VA | $90K | 2026-11-24 |
-| **Organon** | [Multi-Skilled Engineering Technician](https://jobseveryhour.com/job/packaging-support-technician-organon/) | GBR - Northumberland - Cramlington | — | 2026-11-25 |
-| **NCR Atleos** | [Guard Driver](https://jobseveryhour.com/job/gruard-driver-ncr-atleos/) | WARRINGTON, ENGLAND; MANCHESTER, GBR | — | 2026-11-25 |
-| **CrowdStrike** | [Incident Response Sr. Consultant (インシデントレスポンスシニアコンサルタント) (Remote)](https://jobseveryhour.com/job/incident-response-senior-consultant-remote-crowdstrike/) | Japan - Remote, Tokyo; Japan - Remote, Nagoya; Japan - Remote, Osaka | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Community Health Worker -ACWIH (Madison CO.)](https://jobseveryhour.com/job/community-health-worker-acwih-madison-co-university-of-arkansas-for-medical-sciences/) | UAMS | — | 2026-11-25 |
-| **University of Arkansas System** | [Interior Architecture and Design Department Head - 12 MONTH](https://jobseveryhour.com/job/department-head-12-month-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-25 |
-| **University of Arkansas System** | [Community Health Worker -ACWIH (Madison CO.)](https://jobseveryhour.com/job/community-health-worker-acwih-madison-co-university-of-arkansas-system/) | UAMS | — | 2026-11-25 |
-| **Calspan** | [Engineering Technician, DAS](https://jobseveryhour.com/job/engineering-technician-instrumentation-calspan/) | Buffalo, NY, US | — | 2026-11-25 |
-| **Calspan** | [Automotive Technician](https://jobseveryhour.com/job/automotive-technician-calspan/) | Buffalo, NY, US | — | 2026-11-25 |
-| **Wellbe Senior Medical** | [Social Worker - LISW - Youngstown, Ohio](https://jobseveryhour.com/job/licensed-independent-social-worker-wellbe-senior-medical/) | Youngstown, OH, US | $80K - $95K | 2026-11-25 |
-| **Insteel Industries** | [Material Handler - Laborer](https://jobseveryhour.com/job/material-handler-laborer-insteel-industries/) | Dayton, TX | — | 2026-11-25 |
-| **Cambridge Spark** | [Project Manager](https://jobseveryhour.com/job/project-manager-cambridge-spark/) | Remote | — | 2026-11-25 |
-| **Boeing Subsidiaries** | [F15QA Flight Line Avionics D-level Technician](https://jobseveryhour.com/job/f15qa-flight-line-avionics-d-level-technician-boeing-subsidiaries/) | QAT - Al Udeid AB, Qatar | — | 2026-11-25 |
-| **Boeing Subsidiaries** | [F15QA Flight Line Weapons D-level Technician](https://jobseveryhour.com/job/f15qa-flight-line-weapons-d-level-technician-boeing-subsidiaries/) | QAT - Al Udeid AB, Qatar | — | 2026-11-25 |
-| **Boeing Subsidiaries** | [F15QA Flight Line Electrical-Environmental E&E D-level Technician](https://jobseveryhour.com/job/f15qa-flight-line-electrical-environmental-e-e-d-level-techn-boeing-subsidiaries/) | QAT - Al Udeid AB, Qatar | — | 2026-11-25 |
-| **University of Arkansas System** | [Campus Victim Advocate](https://jobseveryhour.com/job/campus-victim-advocate-university-of-arkansas-system/) | Fayetteville, AR | $51K | 2026-11-25 |
-| **University of Arkansas System** | [Director of Workforce Development Programs](https://jobseveryhour.com/job/director-of-workforce-development-programs-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-25 |
-| **Universities of Wisconsin** | [Violence Prevention Specialist](https://jobseveryhour.com/job/violence-prevention-specialist-universities-of-wisconsin/) | La Crosse, WI | — | 2026-11-25 |
-| **Organon** | [Production Operator](https://jobseveryhour.com/job/production-operator-organon/) | GBR - Northumberland - Cramlington | — | 2026-11-25 |
-| **Organon** | [Medical Scientist liaison](https://jobseveryhour.com/job/medical-scientist-liaison-organon/) | CHN - Shanghai - Shanghai | — | 2026-11-25 |
-| **Organon** | [Senior Professional Sales Specialist 資深醫藥業務專員](https://jobseveryhour.com/job/senior-professional-sales-specialist-organon/) | TWN - Taipei | — | 2026-11-25 |
-| **Organon** | [Medical Science Liaison](https://jobseveryhour.com/job/medical-science-liaison-organon/) | CHN - Beijing - Beijing | — | 2026-11-25 |
-| **GDIT** | [Senior Project Coordinator](https://jobseveryhour.com/job/senior-project-coordinator-gdit/) | Any Location / Remote | $110K - $150K | 2026-11-25 |
-| **GDIT** | [Pega Developer](https://jobseveryhour.com/job/pega-developer-gdit/) | Any Location / Remote | $113K - $132K | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Assistant Manager, Patient Food Services](https://jobseveryhour.com/job/assistant-manager-patient-food-services-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Intermediate Clinical Billing Specialist](https://jobseveryhour.com/job/intermediate-clinical-billing-specialist-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Advanced Practice Provider - Cardiology Clinic (Fort Smith, AR)](https://jobseveryhour.com/job/advanced-practice-provider-cardiology-clinic-fort-smith-ar-university-of-arkansas-for-medical-sciences/) | UAMS; Fort Smith | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Speech Language Pathologist PRN - Inpatient Adults](https://jobseveryhour.com/job/speech-language-pathologist-prn-inpatient-adults-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Patient Care Technician - Emergency Department Night Shift (UAMS Health Benton/Bryant)](https://jobseveryhour.com/job/patient-care-technician-emergency-department-night-shift-uam-university-of-arkansas-for-medical-sciences/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-25 |
-| **NCR Atleos** | [Account Director - Global Accounts](https://jobseveryhour.com/job/account-director-global-accounts-ncr-atleos/) | ENGLAND/UK VIRTUAL, GBR | — | 2026-11-25 |
-| **ICF** | [Assistant Project Manager](https://jobseveryhour.com/job/assistant-project-manager-icf/) | Bethesda, MD | $99K - $168K | 2026-11-25 |
-| **ICF** | [Senior Data Scientist - Remote](https://jobseveryhour.com/job/senior-data-scientist-remote-icf/) | Reston, VA | $108K - $184K | 2026-11-25 |
-| **ICF** | [Senior Quantitative & Qualitative Researcher - Remote](https://jobseveryhour.com/job/senior-quantitative-qualitative-researcher-remote-icf/) | Reston, VA | $119K - $203K | 2026-11-25 |
-| **ICF** | [Senior Service Designer - Remote](https://jobseveryhour.com/job/senior-service-designer-remote-icf/) | Reston, VA | $99K - $168K | 2026-11-25 |
-| **ICF** | [Technical Accounting Manager (Hybrid-Reston, VA)](https://jobseveryhour.com/job/technical-accounting-manager-hybrid-reston-va-icf/) | Reston, VA | $119K - $202K | 2026-11-25 |
-| **ICF** | [Head Start Lead Program Specialist (Onsite/DC)](https://jobseveryhour.com/job/head-start-lead-program-specialist-onsite-dc-icf/) | Washington, DC | $74K - $125K | 2026-11-25 |
-| **Spectrum Healthcare Partners** | [Radiologist - Diagnostic in MidCoast Maine](https://jobseveryhour.com/job/radiologist-diagnostic-in-midcoast-maine-spectrum-healthcare-partners/) | Damariscotta, ME | $550K - $600K | 2026-11-25 |
-| **Te Roopu Taurima** | [Disability Support Team Lead, Kaitaataki Rangiora & Sockburn](https://jobseveryhour.com/job/disability-support-team-lead-kaitaataki-rangiora-sockburn-te-roopu-taurima/) | Christchurch, Sockburn, New Zealand | $78K | 2026-11-25 |
-| **Levi Strauss & Co.** | [Lead Analyst](https://jobseveryhour.com/job/lead-analyst-levi-strauss-co/) | Remote - USA | $92K - $123K | 2026-11-25 |
-| **Levi Strauss & Co.** | [Director, Security Operations](https://jobseveryhour.com/job/director-security-operations-levi-strauss-co/) | Remote - USA | $149K - $245K | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [APRN/PA - Urology Clinic](https://jobseveryhour.com/job/aprn-pa-urology-clinic-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Intermediate Clinical Billing Specialist](https://jobseveryhour.com/job/intermediate-clinical-billing-specialist-university-of-arkansas-for-medical-sciences-2/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas for Medical Sciences** | [Senior Clinical Billing Specialist](https://jobseveryhour.com/job/senior-clinical-billing-specialist-university-of-arkansas-for-medical-sciences-4/) | Little Rock | — | 2026-11-25 |
-| **Panthera Grid Partners, LLC** | [Strategy & Planning Analyst](https://jobseveryhour.com/job/strategy-planning-analyst-panthera-grid-partners-llc/) | Houston, Texas, United States | — | 2026-11-25 |
-| **University of Arkansas System** | [APRN/PA - Urology Clinic](https://jobseveryhour.com/job/aprn-pa-urology-clinic-university-of-arkansas-system/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Intermediate Clinical Billing Specialist](https://jobseveryhour.com/job/intermediate-clinical-billing-specialist-university-of-arkansas-system/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Senior Clinical Billing Specialist](https://jobseveryhour.com/job/senior-clinical-billing-specialist-university-of-arkansas-system-4/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Administrative Analyst - Student Support](https://jobseveryhour.com/job/administrative-analyst-student-support-university-of-arkansas-system/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Patient Care Technician (PCT) – UAMS Health Benton/Bryant](https://jobseveryhour.com/job/patient-care-technician-pct-uams-health-benton-bryant-university-of-arkansas-system-2/) | Benton | — | 2026-11-25 |
-| **University of Arkansas System** | [Director/School of Computer and Information Sciences](https://jobseveryhour.com/job/director-school-of-computer-and-information-sciences-university-of-arkansas-system/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Assistant Manager, Patient Food Services](https://jobseveryhour.com/job/assistant-manager-patient-food-services-university-of-arkansas-system/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Intermediate Clinical Billing Specialist](https://jobseveryhour.com/job/intermediate-clinical-billing-specialist-university-of-arkansas-system-2/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Advanced Practice Provider - Cardiology Clinic (Fort Smith, AR)](https://jobseveryhour.com/job/advanced-practice-provider-cardiology-clinic-fort-smith-ar-university-of-arkansas-system/) | UAMS; Fort Smith | — | 2026-11-25 |
-| **University of Arkansas System** | [Assistant Professor, Design, Technology, and Applied Workflows](https://jobseveryhour.com/job/assistant-professor-design-technology-and-applied-workflows-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-25 |
-| **University of Arkansas System** | [Assistant Professor, Foundation Design and Architectural History/Theory](https://jobseveryhour.com/job/assistant-professor-foundation-design-and-architectural-hist-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-25 |
-| **University of Arkansas System** | [Teaching Assistant Professor](https://jobseveryhour.com/job/teaching-assistant-professor-university-of-arkansas-system-2/) | Fayetteville, AR | — | 2026-11-25 |
-| **University of Arkansas System** | [Speech Language Pathologist PRN - Inpatient Adults](https://jobseveryhour.com/job/speech-language-pathologist-prn-inpatient-adults-university-of-arkansas-system/) | Little Rock | — | 2026-11-25 |
-| **University of Arkansas System** | [Agricultural Market Development and Outreach Specialist](https://jobseveryhour.com/job/agricultural-market-development-and-outreach-specialist-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-25 |
-| **University of Arkansas System** | [Assistant Director of Greek Life](https://jobseveryhour.com/job/assistant-director-of-greek-life-university-of-arkansas-system/) | Fayetteville, AR | — | 2026-11-25 |
-| **University of Arkansas System** | [Patient Care Technician - Emergency Department Night Shift (UAMS Health Benton/Bryant)](https://jobseveryhour.com/job/patient-care-technician-emergency-department-night-shift-uam-university-of-arkansas-system/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-25 |
-| **AIR Control Concepts** | [HVAC Controls Technician - Potential Sign-On Bonus!](https://jobseveryhour.com/job/hvac-controls-technician-potential-sign-on-bonus-air-control-concepts/) | Austin, TX | $38 - $45 an hour | 2026-11-25 |
-| **AIR Control Concepts** | [RECON Sales Support Specialist](https://jobseveryhour.com/job/recon-sales-support-specialist-air-control-concepts/) | Charlotte/ Raleigh, NC | $28 an hour | 2026-11-25 |
-| **Guardian Life** | [Law Department Executive Assistant](https://jobseveryhour.com/job/law-department-executive-assistant-guardian-life/) | New York | $83K - $125K | 2026-11-25 |
-| **GDIT** | [Integration Developer Senior](https://jobseveryhour.com/job/integration-developer-senior-gdit/) | Any Location / Remote | $147K - $199K | 2026-11-25 |
-| **GDIT** | [Medicare LoB - SME](https://jobseveryhour.com/job/medicare-lob-sme-gdit/) | Any Location / Remote | $162K - $219K | 2026-11-25 |
-| **GDIT** | [Cloud Engineer - Sr](https://jobseveryhour.com/job/cloud-engineer-sr-gdit/) | Any Location / Remote | $149K - $201K | 2026-11-25 |
-| **GDIT** | [Security Engineer - Sr](https://jobseveryhour.com/job/security-engineer-sr-gdit/) | Any Location / Remote | $141K - $191K | 2026-11-25 |
-| **GDIT** | [Release Train Engineer](https://jobseveryhour.com/job/release-train-engineer-gdit/) | Any Location / Remote | $162K - $219K | 2026-11-25 |
-| **GDIT** | [Business Analyst Senior](https://jobseveryhour.com/job/business-analyst-senior-gdit/) | Any Location / Remote | $128K - $173K | 2026-11-25 |
-| **GDIT** | [Data Analyst Senior](https://jobseveryhour.com/job/data-analyst-senior-gdit/) | Any Location / Remote | $111K - $150K | 2026-11-25 |
-| **GDIT** | [Test Engineer Senior](https://jobseveryhour.com/job/test-engineer-senior-gdit/) | Any Location / Remote | $128K - $173K | 2026-11-25 |
-| **GDIT** | [Test Automation Engineer - Senior](https://jobseveryhour.com/job/test-automation-engineer-senior-gdit/) | Any Location / Remote | $128K - $173K | 2026-11-25 |
-| **Elevance Health** | [Enterprise Architect Principal](https://jobseveryhour.com/job/enterprise-architect-principal-elevance-health/) | GA-ATLANTA, 740 W PEACHTREE ST NW; CT-WALLINGFORD, 108 LEIGUS RD, 1ST FL; NY-NEW YORK, ONE PENN PLAZA, 35TH & 36TH FL | $173K - $312K | 2026-11-25 |
-| **Elevance Health** | [Distinguished Engineer](https://jobseveryhour.com/job/distinguished-engineer-elevance-health-4/) | GA-ATLANTA, 740 W PEACHTREE ST NW; FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000; MD-HANOVER, 7550 TEAGUE RD, STE 500 | $243K - $365K | 2026-11-25 |
-| **Universities of Wisconsin** | [Academic Advisor](https://jobseveryhour.com/job/academic-advisor-universities-of-wisconsin-2/) | Oshkosh, WI | $45K | 2026-11-25 |
-| **Universities of Wisconsin** | [Clinical Social Worker - Counseling Services](https://jobseveryhour.com/job/clinical-social-worker-counseling-services-universities-of-wisconsin/) | Whitewater, WI | $68K | 2026-11-25 |
-| **Invenergy** | [Machine Shop Technician](https://jobseveryhour.com/job/machine-shop-technician-invenergy/) | Bolingbrook, IL | $20 - $46.35 an hour | 2026-11-25 |
-| **Invenergy** | [O&M Manager](https://jobseveryhour.com/job/o-m-manager-invenergy-2/) | Strykersville, NY | $115K - $155K | 2026-11-25 |
-| **Invenergy** | [Warehouse Technician](https://jobseveryhour.com/job/warehouse-technician-invenergy/) | Montgomery, IL | $20 - $25.75 an hour | 2026-11-25 |
-| **CGB Enterprises** | [Grain Facility Operator in Training](https://jobseveryhour.com/job/grain-facility-operator-in-training-cgb-enterprises-3/) | Aurora, IN | $18 - $25 an hour | 2026-11-25 |
-| **CGB Enterprises** | [Grain Facility Operator in Training](https://jobseveryhour.com/job/grain-facility-operator-in-training-cgb-enterprises-4/) | Waterloo, IN | $18 - $25 an hour | 2026-11-25 |
-| **CGB Enterprises** | [Grain Facility Manager](https://jobseveryhour.com/job/grain-facility-manager-cgb-enterprises-2/) | Waterloo, IN | CA$70K - CA$101K | 2026-11-25 |
-| **MPC** | [Associate Chemist](https://jobseveryhour.com/job/associate-chemist-mpc/) | El Paso, Texas | — | 2026-11-25 |
-| **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health/) | Intermountain Health Alta View Hospital | $57.33 - $88.47 an hour | 2026-11-25 |
-| **Intermountain Health** | [Advanced Practice Provider Adult Behavioral Health Inpatient](https://jobseveryhour.com/job/advanced-practice-provider-adult-behavioral-health-inpatient-intermountain-health/) | Good Samaritan Hospital | $68.59 - $87.64 an hour | 2026-11-25 |
-| **Yotta Energy** | [Principal Systems Engineer](https://jobseveryhour.com/job/principal-systems-engineer-yotta-energy/) | Austin, TX | — | 2026-11-25 |
-| **Alliant Energy** | [Senior Freight Solutions Consultant](https://jobseveryhour.com/job/senior-freight-solutions-consultant-alliant-energy/) | Fairfax, IA | $50K - $70K | 2026-11-25 |
-| **Invenergy Services** | [Machine Shop Technician](https://jobseveryhour.com/job/machine-shop-technician-invenergy-services/) | Bolingbrook, IL | $20 - $46.35 an hour | 2026-11-25 |
-| **Invenergy Services** | [O&M Manager](https://jobseveryhour.com/job/o-m-manager-invenergy-services/) | Strykersville, NY | $115K - $155K | 2026-11-25 |
-| **Invenergy Services** | [Warehouse Technician](https://jobseveryhour.com/job/warehouse-technician-invenergy-services/) | Montgomery, IL | $20 - $25.75 an hour | 2026-11-25 |
-| **McKesson** | [Phlebotomist](https://jobseveryhour.com/job/phlebotomist-mckesson/) | USA, TN, Nashville | — | 2026-11-25 |
-| **Organon** | [Medical Scientific Liaison, Dermatology – Western Canada (Vancouver and Alberta, Canada), Agent.e de liaison médical.e et scientifique, dermatologie – Ouest canadien (Vancouver et Alberta, Canada)](https://jobseveryhour.com/job/medical-scientific-liaison-dermatology-western-canada-vancou-organon/) | CAN - Quebec - Kirkland | — | 2026-11-25 |
-| **Sumo Logic** | [Principal Product Marketing Manager](https://jobseveryhour.com/job/principal-product-marketing-manager-sumo-logic/) | Remote US | $198K - $232K | 2026-11-24 |
-| **Recidiviz** | [Manager, Executive Operations](https://jobseveryhour.com/job/manager-executive-operations-recidiviz/) | New York, New York, United States, Oakland, California, United States, Remote | $112K | 2026-11-24 |
-| **Anthropic** | [Manager, Compliance & Regulatory Operations](https://jobseveryhour.com/job/manager-compliance-regulatory-operations-anthropic/) | San Francisco, CA / New York City, NY / Washington, DC | $270K - $345K | 2026-11-24 |
-| **Fal Ai** | [General Ledger Manager, Accounting](https://jobseveryhour.com/job/general-ledger-manager-accounting-fal-ai/) | Remote | — | 2026-11-24 |
-| **Anthropic** | [Engineering Manager, Cybersecurity Products](https://jobseveryhour.com/job/engineering-manager-cybersecurity-products-anthropic/) | San Francisco, CA / New York City, NY | — | 2026-11-24 |
-| **Fal Ai** | [Technical Support Engineer - APAC/EMEA](https://jobseveryhour.com/job/technical-support-engineer-apac-emea-fal-ai/) | India | — | 2026-11-24 |
-| **Monday.com** | [Manager, Partner Deployment Strategy](https://jobseveryhour.com/job/manager-partner-deployment-strategy-monday-com-2/) | Atlanta | $148K - $185K | 2026-11-24 |
-| **Monday.com** | [Manager, Partner Deployment Strategy](https://jobseveryhour.com/job/manager-partner-deployment-strategy-monday-com/) | Denver | $148K - $185K | 2026-11-24 |
-| **Monday.com** | [Manager, Partner Deployment Strategy](https://jobseveryhour.com/job/manager-partner-deployment-strategy-monday-com-3/) | New York | $164K - $205K | 2026-11-24 |
-| **DensityAI** | [Member of Technical Staff, Software](https://jobseveryhour.com/job/member-of-technical-staff-software-densityai/) | Mountain View, CA | $250K - $320K | 2026-11-24 |
-| **ABACUS** | [Manager, HR Business Partner](https://jobseveryhour.com/job/manager-hr-business-partner-abacus/) | Atlanta, Georgia, United States | — | 2026-11-24 |
-| **The Alexander** | [Associate Commercial Data Science Intern](https://jobseveryhour.com/job/associate-commercial-data-science-intern-the-alexander/) | New York, NY, USA | $30 an hour | 2026-11-24 |
-| **Mosaic Pharmacy Services** | [Staff Pharmacist](https://jobseveryhour.com/job/staff-pharmacist-mosaic-pharmacy-services-2/) | Sterling, VA, USA | $59 - $62 an hour | 2026-11-24 |
-| **Mosaic Pharmacy Services** | [Pharmacy Shipping Clerk](https://jobseveryhour.com/job/pharmacy-shipping-clerk-mosaic-pharmacy-services-2/) | Sterling, VA, USA | $20 an hour | 2026-11-24 |
-| **Archer** | [Sr. Staff Program Manager](https://jobseveryhour.com/job/sr-staff-program-manager-archer/) | San Jose, California, United States | $210K - $250K | 2026-11-24 |
-| **Reframesystems** | [Full Stack Software Engineer - Platform Software](https://jobseveryhour.com/job/full-stack-software-engineer-platform-software-reframesystems-2/) | Billerica, MA | $140K - $180K | 2026-11-24 |
-| **Reframesystems** | [Staff Software Engineer, Pixels to Parts](https://jobseveryhour.com/job/staff-software-engineer-pixels-to-parts-reframesystems-2/) | Boston | $160K - $210K | 2026-11-24 |
-| **Mosaic Pharmacy Services** | [Pharmacist, Prescription Verification (Remote)](https://jobseveryhour.com/job/pharmacist-prescription-verification-remote-mosaic-pharmacy-services/) | Sterling, VA, USA · Remote | $52 - $57 an hour | 2026-11-24 |
-| **Mosaic Pharmacy Services** | [Pharmacy Technician](https://jobseveryhour.com/job/pharmacy-technician-mosaic-pharmacy-services-2/) | Sterling, VA, USA | $24 - $26 an hour | 2026-11-24 |
-| **Parallel** | [GTM Onboarding and Enablement Programs](https://jobseveryhour.com/job/gtm-onboarding-and-enablement-programs-parallel/) | San Francisco or Palo Alto | $140K - $200K | 2026-11-24 |
-| **Mosaic Pharmacy Services** | [Patient Enrollment Representative](https://jobseveryhour.com/job/patient-enrollment-representative-mosaic-pharmacy-services-2/) | Sterling, VA, USA · Remote | $18 - $20 an hour | 2026-11-24 |
-| **Mosaic Pharmacy Services** | [Patient Contact Center Representative (Remote)](https://jobseveryhour.com/job/patient-contact-center-representative-remote-mosaic-pharmacy-services-2/) | Sterling, VA, USA · Remote | $18 - $20 an hour | 2026-11-24 |
-| **n8n** | [Team Lead of FDE - US](https://jobseveryhour.com/job/team-lead-of-fde-us-n8n/) | Massachusetts, United States · Remote | — | 2026-11-24 |
-| **American Institutes for Research** | [Senior Researcher, Suicide Prevention](https://jobseveryhour.com/job/senior-researcher-suicide-prevention-american-institutes-for-research/) | US-Remote | $120K - $140K | 2026-11-24 |
-| **Wayve** | [Process Excellence Manager](https://jobseveryhour.com/job/process-excellence-manager-wayve/) | London, United Kingdom | — | 2026-11-24 |
-| **Philadelphia Phillies - Baseball Operations** | [Minor League Athletic Trainer (AAA Assistant)](https://jobseveryhour.com/job/minor-league-athletic-trainer-aaa-assistant-philadelphia-phillies-baseball-operations/) | Clearwater, FL | — | 2026-11-24 |
-| **Plasma** | [Head of Compliance and Licensing](https://jobseveryhour.com/job/head-of-compliance-and-licensing-plasma/) | United States | $275K - $350K | 2026-11-24 |
-| **Cresco Labs** | [Edibles (Kitchen) Agent - 2nd Shift](https://jobseveryhour.com/job/edibles-kitchen-agent-2nd-shift-cresco-labs/) | Joliet, IL | $20 an hour | 2026-11-24 |
-| **Cresco Labs** | [Quality Assurance Specialist](https://jobseveryhour.com/job/quality-assurance-specialist-cresco-labs/) | Uxbridge, MA | $24 an hour | 2026-11-24 |
-| **Cresco Labs** | [Processing Agent](https://jobseveryhour.com/job/processing-agent-cresco-labs-4/) | Lincoln, IL | — | 2026-11-24 |
-| **n8n** | [Enterprise Account Executive South (Remote South)](https://jobseveryhour.com/job/enterprise-account-executive-south-remote-south-n8n/) | Spain · Remote | — | 2026-11-24 |
-| **Ennoble Care** | [Patient Care Coordinator (Hackensack, NJ)](https://jobseveryhour.com/job/patient-care-coordinator-hackensack-nj-ennoble-care/) | Hackensack, New Jersey | $18 an hour | 2026-11-24 |
-| **n8n** | [Enterprise Account Executive Benelux (Remote Benelux)](https://jobseveryhour.com/job/enterprise-account-executive-benelux-remote-benelux-n8n/) | Netherlands · Remote | — | 2026-11-24 |
-| **Anthropic** | [Applied AI Architect, Industries](https://jobseveryhour.com/job/applied-ai-architect-industries-anthropic-5/) | Zürich, CH | — | 2026-11-24 |
-| **Anthropic** | [Life Sciences Operator, External Research](https://jobseveryhour.com/job/life-sciences-operator-external-research-anthropic/) | San Francisco, CA | $320K - $405K | 2026-11-24 |
-| **Anthropic** | [Head of Laboratory Facilities](https://jobseveryhour.com/job/head-of-laboratory-facilities-anthropic/) | San Francisco, CA | $310K - $365K | 2026-11-24 |
-| **Cuspai** | [Talent Acquisition Operations Specialist](https://jobseveryhour.com/job/talent-acquisition-operations-specialist-cuspai/) | Amsterdam, NL | — | 2026-11-24 |
-| **Mistral.ai** | [Commercial Legal Counsel, DACH](https://jobseveryhour.com/job/commercial-legal-counsel-dach-mistral-ai/) | Munich | — | 2026-11-24 |
-| **Minerva** | [Senior Data Platform Engineer](https://jobseveryhour.com/job/senior-data-platform-engineer-minerva/) | New York City | $211K - $236K | 2026-11-24 |
-| **Minerva** | [Data Platform Engineer, Observability](https://jobseveryhour.com/job/data-platform-engineer-observability-minerva/) | New York City | $170K - $236K | 2026-11-24 |
-| **University of Massachusetts Medical School** | [Senior Associate, Health and Justice Policy](https://jobseveryhour.com/job/senior-associate-health-and-justice-policy-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
-| **University of Massachusetts Medical School** | [Clinical Research Coordinator - Open Rank](https://jobseveryhour.com/job/clinical-research-coordinator-open-rank-university-of-massachusetts-medical-school-4/) | Worcester, MA, US | — | 2026-11-24 |
-| **University of Massachusetts Medical School** | [Research Lab Tech I](https://jobseveryhour.com/job/research-lab-tech-i-university-of-massachusetts-medical-school/) | Worcester, MA, US | — | 2026-11-24 |
-| **University of Massachusetts Medical School** | [Solutions Architect](https://jobseveryhour.com/job/solutions-architect-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
-| **University of Massachusetts Medical School** | [Data Architect](https://jobseveryhour.com/job/data-architect-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
-| **University of Massachusetts Medical School** | [Lead Disability Assistant - Remote Admin](https://jobseveryhour.com/job/lead-disability-assistant-remote-admin-university-of-massachusetts-medical-school/) | Westborough, MA, US | — | 2026-11-24 |
-| **Graham Packaging** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-graham-packaging/) | UNAVAILABLE | — | 2026-11-24 |
-| **Urrly** | [Chief Technology Officer (CTO), Healthcare AI Platform](https://jobseveryhour.com/job/chief-technology-officer-cto-healthcare-ai-platform-urrly/) | Raleigh, North Carolina, United States · Remote | $275K - $350K | 2026-11-24 |
-| **Docker** | [Business Development Representative (EMEA)](https://jobseveryhour.com/job/business-development-representative-emea-docker/) | England · Remote | €58K - €83K | 2026-11-24 |
-| **Sumo Logic** | [Named Accounts Account Executive](https://jobseveryhour.com/job/named-accounts-account-executive-sumo-logic/) | Raleigh, North Carolina | $141K - $160K | 2026-11-23 |
-| **Sumo Logic** | [Enterprise Account Executive III](https://jobseveryhour.com/job/enterprise-account-executive-iii-sumo-logic/) | Remote USA | $141K - $150K | 2026-11-23 |
-| **Fal Ai** | [Accounting Operations Manager](https://jobseveryhour.com/job/accounting-operations-manager-fal-ai/) | Remote | — | 2026-11-24 |
-| **Wayve** | [Robotaxi Technical Operations Manager](https://jobseveryhour.com/job/robotaxi-technical-operations-manager-wayve/) | London, United Kingdom | — | 2026-11-24 |
-| **Wayve** | [Robotaxi Technical Operations Manager](https://jobseveryhour.com/job/robotaxi-technical-operations-manager-wayve-2/) | Sunnyvale, California USA | $180K - $220K | 2026-11-24 |
-| **Parallel** | [GTM, AI-Native](https://jobseveryhour.com/job/gtm-ai-native-parallel/) | San Francisco or Palo Alto | $100K - $150K | 2026-11-24 |
-| **Workstreet** | [GRC Analyst I (Special Programs)](https://jobseveryhour.com/job/grc-analyst-i-special-programs-workstreet-2/) | Remote (United States) | — | 2026-11-23 |
-| **Workstreet** | [GRC Analyst I (Special Programs)](https://jobseveryhour.com/job/grc-analyst-i-special-programs-workstreet/) | Remote (United States) | — | 2026-11-23 |
-| **University of Arkansas System** | [Patient Care Technician (PCT) - ICU, Medical/Surgical, Oncology & Women's Health](https://jobseveryhour.com/job/patient-care-technician-pct-icu-medical-surgical-oncology-wo-university-of-arkansas-system/) | Little Rock | $16 - $18 an hour | 2026-11-24 |
-| **ICF** | [Senior Transportation Specialist (Syracuse, New York)](https://jobseveryhour.com/job/senior-transportation-specialist-icf/) | Syracuse, NY | $74K - $126K | 2026-11-24 |
-| **University of Arkansas for Medical Sciences** | [Patient Care Technician (PCT) - ICU, Medical/Surgical, Oncology & Women's Health](https://jobseveryhour.com/job/patient-care-technician-pct-icu-medical-surgical-oncology-wo-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-24 |
-| **University of Arkansas for Medical Sciences** | [Administrative Coordinator (UAMS Health Benton/Bryant)](https://jobseveryhour.com/job/administrative-coordinator-uams-health-benton-bryant-university-of-arkansas-for-medical-sciences/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-24 |
-| **University of Arkansas for Medical Sciences** | [RN - Transplant Specialty Surgery](https://jobseveryhour.com/job/rn-transplant-specialty-surgery-university-of-arkansas-for-medical-sciences/) | Little Rock | — | 2026-11-24 |
-| **University of Arkansas for Medical Sciences** | [RN - Medical Oncology Clinic](https://jobseveryhour.com/job/rn-medical-oncology-clinic-university-of-arkansas-for-medical-sciences-2/) | Little Rock | — | 2026-11-24 |
-| **University of Arkansas System** | [Administrative Coordinator (UAMS Health Benton/Bryant)](https://jobseveryhour.com/job/administrative-coordinator-uams-health-benton-bryant-university-of-arkansas-system/) | UAMS Health Benton-Bryant; Benton | — | 2026-11-24 |
-| **Jets.com** | [Financial Controller](https://jobseveryhour.com/job/financial-controller-jets-com/) | Staten Island, NY | — |  |
-| **University of Arkansas for Medical Sciences** | [RN - Main OR](https://jobseveryhour.com/job/rn-main-or-university-of-arkansas-for-medical-sciences-3/) | Little Rock | — | 2026-11-24 |
-| **University of Arkansas for Medical Sciences** | [Physician Assistant](https://jobseveryhour.com/job/physician-assistant-university-of-arkansas-for-medical-sciences/) | Benton | — | 2026-11-24 |
-| **Justlife** | [Field Sales Executive – Speciality Services](https://jobseveryhour.com/job/field-sales-executive-speciality-services-justlife/) | Dubai, United Arab Emirates | — | 2026-11-24 |
-| **AIR Control Concepts** | [Traveling Chiller Technician](https://jobseveryhour.com/job/traveling-chiller-technician-air-control-concepts-4/) | (Multiple states) | $40 - $60 an hour | 2026-11-24 |
-| **Insteel Industries** | [Industrial Maintenance Associate](https://jobseveryhour.com/job/industrial-maintenance-associate-insteel-industries/) | Hickman, KY | $22 - $28 an hour | 2026-11-24 |
-| **Insteel Industries** | [Recruiter](https://jobseveryhour.com/job/recruiter-insteel-industries/) | Corporate, NC | — | 2026-11-24 |
-| **EARTHBRAIN** | [Construction Technology Implementation - Hybrid - South Plainfield, NJ](https://jobseveryhour.com/job/construction-technology-implementation-hybrid-south-plainfie-earthbrain-2/) | South Plainfield, NJ | $80K - $110K | 2026-11-24 |
-| **EARTHBRAIN** | [Construction Technology Sales - Hybrid - South Plainfield, NJ](https://jobseveryhour.com/job/construction-technology-sales-hybrid-south-plainfield-nj-earthbrain-2/) | South Plainfield, NJ | $80K - $110K | 2026-11-24 |
-| **Levi Strauss & Co.** | [Principal Industrial Engineer](https://jobseveryhour.com/job/principal-industrial-engineer-levi-strauss-co/) | Sky Harbor Distribution Center, Henderson, NV, USA | $120K - $148K | 2026-11-24 |
-| **ICF** | [Head Start Senior Project Analyst - On-Site/DCRemote](https://jobseveryhour.com/job/head-start-senior-project-analyst-on-site-dcremote-icf/) | Washington, DC | $74K - $125K | 2026-11-24 |
-| **ICF** | [Account Manager - Public Sector / East San Diego, California](https://jobseveryhour.com/job/account-manager-public-sector-east-san-diego-california-icf-2/) | San Diego, CA | $74K - $125K | 2026-11-24 |
-| **ICF** | [Salesforce Developer - Remote](https://jobseveryhour.com/job/salesforce-developer-remote-icf-2/) | Reston, VA | $81K - $139K | 2026-11-24 |
-| **ICF** | [AI/ML Developer](https://jobseveryhour.com/job/ai-ml-developer-icf/) | Reston, VA | $99K - $168K | 2026-11-24 |
-| **ICF** | [Software Engineer (Java, SQL Server) - (Remote US)](https://jobseveryhour.com/job/software-engineer-java-sql-server-remote-us-icf/) | Reston, VA | $81K - $139K | 2026-11-24 |
-| **ICF** | [Economics Specialist (Entry Level, Hybrid, Summer 2027)](https://jobseveryhour.com/job/economics-specialist-entry-level-hybrid-summer-2027-icf/) | Reston, VA; Waltham, MA (MA12) | $61K - $104K | 2026-11-24 |
-| **ICF** | [Marketing Manager](https://jobseveryhour.com/job/marketing-manager-icf-2/) | Atlanta, GA | $90K - $152K | 2026-11-24 |
-| **ICF** | [Cyber Security Engineer, Software Solutions](https://jobseveryhour.com/job/cyber-security-engineer-software-solutions-icf/) | Washington, DC | $98K - $167K | 2026-11-24 |
 
 ## More
 
