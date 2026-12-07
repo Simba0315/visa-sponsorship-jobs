@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,957 open right now · updated 2026-12-06.** The list below shows the 300 newest. Jobs come from
+**7,953 open right now · updated 2026-12-07.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -139,7 +139,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Lockstep Technology** | [Solutions Architect - Dallas SLED](https://jobseveryhour.com/job/solutions-architect-dallas-sled-lockstep-technology/) | DFW Airport, TX, USA | — | 2026-12-02 |
 | **Cartesia** | [Solutions Engineer, India](https://jobseveryhour.com/job/solutions-engineer-india-cartesia/) | Bangalore | — | 2026-12-03 |
 | **Kodiak** | [Electrical Engineering Technician](https://jobseveryhour.com/job/electrical-engineering-technician-kodiak-2/) | Mountain View, CA | $45 - $55 an hour | 2026-12-02 |
-| **Jack & Jill** | [Founding Community and Events Lead](https://jobseveryhour.com/job/founding-community-and-events-lead-jack-jill-external-ats/) | San Francisco, CA | $120K - $180K | 2026-12-03 |
 | **JeffreyM Consulting** | [Growth Associate](https://jobseveryhour.com/job/growth-associate-jeffreym-consulting/) | San Francisco, California, United States | — | 2026-12-03 |
 | **JeffreyM Consulting** | [Growth Associate, Field & ABM](https://jobseveryhour.com/job/growth-associate-field-abm-jeffreym-consulting/) | New York, New York, United States | $112K - $155K | 2026-12-03 |
 | **FST Technical Services** | [Senior Electrical Engineer - Semiconductor Facility](https://jobseveryhour.com/job/senior-electrical-engineer-semiconductor-facility-fst-technical-services/) | Santa Clara, CA | $120K - $170K | 2026-12-03 |
@@ -189,7 +188,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Archer** | [Flight Test Planning Specialist](https://jobseveryhour.com/job/flight-test-planning-specialist-archer-2/) | Remote | $150K - $207K | 2026-12-02 |
 | **Archer** | [Sr. Staff Electrical Engineer, MCU & Sensors](https://jobseveryhour.com/job/sr-staff-electrical-engineer-mcu-sensors-archer/) | San Jose, California, United States | $173K - $220K | 2026-12-02 |
 | **Marcus Thomas** | [Associate Data Engineer (Cleveland, OH, Hybrid)](https://jobseveryhour.com/job/associate-data-engineer-cleveland-oh-hybrid-marcus-thomas/) | Warrensville Heights, OH | $65K - $75K | 2026-12-02 |
-| **Jack & Jill** | [Founding Community and Events Lead](https://jobseveryhour.com/job/founding-community-and-events-lead-jack-jill-external-ats-2/) | Central London | — | 2026-12-02 |
 | **Sygaldry Technologies** | [Quantum Hardware Summer 2027 Internship Program](https://jobseveryhour.com/job/quantum-hardware-summer-2027-internship-program-sygaldry-technologies/) | Ann Arbor | — | 2026-12-02 |
 | **Docker** | [Manager, Engineering, Infrastructure & Platform (West Coast Preferred)](https://jobseveryhour.com/job/manager-engineering-infrastructure-platform-west-coast-prefe-docker/) | Canada · Remote | CA$245K - CA$392K | 2026-12-02 |
 | **Anthropic** | [Manager, Customer Success](https://jobseveryhour.com/job/manager-customer-success-anthropic/) | Austin, TX; Boston, MA; Chicago, IL; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $320K - $350K | 2026-12-02 |
@@ -310,6 +308,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-10/) | Houston, TX, USA · Remote | $40 - $45 an hour | 2026-11-30 |
 | **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-11/) | Baltimore, MD, USA · Remote | $40 - $45 an hour | 2026-11-30 |
 | **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-12/) | New Orleans, LA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-13/) | KANSAS CITY, MO, USA · Remote | $40 - $45 an hour | 2026-11-30 |
+| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-14/) | Atalnta, GA, USA · Remote | $40 - $45 an hour | 2026-11-30 |
 
 ## More
 
