@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,994 open right now · updated 2026-12-12.** The list below shows the 300 newest. Jobs come from
+**7,989 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,11 +10,18 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **The Segerdahl** | [Project Manager - Direct Mail](https://jobseveryhour.com/job/project-manager-direct-mail-the-segerdahl/) | Wheeling, IL, USA | — | 2026-12-11 |
 | **Anthropic** | [Policy Design Lead, Health](https://jobseveryhour.com/job/policy-design-lead-health-anthropic/) | New York City, NY; San Francisco, CA; Washington, DC | $285K - $330K | 2026-12-11 |
 | **Anthropic** | [Safeguards Enforcement Analyst, Geo Operations](https://jobseveryhour.com/job/safeguards-enforcement-analyst-geo-operations-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $245K - $285K | 2026-12-11 |
+| **Sauna.ai** | [Hacker in Residence](https://jobseveryhour.com/job/hacker-in-residence-sauna-ai/) | San Francisco | $150K - $250K | 2026-12-12 |
+| **Sauna.ai** | [Forward Deployed Engineer](https://jobseveryhour.com/job/forward-deployed-engineer-sauna-ai/) | San Francisco | $150K - $250K | 2026-12-12 |
 | **PitchBook Data** | [Customer Support Specialist](https://jobseveryhour.com/job/customer-support-specialist-pitchbook-data-2/) | Seattle, Washington, United States | $55K - $55K | 2026-12-11 |
 | **Anthropic** | [EHS Lead: LifeScience R&D Labs](https://jobseveryhour.com/job/ehs-lead-lifescience-r-d-labs-anthropic/) | San Francisco, CA | $230K - $280K | 2026-12-11 |
 | **Wayve** | [Senior Software Engineer, Embedded Automotive Platforms](https://jobseveryhour.com/job/senior-software-engineer-embedded-automotive-platforms-wayve/) | Sunnyvale, California USA | $200K - $250K | 2026-12-12 |
+| **Flowgen Labs** | [Chief of Staff, Founder's Office](https://jobseveryhour.com/job/chief-of-staff-founder-s-office-flowgen-labs-2/) | San Francisco | $150K - $250K | 2026-12-12 |
+| **Flowgen Labs** | [AI Strategist](https://jobseveryhour.com/job/ai-strategist-flowgen-labs-2/) | San Francisco | $200K - $375K | 2026-12-12 |
+| **Ennoble Care** | [Nurse Practitioner/ Physician Assistant (Fayetteville, NC)](https://jobseveryhour.com/job/nurse-practitioner-physician-assistant-fayetteville-nc-ennoble-care/) | Fayetteville, NC | — | 2026-12-11 |
+| **Excel Dental** | [Associate General Dentist $900 / Day](https://jobseveryhour.com/job/associate-general-dentist-900-day-1-year-experience-required-excel-dental/) | Haverhill, MA, USA | $250K - $450K | 2026-12-11 |
 | **Anthropic** | [Recruiting Coordinator [contract]](https://jobseveryhour.com/job/recruiting-coordinator-contract-anthropic-2/) | London, UK | £101K | 2026-12-11 |
 | **LatchBio** | [Member of Technical Staff, Scientific Instrument Systems Engineering](https://jobseveryhour.com/job/member-of-technical-staff-scientific-instrument-systems-engi-latchbio/) | San Francisco, USA | — | 2026-12-11 |
 | **LatchBio** | [Member of Technical Staff, Computational Chemistry & Small Molecule Design](https://jobseveryhour.com/job/member-of-technical-staff-computational-chemistry-small-mole-latchbio/) | San Francisco, USA | — | 2026-12-11 |
@@ -29,6 +36,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **LatchBio** | [Member of Technical Staff, Electronics & Biosensors](https://jobseveryhour.com/job/member-of-technical-staff-electronics-biosensors-latchbio/) | San Francisco, USA | — | 2026-12-11 |
 | **LatchBio** | [Member of Technical Staff, Mechatronics & Laboratory Automation](https://jobseveryhour.com/job/member-of-technical-staff-mechatronics-laboratory-automation-latchbio/) | San Francisco, USA | — | 2026-12-11 |
 | **LatchBio** | [Member of Technical Staff, Cryo-EM & Structural Biology](https://jobseveryhour.com/job/member-of-technical-staff-cryo-em-structural-biology-latchbio/) | San Francisco, USA | — | 2026-12-11 |
+| **JFF** | [Development Coordinator](https://jobseveryhour.com/job/development-coordinator-jff/) | Flexible (Boston, DC, Oakland, Remote) | $64K - $72K | 2026-12-11 |
 | **Cortex** | [Senior Product Designer](https://jobseveryhour.com/job/senior-product-designer-cortex/) | Remote | $190K - $210K | 2026-12-11 |
 | **Anthropic** | [International Policy Lead, Technical Government Partnerships](https://jobseveryhour.com/job/international-policy-lead-technical-government-partnerships-anthropic-2/) | San Francisco, CA | $265K | 2026-12-11 |
 | **Anthropic** | [Manager, Applied AI Engineer Specialists](https://jobseveryhour.com/job/manager-applied-ai-engineer-specialists-anthropic/) | London, UK | £255K - £325K | 2026-12-11 |
@@ -36,6 +44,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Program Manager, Corporate Accounting](https://jobseveryhour.com/job/program-manager-corporate-accounting-anthropic/) | San Francisco, CA | $270K - $315K | 2026-12-11 |
 | **Cresco Labs** | [Processing Lead - 2nd Shift](https://jobseveryhour.com/job/processing-lead-2nd-shift-cresco-labs/) | Yellow Springs, OH | $19.50 an hour | 2026-12-11 |
 | **Anthropic** | [Discovery Operations Analyst](https://jobseveryhour.com/job/discovery-operations-analyst-anthropic/) | New York City, NY; San Francisco, CA; Washington, DC | $140K - $180K | 2026-12-11 |
+| **Eulerity** | [Web Development Engineer Intern](https://jobseveryhour.com/job/web-development-engineer-intern-eulerity/) | New York, New York | $18 - $20 an hour | 2026-12-11 |
 | **Addepar** | [Staff Information Security Analyst](https://jobseveryhour.com/job/staff-information-security-analyst-addepar/) | Remote, USA | $137K - $205K | 2026-12-11 |
 | **ABACUS** | [Sr. Analyst, Enterprise Service Desk](https://jobseveryhour.com/job/sr-analyst-enterprise-service-desk-abacus-7/) | Atlanta, Georgia, United States | — | 2026-12-11 |
 | **Anthropic** | [Product Manager, Compute](https://jobseveryhour.com/job/product-manager-compute-anthropic/) | San Francisco, CA / New York City, NY | $305K - $460K | 2026-12-11 |
@@ -45,21 +54,35 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Data Center Electrical Engineer](https://jobseveryhour.com/job/data-center-electrical-engineer-anthropic-2/) | Remote-Friendly (Travel Required), United States | $320K - $405K | 2026-12-11 |
 | **Conduct** | [Founding Brand Designer](https://jobseveryhour.com/job/lead-brand-designer-conduct/) | NYC, US or London, UK | — | 2026-12-11 |
 | **Anthropic** | [Channel Partner Manager, Public Sector](https://jobseveryhour.com/job/channel-partner-manager-public-sector-anthropic-2/) | London, UK | £215K - £250K | 2026-12-11 |
+| **American Institutes for Research** | [Senior Mixed-Methods Researcher, Employment and Economic Opportunity Program](https://jobseveryhour.com/job/senior-mixed-methods-researcher-employment-and-economic-oppo-american-institutes-for-research/) | US-Remote | $120K - $150K | 2026-12-11 |
+| **American Institutes for Research** | [Technical Assistance Consultant, Apprenticeship and Work-Based Learning](https://jobseveryhour.com/job/technical-assistance-consultant-apprenticeship-and-work-base-american-institutes-for-research/) | US-Remote | $87K - $103K | 2026-12-11 |
+| **Kernel** | [Engineering Lead](https://jobseveryhour.com/job/engineering-lead-kernel-2/) | London | £130K - £170K | 2026-12-11 |
+| **Kernel** | [Engineering Manager](https://jobseveryhour.com/job/engineering-manager-kernel-2/) | London | £130K - £170K | 2026-12-11 |
 | **Anthropic** | [Accounts Receivable Lead, EMEA](https://jobseveryhour.com/job/accounts-receivable-lead-emea-anthropic/) | Dublin, IE | €170K | 2026-12-11 |
+| **Ennoble Care** | [Hospice RN Case Manager (Rockdale / Dekalb / Clayton County, GA)](https://jobseveryhour.com/job/hospice-rn-case-manager-rockdale-dekalb-clayton-county-ga-ennoble-care/) | Rockdale / Dekalb / Clayton County, GA | $85K | 2026-12-11 |
 | **DensityAI** | [Legal Counsel, Commercial](https://jobseveryhour.com/job/legal-counsel-commercial-densityai/) | Mountain View, CA | $220K - $275K | 2026-12-11 |
+| **Ennoble Care** | [Care Coordinator (Jenkintown, PA)](https://jobseveryhour.com/job/care-coordinator-jenkintown-pa-ennoble-care-2/) | Jenkintown, PA | $18 an hour | 2026-12-11 |
+| **Reflectionai** | [MTS - Shared Services, Security](https://jobseveryhour.com/job/mts-shared-services-security-reflectionai/) | San Francisco, CA | — | 2026-12-11 |
 | **Anthropic** | [Applied AI Architect, Cybersecurity](https://jobseveryhour.com/job/applied-ai-architect-cybersecurity-anthropic-3/) | Bangalore, India | — | 2026-12-11 |
 | **Anthropic** | [Applied AI Architect,Cybersecurity](https://jobseveryhour.com/job/applied-ai-architect-cybersecurity-anthropic/) | Sydney, Australia | — | 2026-12-11 |
 | **Anthropic** | [Applied AI Architect,Cybersecurity](https://jobseveryhour.com/job/applied-ai-architect-cybersecurity-anthropic-2/) | Singapore | — | 2026-12-11 |
+| **Ennoble Care** | [Nurse Practitioner or Physician Assistant (Orlando, FL)](https://jobseveryhour.com/job/nurse-practitioner-or-physician-assistant-orlando-fl-ennoble-care/) | Orlando, Florida | $105K - $130K | 2026-12-11 |
 | **PrimeIntellect** | [Strategic Account Executive - Inference](https://jobseveryhour.com/job/strategic-account-executive-inference-primeintellect/) | San Francisco · Remote | $225K - $300K | 2026-12-11 |
 | **Anthropic** | [Enterprise Account Executive, Cybersecurity](https://jobseveryhour.com/job/enterprise-account-executive-cybersecurity-anthropic/) | Bangalore, India | — | 2026-12-11 |
 | **ABACUS** | [Disaster Recovery Engineer](https://jobseveryhour.com/job/disaster-recovery-engineer-abacus-2/) | Remote in UK | — | 2026-12-11 |
 | **PrimeIntellect** | [Head of Sales - Inference](https://jobseveryhour.com/job/head-of-sales-inference-primeintellect/) | San Francisco · Remote | $275K - $420K | 2026-12-11 |
 | **Anthropic** | [Staff+ Software Engineer, Multi-Agent Systems](https://jobseveryhour.com/job/staff-software-engineer-multi-agent-systems-anthropic-2/) | London, UK | £325K - £390K | 2026-12-11 |
 | **Northside Hospital** | [Hem/Onc Physician Opportunity - 1.5 hours from Atlanta - Macon/Milledgeville, Georgia (Sites can support J1 Visa Support)](https://jobseveryhour.com/job/hem-onc-physician-opportunity-1-5-hours-from-atlanta-macon-m-northside-hospital/) | Macon, GA, US | — | 2026-12-11 |
+| **Together Women's Health** | [OB/GYN Opportunity, Flowood, Mississippi](https://jobseveryhour.com/job/ob-gyn-opportunity-flowood-mississippi-together-women-s-health-2/) | Flowood, MS, US | $300K - $400K | 2026-12-11 |
+| **Together Women's Health** | [OB/GYN Opportunity, Mississippi Gulf Coast](https://jobseveryhour.com/job/ob-gyn-opportunity-mississippi-gulf-coast-together-women-s-health-2/) | Pascagoula, MS, US | $300K - $400K | 2026-12-11 |
+| **Together Women's Health** | [OB/GYN Physician](https://jobseveryhour.com/job/ob-gyn-physician-together-women-s-health-6/) | Hattiesburg, MS, US | — | 2026-12-11 |
+| **Together Women's Health** | [OB/GYN Physician – Flowood, MS, Private Practice + Partnership Opportunity](https://jobseveryhour.com/job/ob-gyn-physician-flowood-ms-private-practice-partnership-opp-together-women-s-health-2/) | Flowood, MS, US | — | 2026-12-11 |
+| **Together Women's Health** | [OBGYN Physician, Oxford, Mississippi](https://jobseveryhour.com/job/obgyn-physician-oxford-mississippi-together-women-s-health-2/) | Oxford, MS, US | — | 2026-12-11 |
+| **GreenSky Administrative Services** | [Collections Specialist](https://jobseveryhour.com/job/collections-specialist-greensky-administrative-services/) | Atlanta, US | $18 - $20 an hour | 2026-12-11 |
 | **Anthropic** | [Grants Manager, Corporate Philanthropy](https://jobseveryhour.com/job/grants-manager-corporate-philanthropy-anthropic/) | San Francisco, CA | $265K - $295K | 2026-12-10 |
 | **Anthropic** | [Policy Development, Competition](https://jobseveryhour.com/job/policy-development-competition-anthropic/) | New York City, NY; San Francisco, CA; Washington, DC | $265K - $295K | 2026-12-10 |
 | **Openart** | [Human Resources Manager](https://jobseveryhour.com/job/hr-generalist-openart/) | San Francisco Bay Area | $250K - $300K | 2026-12-11 |
-| **Fal AI** | [Partner Marketing](https://jobseveryhour.com/job/partner-marketing-fal-ai/) | Remote - USA | $200K - $250K | 2026-12-11 |
+| **Fal AI** | [Partner Marketing](https://jobseveryhour.com/job/partner-marketing-fal-ai/) | Remote - USA | — | 2026-12-11 |
 | **Periodic Labs** | [Software Engineer, Autonomous Lab](https://jobseveryhour.com/job/software-engineer-autonomous-lab-periodic-labs/) | Menlo Park, CA | $300K - $350K | 2026-12-11 |
 | **Temple University Japan** | [Inaugural Director of the Center for Japanese Language and Open Rank Professor of Japanese](https://jobseveryhour.com/job/inaugural-director-of-the-center-for-japanese-language-and-o-temple-university-japan/) | Tokyo, Japan | — | 2026-12-11 |
 | **AIR Control Concepts** | [Commercial HVAC Service Technician](https://jobseveryhour.com/job/commercial-hvac-service-technician-air-control-concepts-21/) | Pittsburgh, PA | $35 - $50 an hour | 2026-12-11 |
@@ -70,12 +93,12 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **AIR Control Concepts** | [Commercial HVAC Service Technician](https://jobseveryhour.com/job/commercial-hvac-service-technician-air-control-concepts-26/) | Syracuse, NY | $35 - $55 an hour | 2026-12-11 |
 | **FST Technical Services** | [Senior Electrical Commissioning Engineer](https://jobseveryhour.com/job/senior-electrical-commissioning-engineer-fst-technical-services-2/) | Lehi, UT | $120K - $170K | 2026-12-11 |
 | **FST Technical Services** | [Senior Mechanical Commissioning Engineer](https://jobseveryhour.com/job/senior-mechanical-commissioning-engineer-fst-technical-services/) | Lehi, UT | $120K - $170K | 2026-12-11 |
+| **Intermountain Health** | [PRN Hospitalist Nocturnist](https://jobseveryhour.com/job/prn-hospitalist-nocturnist-intermountain-health/) | Intermountain Health Intermountain Medical Center, United States | — | 2026-12-11 |
 | **Private Client Select Insurance Services** | [Associate General Counsel](https://jobseveryhour.com/job/associate-general-counsel-private-client-select-insurance-services/) | new york, NY, USA | — | 2026-12-10 |
 | **American Institutes for Research** | [Senior Researcher, Transportation, Public Health, and Safety](https://jobseveryhour.com/job/senior-researcher-transportation-public-health-and-safety-american-institutes-for-research/) | US-Remote | $120K - $150K | 2026-12-10 |
 | **American Institutes for Research** | [Economist, Safety and Justice](https://jobseveryhour.com/job/economist-safety-and-justice-american-institutes-for-research/) | US-Remote | $100K - $115K | 2026-12-10 |
 | **ConductorAI** | [Forward Deployed Software Engineer](https://jobseveryhour.com/job/forward-deployed-software-engineer-conductorai-2/) | Honolulu, Hawaii | — | 2026-12-10 |
 | **ConductorAI** | [Customer Strategist](https://jobseveryhour.com/job/customer-strategist-conductorai/) | Honolulu, Hawaii | — | 2026-12-10 |
-| **Excel Dental** | [Associate General Dentist $900 / Day](https://jobseveryhour.com/job/associate-general-dentist-900-day-1-year-experience-required-excel-dental/) | Haverhill, MA, USA | $250K - $450K | 2026-12-10 |
 | **Anthropic** | [Enterprise Communications Specialist](https://jobseveryhour.com/job/enterprise-communications-specialist-anthropic/) | San Francisco, CA | $265K - $295K | 2026-12-10 |
 | **Openart** | [Senior/Staff Software Engineer, Enterprise AI Platform](https://jobseveryhour.com/job/senior-staff-software-engineer-enterprise-ai-platform-openart/) | San Carlos, California, USA | $300K - $600K | 2026-12-10 |
 | **Openart** | [Senior/Staff Software Engineer, Agent](https://jobseveryhour.com/job/senior-staff-software-engineer-agent-openart/) | San Carlos, California, USA | $300K - $600K | 2026-12-10 |
@@ -109,7 +132,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Account Executive, Beneficial Deployments - India](https://jobseveryhour.com/job/account-executive-beneficial-deployments-india-anthropic/) | Bangalore, India | — | 2026-12-10 |
 | **Affirm** | [Staff Machine Learning Engineer (Credit International ML)](https://jobseveryhour.com/job/staff-machine-learning-engineer-credit-international-ml-affirm-3/) | Remote Spain | €103K - €139K | 2026-12-10 |
 | **Anthropic** | [Security Architect, Applied AI](https://jobseveryhour.com/job/security-architect-applied-ai-anthropic-3/) | Paris, France | — | 2026-12-10 |
-| **Beam Up** | [Global People Ops Manager](https://jobseveryhour.com/job/global-people-ops-manager-beam-up/) | Remote USA East Coast | $120K - $140K | 2026-12-10 |
+| **Beam Up** | [Global People Ops Manager](https://jobseveryhour.com/job/global-people-ops-manager-beam-up/) | USA | $120K - $140K | 2026-12-10 |
 | **Anthropic** | [Security Architect, Applied AI](https://jobseveryhour.com/job/security-architect-applied-ai-anthropic/) | Munich, Germany | — | 2026-12-10 |
 | **Anthropic** | [Security Architect, Applied AI](https://jobseveryhour.com/job/security-architect-applied-ai-anthropic-2/) | London, UK | £190K - £230K | 2026-12-10 |
 | **Monzo** | [Senior Credit Analyst, Credit Decisioning Platform](https://jobseveryhour.com/job/senior-credit-analyst-credit-decisioning-platform-monzo/) | London; Remote (UK) | — | 2026-12-10 |
@@ -242,7 +265,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Redirect Health** | [Surgery Coordinator (Hybrid)](https://jobseveryhour.com/job/surgery-coordinator-hybrid-redirect-health-2/) | Phoenix, AZ | $23.88 an hour | 2026-12-08 |
 | **Archer** | [ITG Logistics Specialist](https://jobseveryhour.com/job/itg-logistics-specialist-archer/) | San Jose, California, United States | $30 - $35 an hour | 2026-12-08 |
 | **Anthropic** | [Technical Solutions Specialist, Data Operations](https://jobseveryhour.com/job/technical-solutions-specialist-data-operations-anthropic/) | New York City, NY; San Francisco, CA | $205K - $240K | 2026-12-08 |
-| **Ennoble Care** | [Dialysis APP for facilities (Texarkana, TX/AR)](https://jobseveryhour.com/job/dialysis-app-for-facilities-texarkana-tx-ar-ennoble-care/) | Texarkana, TX | $115K | 2026-12-08 |
+| **Ennoble Care** | [Dialysis Nurse Practitioner or Physician Assistant (Texarkana, TX/AR)](https://jobseveryhour.com/job/dialysis-app-for-facilities-texarkana-tx-ar-ennoble-care/) | Texarkana, TX | $115K | 2026-12-08 |
 | **ABACUS** | [Technician, Site Services](https://jobseveryhour.com/job/technician-site-services-abacus-4/) | New York, New York, United States | — | 2026-12-08 |
 | **Trainline** | [People Operations Advisor](https://jobseveryhour.com/job/people-operations-advisor-trainline/) | London | £35K - £40K | 2026-12-08 |
 | **ABACUS** | [Technician, Site Services](https://jobseveryhour.com/job/technician-site-services-abacus-3/) | Boston, Massachusetts, United States | — | 2026-12-08 |
@@ -287,29 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Research Engineer, Visual Safety](https://jobseveryhour.com/job/research-engineer-visual-safety-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $500K - $850K | 2026-12-07 |
 | **Anthropic** | [Partner Enablement Manager GSI](https://jobseveryhour.com/job/partner-enablement-manager-gsi-anthropic/) | San Francisco, CA / New York City, NY | $270K - $310K | 2026-12-07 |
 | **Pilot Fiber** | [Platform Engineer](https://jobseveryhour.com/job/platform-engineer-pilot-fiber/) | New York, NY | $150K - $225K | 2026-12-07 |
-| **Pilot Fiber** | [Product Engineer](https://jobseveryhour.com/job/product-engineer-pilot-fiber/) | New York, NY | $150K - $200K | 2026-12-07 |
-| **Anthropic** | [Supplier Industrialization Engineer](https://jobseveryhour.com/job/supplier-industrialization-engineer-anthropic/) | San Francisco, CA / New York City, NY | $320K - $405K | 2026-12-07 |
-| **Anthropic** | [Area Lead, Data Center Security - (Texas East)](https://jobseveryhour.com/job/area-lead-data-center-security-texas-east-anthropic/) | Dallas, TX | $270K - $290K | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-11/) | Baltimore, MD, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-16/) | Newark, NJ, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-12/) | New Orleans, LA, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-2/) | Salt Lake City, UT, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-3/) | BOSTON, MA, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-4/) | Dallas, TX, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-5/) | Detroit, MI, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-6/) | Raleigh, NC, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-7/) | Norfolk, VA, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-8/) | Minneapolis, MN, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-9/) | St. Louis, MO, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-10/) | Houston, TX, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-13/) | KANSAS CITY, MO, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-14/) | Atalnta, GA, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-15/) | Tampa, FL, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-17/) | Chicago, IL, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-18/) | San Antonio, TX, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-19/) | San Francisco, CA, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-20/) | Seattle, WA, USA · Remote | $40 - $45 an hour | 2026-12-07 |
-| **KRC Machine Tool Solutions** | [CNC Field Service Technician](https://jobseveryhour.com/job/cnc-field-service-technician-krc-machine-tool-solutions-21/) | Phoenix, AZ, USA · Remote | $40 - $45 an hour | 2026-12-07 |
 
 ## More
 
