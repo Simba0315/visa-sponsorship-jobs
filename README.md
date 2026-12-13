@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,989 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
+**7,990 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -224,7 +224,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Te Roopu Taurima** | [Kaiawhina (Support Worker), Part-time, Papatoetoe](https://jobseveryhour.com/job/kaiawhina-support-worker-part-time-papatoetoe-te-roopu-taurima/) | Papatoetoe, Auckland, New Zealand | $24 - $30 an hour | 2026-12-09 |
 | **Intermountain Health** | [Advanced Practice Provider-Pediatric Behavior Health](https://jobseveryhour.com/job/advanced-practice-provider-pediatric-behavior-health-intermountain-health/) | Primary Childrens at Taylorsville, United States | $68.59 - $87.64 an hour | 2026-12-09 |
 | **Intermountain Health** | [Advanced Practice Provider-Pediatric Behavior Health](https://jobseveryhour.com/job/advanced-practice-provider-pediatric-behavior-health-intermountain-health-2/) | Primary Childrens at Taylorsville, United States | $68.59 - $87.64 an hour | 2026-12-09 |
-| **Intermountain Health** | [Nurse Practitioner - Inboxology (Canyons Region)](https://jobseveryhour.com/job/nurse-practitioner-inboxology-canyons-region-intermountain-health/) | Vine Street Office Building, United States | $62.01 - $79.24 an hour | 2026-12-09 |
 | **SMMA** | [Architecture (Life Science/Lab Focused)](https://jobseveryhour.com/job/architecture-life-science-lab-focused-smma/) | Cambridge, Massachusetts, United States | $75K - $120K | 2026-12-09 |
 | **AIR Control Concepts** | [Mechanical Service Technician Level 3](https://jobseveryhour.com/job/mechanical-service-technician-level-3-air-control-concepts-2/) | Wichita, KS | $46 - $55 an hour | 2026-12-09 |
 | **Anthropic** | [Community Engagement Manager, Data Centres (United Kingdom)](https://jobseveryhour.com/job/community-engagement-manager-data-centres-united-kingdom-anthropic/) | London, UK | £165K - £185K | 2026-12-08 |
@@ -303,13 +302,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **AIR Control Concepts** | [Lead Commercial HVAC Service Technician](https://jobseveryhour.com/job/lead-commercial-hvac-service-technician-air-control-concepts-3/) | Louisville, KY | $40 - $55 an hour | 2026-12-08 |
 | **Haseltine Lake Kempner** | [Trainee Solicitor](https://jobseveryhour.com/job/trainee-solicitor-haseltine-lake-kempner/) | London, United Kingdom | — | 2026-12-08 |
 | **Userpilot** | [Mobile SDK Engineer](https://jobseveryhour.com/job/mobile-sdk-engineer-userpilot/) | Dublin, Ireland | — | 2026-12-08 |
+| **Intermountain Health** | [Malignant Hematology/Oncology, Bone Marrow Transplant Physician](https://jobseveryhour.com/job/malignant-hematology-oncology-bone-marrow-transplant-physici-intermountain-health/) | Intermountain Health LDS Hospital, United States | — | 2026-12-08 |
+| **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health-2/) | Utah Valley Clinic | $62.01 - $79.24 an hour | 2026-12-08 |
+| **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health-3/) | Intermountain Health Alta View Hospital, United States | $62.01 - $79.24 an hour | 2026-12-08 |
+| **Intermountain Health** | [Family Medicine APP](https://jobseveryhour.com/job/family-medicine-app-intermountain-health/) | Intermountain Health McKay-Dee Hospital, United States | $62.01 - $79.24 an hour | 2026-12-08 |
+| **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health-4/) | Intermountain Health McKay-Dee Hospital, United States | $62.01 - $79.24 an hour | 2026-12-08 |
 | **Anthropic** | [Compute & Infrastructure Counsel, Networks & Datacenter Operations](https://jobseveryhour.com/job/compute-infrastructure-counsel-networks-datacenter-operation-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $265K - $400K | 2026-12-07 |
 | **Anthropic** | [Engineering Manager, Commerce Platform](https://jobseveryhour.com/job/engineering-manager-commerce-platform-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $405K - $485K | 2026-12-07 |
 | **Verkada** | [Embedded Software Engineer - Access Control](https://jobseveryhour.com/job/embedded-software-engineer-access-control-verkada-3/) | San Mateo, CA United States | $150K - $300K | 2026-12-07 |
-| **Wheely** | [Senior Accounts Payable Accountant](https://jobseveryhour.com/job/senior-accounts-payable-accountant-wheely-5/) | Λευκωσία, Nicosia, Cyprus | — | 2026-12-07 |
-| **Anthropic** | [Research Engineer, Visual Safety](https://jobseveryhour.com/job/research-engineer-visual-safety-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $500K - $850K | 2026-12-07 |
-| **Anthropic** | [Partner Enablement Manager GSI](https://jobseveryhour.com/job/partner-enablement-manager-gsi-anthropic/) | San Francisco, CA / New York City, NY | $270K - $310K | 2026-12-07 |
-| **Pilot Fiber** | [Platform Engineer](https://jobseveryhour.com/job/platform-engineer-pilot-fiber/) | New York, NY | $150K - $225K | 2026-12-07 |
 
 ## More
 
