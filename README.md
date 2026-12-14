@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,990 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
+**7,992 open right now · updated 2026-12-14.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,9 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Anthropic** | [Cybersecurity Sales Specialist](https://jobseveryhour.com/job/cybersecurity-sales-specialist-anthropic-2/) | Tokyo, Japan | — | 2026-12-13 |
+| **Anthropic** | [Cybersecurity Sales Specialist](https://jobseveryhour.com/job/cybersecurity-sales-specialist-anthropic-3/) | Seoul, South Korea | — | 2026-12-13 |
+| **Anthropic** | [International Infrastructure Accounting](https://jobseveryhour.com/job/international-infrastructure-accounting-anthropic-2/) | Sydney, Australia | — | 2026-12-13 |
 | **The Segerdahl** | [Project Manager - Direct Mail](https://jobseveryhour.com/job/project-manager-direct-mail-the-segerdahl/) | Wheeling, IL, USA | — | 2026-12-11 |
 | **Anthropic** | [Policy Design Lead, Health](https://jobseveryhour.com/job/policy-design-lead-health-anthropic/) | New York City, NY; San Francisco, CA; Washington, DC | $285K - $330K | 2026-12-11 |
 | **Anthropic** | [Safeguards Enforcement Analyst, Geo Operations](https://jobseveryhour.com/job/safeguards-enforcement-analyst-geo-operations-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $245K - $285K | 2026-12-11 |
@@ -22,6 +25,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Flowgen Labs** | [AI Strategist](https://jobseveryhour.com/job/ai-strategist-flowgen-labs-2/) | San Francisco | $200K - $375K | 2026-12-12 |
 | **Ennoble Care** | [Nurse Practitioner/ Physician Assistant (Fayetteville, NC)](https://jobseveryhour.com/job/nurse-practitioner-physician-assistant-fayetteville-nc-ennoble-care/) | Fayetteville, NC | — | 2026-12-11 |
 | **Excel Dental** | [Associate General Dentist $900 / Day](https://jobseveryhour.com/job/associate-general-dentist-900-day-1-year-experience-required-excel-dental/) | Haverhill, MA, USA | $250K - $450K | 2026-12-11 |
+| **TGG Accounting** | [VP of Commercial Underwriting - Banking, onsite!](https://jobseveryhour.com/job/vp-of-commercial-underwriting-banking-onsite-tgg-accounting/) | Los Angeles, California, United States | $130K - $140K | 2026-12-12 |
 | **Anthropic** | [Recruiting Coordinator [contract]](https://jobseveryhour.com/job/recruiting-coordinator-contract-anthropic-2/) | London, UK | £101K | 2026-12-11 |
 | **LatchBio** | [Member of Technical Staff, Scientific Instrument Systems Engineering](https://jobseveryhour.com/job/member-of-technical-staff-scientific-instrument-systems-engi-latchbio/) | San Francisco, USA | — | 2026-12-11 |
 | **LatchBio** | [Member of Technical Staff, Computational Chemistry & Small Molecule Design](https://jobseveryhour.com/job/member-of-technical-staff-computational-chemistry-small-mole-latchbio/) | San Francisco, USA | — | 2026-12-11 |
@@ -42,6 +46,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Manager, Applied AI Engineer Specialists](https://jobseveryhour.com/job/manager-applied-ai-engineer-specialists-anthropic/) | London, UK | £255K - £325K | 2026-12-11 |
 | **Nametag** | [Senior iOS Engineer](https://jobseveryhour.com/job/senior-ios-engineer-nametag/) | Remote | $160K - $185K | 2026-12-11 |
 | **Anthropic** | [Program Manager, Corporate Accounting](https://jobseveryhour.com/job/program-manager-corporate-accounting-anthropic/) | San Francisco, CA | $270K - $315K | 2026-12-11 |
+| **Mosaic Pharmacy Services** | [Pharmacy Onboarding Enrollment Coordinator](https://jobseveryhour.com/job/pharmacy-onboarding-enrollment-coordinator-mosaic-pharmacy-services/) | Sterling, VA, USA · Remote | $26 - $28 an hour | 2026-12-11 |
 | **Cresco Labs** | [Processing Lead - 2nd Shift](https://jobseveryhour.com/job/processing-lead-2nd-shift-cresco-labs/) | Yellow Springs, OH | $19.50 an hour | 2026-12-11 |
 | **Anthropic** | [Discovery Operations Analyst](https://jobseveryhour.com/job/discovery-operations-analyst-anthropic/) | New York City, NY; San Francisco, CA; Washington, DC | $140K - $180K | 2026-12-11 |
 | **Eulerity** | [Web Development Engineer Intern](https://jobseveryhour.com/job/web-development-engineer-intern-eulerity/) | New York, New York | $18 - $20 an hour | 2026-12-11 |
@@ -305,11 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Intermountain Health** | [Malignant Hematology/Oncology, Bone Marrow Transplant Physician](https://jobseveryhour.com/job/malignant-hematology-oncology-bone-marrow-transplant-physici-intermountain-health/) | Intermountain Health LDS Hospital, United States | — | 2026-12-08 |
 | **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health-2/) | Utah Valley Clinic | $62.01 - $79.24 an hour | 2026-12-08 |
 | **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health-3/) | Intermountain Health Alta View Hospital, United States | $62.01 - $79.24 an hour | 2026-12-08 |
-| **Intermountain Health** | [Family Medicine APP](https://jobseveryhour.com/job/family-medicine-app-intermountain-health/) | Intermountain Health McKay-Dee Hospital, United States | $62.01 - $79.24 an hour | 2026-12-08 |
-| **Intermountain Health** | [Family Medicine APP - PRN](https://jobseveryhour.com/job/family-medicine-app-prn-intermountain-health-4/) | Intermountain Health McKay-Dee Hospital, United States | $62.01 - $79.24 an hour | 2026-12-08 |
-| **Anthropic** | [Compute & Infrastructure Counsel, Networks & Datacenter Operations](https://jobseveryhour.com/job/compute-infrastructure-counsel-networks-datacenter-operation-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $265K - $400K | 2026-12-07 |
-| **Anthropic** | [Engineering Manager, Commerce Platform](https://jobseveryhour.com/job/engineering-manager-commerce-platform-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $405K - $485K | 2026-12-07 |
-| **Verkada** | [Embedded Software Engineer - Access Control](https://jobseveryhour.com/job/embedded-software-engineer-access-control-verkada-3/) | San Mateo, CA United States | $150K - $300K | 2026-12-07 |
 
 ## More
 
