@@ -10,6 +10,11 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Ennoble Care** | [Certified Home Health Aide (Mercer County, NJ)](https://jobseveryhour.com/job/certified-home-health-aide-mercer-county-nj-ennoble-care-3/) | Mercer County, NJ | $20 an hour | 2026-12-18 |
+| **Ennoble Care** | [Part Time - Advanced Practice Provider(Washington County)](https://jobseveryhour.com/job/part-time-advanced-practice-provider-washington-county-ennoble-care-2/) | Hagerstown, MD | $120K - $140K | 2026-12-18 |
+| **Ennoble Care** | [Advanced Practice Provider (Delaware County)](https://jobseveryhour.com/job/advanced-practice-provider-delaware-county-ennoble-care-2/) | Delaware County, PA | $120K - $140K | 2026-12-18 |
+| **American Institutes for Research** | [Events and Workplace Operations Associate (Chicago, IL)](https://jobseveryhour.com/job/events-and-workplace-operations-associate-chicago-il-american-institutes-for-research/) | US-IL-Chicago | $25 - $30 an hour | 2026-12-18 |
+| **n8n** | [Partner Enablement Manager (Remote EMEA)](https://jobseveryhour.com/job/partner-enablement-manager-remote-emea-n8n/) | Germany · Remote | — | 2026-12-18 |
 | **Embedding Vc** | [Senior Product Designer — Workspace & Collaboration](https://jobseveryhour.com/job/senior-product-designer-workspace-collaboration-embedding-vc/) | San Carlos, CA | $200K - $350K | 2026-12-18 |
 | **Embedding Vc** | [Senior Product Designer — Growth](https://jobseveryhour.com/job/senior-product-designer-growth-embedding-vc/) | San Carlos, CA | $200K - $350K | 2026-12-18 |
 | **Embedding Vc** | [Senior Product Designer — Agentic Creation](https://jobseveryhour.com/job/senior-product-designer-agentic-creation-embedding-vc/) | San Carlos, CA | $200K - $350K | 2026-12-18 |
@@ -88,8 +93,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Trilon** | [Environmental Compliance Inspector](https://jobseveryhour.com/job/environmental-compliance-inspector-trilon/) | Salem, Virginia | $52K - $66K |  |
 | **Trilon** | [Senior Principal Engineer](https://jobseveryhour.com/job/senior-principal-engineer-trilon/) | Winston-Salem, North Carolina | $140K - $180K |  |
 | **Costello Medical** | [APAC HEOR Business Development Coordinator](https://jobseveryhour.com/job/apac-heor-business-development-coordinator-costello-medical/) | Singapore, Singapore, Singapore | — | 2026-12-17 |
+| **All Souls Church** | [HR Administrator](https://jobseveryhour.com/job/hr-administrator-all-souls-church/) | London, London, City of, United Kingdom | £30K - £34K | 2026-12-17 |
 | **Anthropic** | [Geopolitics Analyst, Policy](https://jobseveryhour.com/job/geopolitics-analyst-policy-anthropic/) | Washington, DC | $295K | 2026-12-16 |
-| **American Institutes for Research** | [Events and Workplace Operations Associate (Arlington, VA)](https://jobseveryhour.com/job/events-and-workplace-operations-associate-arlington-va-american-institutes-for-research/) | US-VA-Arlington | $25 - $30 an hour | 2026-12-16 |
 | **Anthropic** | [Corporate Counsel, Global Entity Management](https://jobseveryhour.com/job/corporate-counsel-global-entity-management-anthropic/) | San Francisco, CA / New York City, NY | $335K - $400K | 2026-12-16 |
 | **American Institutes for Research** | [Quantitative Researcher, Healthcare Systems, Value, & Policy](https://jobseveryhour.com/job/quantitative-researcher-healthcare-systems-value-policy-american-institutes-for-research-2/) | US-Remote / US-VA-Arlington / US-NC-Chapel Hill / US-IL-Chicago / US-CA-Sacramento / US-TX-Austin | $87K - $110K | 2026-12-16 |
 | **Kodiak** | [Senior Autonomy Software Engineer, Mapping](https://jobseveryhour.com/job/senior-autonomy-software-engineer-mapping-kodiak-2/) | Mountain View, CA | $170K - $210K | 2026-12-16 |
@@ -305,11 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **JFF** | [Development Coordinator](https://jobseveryhour.com/job/development-coordinator-jff/) | Flexible (Boston, DC, Oakland, Remote) | $64K - $72K | 2026-12-11 |
 | **Cortex** | [Senior Product Designer](https://jobseveryhour.com/job/senior-product-designer-cortex/) | Remote | $190K - $210K | 2026-12-11 |
 | **Anthropic** | [International Policy Lead, Technical Government Partnerships](https://jobseveryhour.com/job/international-policy-lead-technical-government-partnerships-anthropic-2/) | San Francisco, CA | $265K | 2026-12-11 |
-| **Anthropic** | [Manager, Applied AI Engineer Specialists](https://jobseveryhour.com/job/manager-applied-ai-engineer-specialists-anthropic/) | London, UK | £255K - £325K | 2026-12-11 |
-| **Nametag** | [Senior iOS Engineer](https://jobseveryhour.com/job/senior-ios-engineer-nametag/) | Remote | $160K - $185K | 2026-12-11 |
-| **Anthropic** | [Program Manager, Corporate Accounting](https://jobseveryhour.com/job/program-manager-corporate-accounting-anthropic/) | San Francisco, CA | $270K - $315K | 2026-12-11 |
-| **Mosaic Pharmacy Services** | [Pharmacy Onboarding Enrollment Coordinator](https://jobseveryhour.com/job/pharmacy-onboarding-enrollment-coordinator-mosaic-pharmacy-services/) | Sterling, VA, USA · Remote | $26 - $28 an hour | 2026-12-11 |
-| **Cresco Labs** | [Processing Lead - 2nd Shift](https://jobseveryhour.com/job/processing-lead-2nd-shift-cresco-labs/) | Yellow Springs, OH | $19.50 an hour | 2026-12-11 |
 
 ## More
 
