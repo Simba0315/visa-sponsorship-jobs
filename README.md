@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,983 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
+**7,975 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -41,6 +41,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Synthetic** | [Staff/Principal Software Engineer](https://jobseveryhour.com/job/staff-principal-software-engineer-synthetic/) | San Francisco | $300K - $350K | 2026-12-18 |
 | **Anthropic** | [Applied AI Architect, Cyber Partnerships](https://jobseveryhour.com/job/applied-ai-architect-cyber-partnerships-anthropic/) | San Francisco, CA / New York City, NY | $240K - $380K | 2026-12-18 |
 | **Ennoble Care** | [Certified Nursing Assistant (Arlington County, VA)](https://jobseveryhour.com/job/certified-nursing-assistant-arlington-county-va-ennoble-care-3/) | Arlington County, VA | $20 an hour | 2026-12-18 |
+| **Ballentine Partners** | [Senior Client Advisor](https://jobseveryhour.com/job/senior-client-advisor-ballentine-partners/) | Waltham, MA; Boston, MA | $165K | 2026-12-18 |
 | **Osmo** | [Senior Technical Evaluation Manager](https://jobseveryhour.com/job/senior-sensory-scientist-osmo/) | Elizabeth, NJ | $115K - $150K | 2026-12-18 |
 | **Anthropic** | [Contracts Manager](https://jobseveryhour.com/job/contracts-manager-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $140K - $180K | 2026-12-18 |
 | **Osmo** | [Manufacturing Compounder](https://jobseveryhour.com/job/manufacturing-compounder-osmo/) | Elizabeth, NJ | $25 - $31 an hour | 2026-12-18 |
@@ -198,6 +199,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Arcadia** | [Senior Data Analyst - Tariff Ops](https://jobseveryhour.com/job/senior-data-analyst-tariff-ops-arcadia/) | Chennai, India | — | 2026-12-15 |
 | **Lewis Energy** | [IT Intern](https://jobseveryhour.com/job/it-intern-lewis-energy/) | San Antonio, TX, US | — | 2026-12-16 |
 | **Blackhawk Technical College** | [Student Success Specialist](https://jobseveryhour.com/job/student-success-specialist-blackhawk-technical-college-2/) | Janesville, WI, US | — | 2026-12-16 |
+| **PeopleOne Health Medical Group PA** | [Primary Care Physician](https://jobseveryhour.com/job/primary-care-physician-peopleone-health-medical-group-pa-5/) | Tampa, FL, USA | $240K - $265K | 2026-12-15 |
 | **SRF Consulting** | [External Board Member – SRF Consulting Group](https://jobseveryhour.com/job/external-board-member-srf-consulting-group-srf-consulting/) | Minneapolis, MN, USA | — | 2026-12-15 |
 | **Kodiak** | [Director of Equity Administration](https://jobseveryhour.com/job/director-of-equity-administration-kodiak/) | Mountain View, CA | $210K - $255K | 2026-12-15 |
 | **Temple University Japan** | [Operations Administrative Assistant](https://jobseveryhour.com/job/operations-administrative-assistant-temple-university-japan/) | Tokyo, Japan | — | 2026-12-16 |
@@ -219,6 +221,10 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Ascend Rehab Services** | [Early Intervention Occupational Therapist](https://jobseveryhour.com/job/early-intervention-occupational-therapist-ascend-rehab-services-4/) | Napa, CA | $80K - $100K | 2026-12-16 |
 | **TGG Accounting** | [Design & Account Manager - Luxury Uniforms, Mostly Remote! LAS VEGAS](https://jobseveryhour.com/job/design-account-manager-luxury-uniforms-mostly-remote-las-veg-tgg-accounting/) | Las Vegas, Nevada, United States · Remote | $80K - $100K | 2026-12-16 |
 | **TGG Accounting** | [Accounting Supervisor - Construction, AMAZING benefits!](https://jobseveryhour.com/job/accounting-supervisor-construction-amazing-benefits-tgg-accounting/) | Gaithersburg, Maryland, United States | — | 2026-12-16 |
+| **Sorrel River Ranch** | [J1 & H2B In Country Seasonal Employees (April 1 - Dec 1 2027)](https://jobseveryhour.com/job/j1-h2b-in-country-seasonal-employees-april-1-dec-1-2027-sorrel-river-ranch/) | Moab, UT | — | 2026-12-16 |
+| **Animal Trust** | [Night Veterinary Surgeon - Part Time](https://jobseveryhour.com/job/night-veterinary-surgeon-part-time-animal-trust/) | Ellesmere Port, Cheshire, United Kingdom | £93K | 2026-12-16 |
+| **Animal Trust** | [Veterinary Surgeon](https://jobseveryhour.com/job/veterinary-surgeon-animal-trust-14/) | Birkenhead, Wirral, United Kingdom | £72K | 2026-12-16 |
+| **Animal Trust** | [Veterinary Surgeon - Part Time](https://jobseveryhour.com/job/veterinary-surgeon-part-time-animal-trust-2/) | Birkenhead, Wirral, United Kingdom | £72K | 2026-12-16 |
 | **Sumo Logic** | [Regional Sales Director - West](https://jobseveryhour.com/job/regional-sales-director-west-sumo-logic/) | Remote USA | $178K - $208K | 2026-12-15 |
 | **Anthropic** | [SOX and Internal Audit Lead, IT](https://jobseveryhour.com/job/sox-and-internal-audit-lead-it-anthropic/) | San Francisco, CA | $235K - $310K | 2026-12-15 |
 | **Anthropic** | [Director, State & Local Tax](https://jobseveryhour.com/job/director-state-local-tax-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $235K - $310K | 2026-12-15 |
@@ -231,6 +237,11 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Campus** | [Student Success Team Lead](https://jobseveryhour.com/job/student-success-team-lead-campus/) | Campus Austin | $72K - $82K | 2026-12-15 |
 | **Campus** | [Student Success Team Lead](https://jobseveryhour.com/job/student-success-team-lead-campus-2/) | Campus Atlanta | $65K - $75K | 2026-12-15 |
 | **Ennoble Care** | [Nurse Practitioner or Physician Assistant (Southaven, Mississippi)](https://jobseveryhour.com/job/nurse-practitioner-or-physician-assistant-southaven-mississi-ennoble-care/) | Southaven, MS | $105K - $125K | 2026-12-15 |
+| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander/) | Atlanta, GA, USA | $200K - $220K | 2026-12-15 |
+| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander-2/) | Chicago, IL, USA | $200K - $220K | 2026-12-15 |
+| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander-3/) | New York, NY, USA | $200K - $220K | 2026-12-15 |
+| **The Alexander** | [Manager](https://jobseveryhour.com/job/manager-the-alexander-4/) | San Francisco, CA, USA | $200K - $220K | 2026-12-15 |
+| **The Alexander** | [Associate Commercial Data Science Intern](https://jobseveryhour.com/job/associate-commercial-data-science-intern-the-alexander/) | New York, NY, USA | $30 an hour | 2026-12-15 |
 | **Odyssey Resorts** | [Housekeeper](https://jobseveryhour.com/job/housekeeper-odyssey-resorts-2/) | Lutsen, MN, USA | $17 - $21 an hour | 2026-12-15 |
 | **Docker** | [Senior Principal Product Manager, Enterprise Cloud & Hybrid Offerings](https://jobseveryhour.com/job/senior-principal-product-manager-enterprise-cloud-hybrid-off-docker/) | Seattle, WA · Remote | $280K - $320K | 2026-12-15 |
 | **Ennoble Care** | [Nurse Practitioner or Physician Assistant (Hattiesburg, Mississippi)](https://jobseveryhour.com/job/nurse-practitioner-or-physician-assistant-hattiesburg-missis-ennoble-care/) | Hattiesburg, MS | $105K - $125K | 2026-12-15 |
@@ -299,17 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Manager, Strategic Account Executive, Tech](https://jobseveryhour.com/job/manager-strategic-account-executive-tech-anthropic/) | New York City, NY; San Francisco, CA | $450K - $550K | 2026-12-14 |
 | **Archer** | [Line Service Technician](https://jobseveryhour.com/job/line-service-technician-archer/) | Hawthorne, California, United States | $17.16 - $23.60 an hour | 2026-12-14 |
 | **ResolveAI** | [Partner Product Marketing Manager](https://jobseveryhour.com/job/partner-product-marketing-manager-resolveai/) | San Francisco | — | 2026-12-14 |
-| **Fab2** | [Shop Lead](https://jobseveryhour.com/job/shop-lead-fab2/) | Lockhart | — | 2026-12-14 |
-| **Anthropic** | [Lead, Talent Development & Enablement](https://jobseveryhour.com/job/senior-program-lead-people-experience-enablement-anthropic/) | San Francisco, CA / New York City, NY | $240K - $295K | 2026-12-14 |
-| **Verkada** | [Sales Recruiting Manager](https://jobseveryhour.com/job/sales-recruiting-manager-verkada/) | London | — | 2026-12-14 |
-| **Anthropic** | [GTM Strategy & Ops, Frontier - Market Intelligence](https://jobseveryhour.com/job/gtm-strategy-ops-frontier-market-intelligence-anthropic/) | San Francisco, CA | $270K - $310K | 2026-12-14 |
-| **Harry's** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-harry-s/) | New York, NY | $127K - $160K | 2026-12-14 |
-| **Mammoth Brands** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-mammoth-brands/) | New York, NY | $127K - $160K | 2026-12-14 |
-| **Flamingo** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-flamingo/) | New York, NY | $127K - $160K | 2026-12-14 |
-| **Lume Deodorant** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-lume-deodorant/) | New York, NY | $127K - $160K | 2026-12-14 |
-| **Wheely** | [Senior Accounts Payable Accountant](https://jobseveryhour.com/job/senior-accounts-payable-accountant-wheely-6/) | Λευκωσία, Nicosia, Cyprus | — | 2026-12-14 |
-| **Cresco Labs** | [Inventory Control Agent](https://jobseveryhour.com/job/inventory-control-agent-cresco-labs-2/) | Indiantown, FL | $17 an hour | 2026-12-14 |
-| **Cresco Labs** | [Custodian](https://jobseveryhour.com/job/custodian-cresco-labs-2/) | Uxbridge, MA | $18 - $19 an hour | 2026-12-14 |
 
 ## More
 
