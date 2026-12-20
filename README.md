@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**7,984 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
+**7,983 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -20,7 +20,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Ennoble Care** | [Per Diem Hospice RN(Tulsa, OK)](https://jobseveryhour.com/job/per-diem-hospice-rn-tulsa-ok-ennoble-care/) | Tulsa, OK | $65 an hour | 2026-12-18 |
 | **Recidiviz** | [Senior Manager, Government Contracts & Capture](https://jobseveryhour.com/job/senior-manager-government-contracts-capture-recidiviz/) | Remote, USA | $131K | 2026-12-18 |
 | **Voltai** | [Partnerships](https://jobseveryhour.com/job/partnerships-voltai-careers/) | Palo Alto Office | — | 2026-12-18 |
-| **Excel Dental** | [Associate General Dentist $900 / Day](https://jobseveryhour.com/job/associate-general-dentist-900-day-1-year-experience-required-excel-dental/) | Haverhill, MA, USA | $250K - $450K | 2026-12-18 |
 | **Volunteers of America Colorado** | [Team Lead Case Manager](https://jobseveryhour.com/job/team-lead-case-manager-volunteers-of-america-colorado-2/) | Denver, CO, USA | $26 - $28 an hour | 2026-12-18 |
 | **Anthropic** | [Site Lead, Data Center Security Operations](https://jobseveryhour.com/job/site-lead-data-center-security-operations-anthropic/) | Lubbock, Texas | $270K - $290K | 2026-12-18 |
 | **DensityAI** | [Technical Intern (Summer & Fall 2027)](https://jobseveryhour.com/job/technical-intern-summer-fall-2027-densityai/) | Mountain View, CA | $122K - $125K | 2026-12-18 |
@@ -83,9 +82,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **AIR Control Concepts** | [Commercial HVAC Service Technician](https://jobseveryhour.com/job/commercial-hvac-service-technician-air-control-concepts-29/) | New Brunswick, NJ | $35 - $55 an hour | 2026-12-18 |
 | **AIR Control Concepts** | [Project Engineer](https://jobseveryhour.com/job/project-engineer-air-control-concepts/) | Tampa, FL | $70K | 2026-12-18 |
 | **Leading Path Consulting** | [Full Stack Developer (Python, JavaScript) - TS/SCI clearance required](https://jobseveryhour.com/job/full-stack-developer-python-javascript-ts-sci-clearance-requ-leading-path-consulting/) | Fort Belvoir, Virginia, United States | — | 2026-12-18 |
-| **Intermountain Health** | [Advance Practice Provider-Wound and Hyperbaric Medicine](https://jobseveryhour.com/job/advance-practice-provider-wound-and-hyperbaric-medicine-intermountain-health/) | Park City Clinic, United States | $60.63 - $77.48 an hour | 2026-12-18 |
-| **Intermountain Health** | [Medical Oncology - Physician](https://jobseveryhour.com/job/medical-oncology-physician-intermountain-health/) | Intermountain Health McKay-Dee Hospital, United States | — | 2026-12-18 |
-| **Intermountain Health** | [Inflammatory Bowel Disease Physician](https://jobseveryhour.com/job/inflammatory-bowel-disease-physician-intermountain-health/) | Intermountain Health Intermountain Medical Center, United States | $650K | 2026-12-18 |
 | **Temple University Japan** | [Library Assistant](https://jobseveryhour.com/job/library-assistant-temple-university-japan/) | Tokyo, Japan | — | 2026-12-18 |
 | **SMMA** | [HVAC Design Engineer (entry-level)](https://jobseveryhour.com/job/hvac-design-engineer-entry-level-smma/) | Cambridge, Massachusetts, United States | $75K - $95K | 2026-12-18 |
 | **SMMA** | [HVAC Mechanical Engineer](https://jobseveryhour.com/job/hvac-mechanical-engineer-smma/) | Cambridge, Massachusetts, United States | $100K - $145K | 2026-12-18 |
@@ -152,7 +148,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Insteel Industries** | [Procurement Specialist, Wire Rod](https://jobseveryhour.com/job/procurement-specialist-wire-rod-insteel-industries/) | Corporate, NC | — | 2026-12-17 |
 | **Trilon** | [Environmental Compliance Inspector](https://jobseveryhour.com/job/environmental-compliance-inspector-trilon/) | Salem, Virginia | $52K - $66K |  |
 | **Trilon** | [Senior Principal Engineer](https://jobseveryhour.com/job/senior-principal-engineer-trilon/) | Winston-Salem, North Carolina | $140K - $180K |  |
-| **Intermountain Health** | [ENT Physician](https://jobseveryhour.com/job/ent-physician-intermountain-health/) | Billings Downtown Clinic, United States | $515K | 2026-12-17 |
 | **Costello Medical** | [APAC HEOR Business Development Coordinator](https://jobseveryhour.com/job/apac-heor-business-development-coordinator-costello-medical/) | Singapore, Singapore, Singapore | — | 2026-12-17 |
 | **All Souls Church** | [HR Administrator](https://jobseveryhour.com/job/hr-administrator-all-souls-church/) | London, London, City of, United Kingdom | £30K - £34K | 2026-12-17 |
 | **AIR Control Concepts** | [Jr. Sales Engineer](https://jobseveryhour.com/job/jr-sales-engineer-air-control-concepts/) | Edison, NJ | $75K - $100K | 2026-12-17 |
@@ -224,8 +219,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Ascend Rehab Services** | [Early Intervention Occupational Therapist](https://jobseveryhour.com/job/early-intervention-occupational-therapist-ascend-rehab-services-4/) | Napa, CA | $80K - $100K | 2026-12-16 |
 | **TGG Accounting** | [Design & Account Manager - Luxury Uniforms, Mostly Remote! LAS VEGAS](https://jobseveryhour.com/job/design-account-manager-luxury-uniforms-mostly-remote-las-veg-tgg-accounting/) | Las Vegas, Nevada, United States · Remote | $80K - $100K | 2026-12-16 |
 | **TGG Accounting** | [Accounting Supervisor - Construction, AMAZING benefits!](https://jobseveryhour.com/job/accounting-supervisor-construction-amazing-benefits-tgg-accounting/) | Gaithersburg, Maryland, United States | — | 2026-12-16 |
-| **Intermountain Health** | [Advanced Practice Provider Neonatology](https://jobseveryhour.com/job/advanced-practice-provider-neonatology-intermountain-health-6/) | Intermountain Health Utah Valley Hospital | $68.42 - $87.42 an hour | 2026-12-16 |
-| **Intermountain Health** | [Part Time Advanced Practice Provider Neonatology](https://jobseveryhour.com/job/part-time-advanced-practice-provider-neonatology-intermountain-health/) | Intermountain Health Utah Valley Hospital | $68.42 - $87.42 an hour | 2026-12-16 |
 | **Sumo Logic** | [Regional Sales Director - West](https://jobseveryhour.com/job/regional-sales-director-west-sumo-logic/) | Remote USA | $178K - $208K | 2026-12-15 |
 | **Anthropic** | [SOX and Internal Audit Lead, IT](https://jobseveryhour.com/job/sox-and-internal-audit-lead-it-anthropic/) | San Francisco, CA | $235K - $310K | 2026-12-15 |
 | **Anthropic** | [Director, State & Local Tax](https://jobseveryhour.com/job/director-state-local-tax-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $235K - $310K | 2026-12-15 |
@@ -288,7 +281,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Freedom24** | [Execution Trader](https://jobseveryhour.com/job/execution-trader-freedom24/) | Limassol, Limassol, Cyprus | — | 2026-12-15 |
 | **Freedom24** | [Legal Entities Onboarding Specialist (KYC\KYB)](https://jobseveryhour.com/job/legal-entities-onboarding-specialist-kyc-kyb-freedom24/) | Limassol, Limassol, Cyprus | — | 2026-12-15 |
 | **Freedom24** | [Quantitative Risk Analyst (relocation to Cyprus)](https://jobseveryhour.com/job/quantitative-risk-analyst-relocation-to-cyprus-freedom24/) | Limassol, Limassol, Cyprus | — | 2026-12-15 |
-| **Intermountain Health** | [Advanced Practice Provider-Pediatric Behavior Health](https://jobseveryhour.com/job/advanced-practice-provider-pediatric-behavior-health-intermountain-health-3/) | Primary Childrens at Taylorsville, United States | $68.59 - $87.64 an hour | 2026-12-15 |
 | **Te Roopu Taurima** | [Part-time, Disability Support Worker, Te Kamo](https://jobseveryhour.com/job/part-time-disability-support-worker-te-kamo-te-roopu-taurima/) | Whangārei, Northland, New Zealand | $24 - $30 an hour | 2026-12-15 |
 | **Arondite** | [Data Engineer](https://jobseveryhour.com/job/data-engineer-arondite/) | London, England, United Kingdom | — | 2026-12-15 |
 | **Arondite** | [Lead Data Engineer](https://jobseveryhour.com/job/lead-data-engineer-arondite/) | London, England, United Kingdom | — | 2026-12-15 |
@@ -310,6 +302,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Fab2** | [Shop Lead](https://jobseveryhour.com/job/shop-lead-fab2/) | Lockhart | — | 2026-12-14 |
 | **Anthropic** | [Lead, Talent Development & Enablement](https://jobseveryhour.com/job/senior-program-lead-people-experience-enablement-anthropic/) | San Francisco, CA / New York City, NY | $240K - $295K | 2026-12-14 |
 | **Verkada** | [Sales Recruiting Manager](https://jobseveryhour.com/job/sales-recruiting-manager-verkada/) | London | — | 2026-12-14 |
+| **Anthropic** | [GTM Strategy & Ops, Frontier - Market Intelligence](https://jobseveryhour.com/job/gtm-strategy-ops-frontier-market-intelligence-anthropic/) | San Francisco, CA | $270K - $310K | 2026-12-14 |
+| **Harry's** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-harry-s/) | New York, NY | $127K - $160K | 2026-12-14 |
+| **Mammoth Brands** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-mammoth-brands/) | New York, NY | $127K - $160K | 2026-12-14 |
+| **Flamingo** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-flamingo/) | New York, NY | $127K - $160K | 2026-12-14 |
+| **Lume Deodorant** | [Lead Creative Producer](https://jobseveryhour.com/job/lead-creative-producer-lume-deodorant/) | New York, NY | $127K - $160K | 2026-12-14 |
+| **Wheely** | [Senior Accounts Payable Accountant](https://jobseveryhour.com/job/senior-accounts-payable-accountant-wheely-6/) | Λευκωσία, Nicosia, Cyprus | — | 2026-12-14 |
+| **Cresco Labs** | [Inventory Control Agent](https://jobseveryhour.com/job/inventory-control-agent-cresco-labs-2/) | Indiantown, FL | $17 an hour | 2026-12-14 |
+| **Cresco Labs** | [Custodian](https://jobseveryhour.com/job/custodian-cresco-labs-2/) | Uxbridge, MA | $18 - $19 an hour | 2026-12-14 |
 
 ## More
 
