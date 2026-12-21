@@ -10,6 +10,10 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Anthropic** | [International Revenue Accounting](https://jobseveryhour.com/job/international-revenue-accounting-anthropic/) | Dublin, IE | €140K - €170K | 2026-12-21 |
+| **Anthropic** | [Finance Systems, Senior Business Systems Analyst, Accounting (International)](https://jobseveryhour.com/job/finance-systems-senior-business-systems-analyst-accounting-i-anthropic/) | Dublin, IE | €150K - €195K | 2026-12-21 |
+| **Monzo** | [Principal, Business Borrowing & Underwriting](https://jobseveryhour.com/job/principal-business-borrowing-underwriting-monzo/) | London; Remote (UK) | — | 2026-12-21 |
+| **Temple University Japan** | [Junior Administrative Systems Support Specialist](https://jobseveryhour.com/job/junior-administrative-systems-support-specialist-temple-university-japan/) | Tokyo, Japan | — | 2026-12-21 |
 | **Anthropic** | [Finance Systems Integration Engineer](https://jobseveryhour.com/job/finance-systems-integration-engineer-anthropic/) | San Francisco, CA | $210K - $270K | 2026-12-19 |
 | **Anthropic** | [Research Operations, Security Labs](https://jobseveryhour.com/job/research-operations-security-labs-anthropic-2/) | San Francisco, CA | $210K - $260K | 2026-12-18 |
 | **Cartesia** | [Strategic Partnerships Manager](https://jobseveryhour.com/job/strategic-partnerships-manager-cartesia/) | *HQ - San Francisco, CA | $220K - $270K | 2026-12-19 |
@@ -306,10 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Wellbe Senior Medical** | [Nurse Practitioner - Lancaster PA, York PA, Cumberland County PA](https://jobseveryhour.com/job/nurse-practitioner-lancaster-pa-york-pa-cumberland-county-pa-wellbe-senior-medical/) | Pennsylvania, United States | $105K - $167K | 2026-12-15 |
 | **Wellbe Senior Medical** | [Nurse Practitioner - Danville PA, Wilkes-Barre PA, Williamsport PA](https://jobseveryhour.com/job/nurse-practitioner-danville-pa-wilkes-barre-pa-williamsport-wellbe-senior-medical/) | Pennsylvania, United States | $105K - $167K | 2026-12-15 |
 | **Wellbe Senior Medical** | [Nurse Practitioner - Allentown PA, Bethlehem PA, Easton PA and Lehigh Valley Region](https://jobseveryhour.com/job/nurse-practitioner-allentown-pa-bethlehem-pa-easton-pa-and-l-wellbe-senior-medical/) | Pennsylvania, United States | $105K - $167K | 2026-12-15 |
-| **AIR Control Concepts** | [Project Manager](https://jobseveryhour.com/job/project-manager-air-control-concepts-5/) | Norfolk, VA | $100K - $150K | 2026-12-15 |
-| **TGG Accounting** | [Director of Landscape Architecture](https://jobseveryhour.com/job/director-of-landscape-architecture-tgg-accounting/) | Montreal, Quebec, Canada | CA$140K - CA$150K | 2026-12-15 |
-| **TGG Accounting** | [Treasury Manager - Banking, hybrid/field based!](https://jobseveryhour.com/job/treasury-manager-banking-hybrid-field-based-tgg-accounting/) | Iowa Falls, Iowa, United States | — | 2026-12-15 |
-| **Fullers360** | [Shore Services Assistant (Permanent Full-time)](https://jobseveryhour.com/job/shore-services-assistant-permanent-full-time-fullers360/) | Auckland, New Zealand | $29 an hour | 2026-12-15 |
 
 ## More
 
