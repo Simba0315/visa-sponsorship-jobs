@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.
 
-**8,067 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
+**8,071 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **n8n** | [Talent Operations & Enablement Partner](https://jobseveryhour.com/job/talent-operations-enablement-partner-n8n/) | Germany · Remote | €70K - €120K | 2026-12-23 |
 | **Anthropic** | [Head of Strategy & Operations, Hiring Programs](https://jobseveryhour.com/job/head-of-strategy-operations-hiring-programs-anthropic/) | New York City, NY; San Francisco, CA / New York City, NY; Seattle, WA | $300K - $390K | 2026-12-22 |
 | **Benchling** | [HR Generalist](https://jobseveryhour.com/job/hr-generalist-benchling/) | San Francisco, CA | $133K - $166K | 2026-12-23 |
 | **Anthropic** | [Safeguards Enforcement Analyst, Account Abuse](https://jobseveryhour.com/job/safeguards-enforcement-analyst-account-abuse-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $245K - $285K | 2026-12-22 |
@@ -20,7 +21,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Designworks Talent** | [People Technology and Integrations Analyst](https://jobseveryhour.com/job/people-technology-and-integrations-analyst-designworks-talent/) | Bellevue, United States | $75K - $100K | 2026-12-22 |
 | **Anthropic** | [Technical Incident Manager, Safeguards](https://jobseveryhour.com/job/technical-incident-manager-safeguards-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $245K - $285K | 2026-12-22 |
 | **Addepar** | [Senior Product Manager - Platform Infrastructure](https://jobseveryhour.com/job/senior-product-manager-platform-infrastructure-addepar/) | New York, NY | $142K - $223K | 2026-12-22 |
-| **The Segerdahl** | [AI Engineer](https://jobseveryhour.com/job/ai-engineer-the-segerdahl/) | Wheeling, IL, USA | — | 2026-12-22 |
+| **The Segerdahl Corporation** | [AI Engineer](https://jobseveryhour.com/job/ai-engineer-the-segerdahl/) | Wheeling, IL, USA | — | 2026-12-22 |
 | **Kodiak** | [Senior AI Infrastructure Engineer - Model Training](https://jobseveryhour.com/job/senior-ai-infrastructure-engineer-model-training-kodiak-2/) | Mountain View, CA | $190K - $260K | 2026-12-22 |
 | **Anthropic** | [Commercial Counsel, Forward Deployed Engineering (FDE)](https://jobseveryhour.com/job/commercial-counsel-forward-deployed-engineering-fde-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $335K - $400K | 2026-12-22 |
 | **OpenArt** | [Senior Platform / Developer Productivity Engineer](https://jobseveryhour.com/job/senior-platform-developer-productivity-engineer-openart/) | San Carlos, California, USA | $180K - $250K | 2026-12-22 |
@@ -66,7 +67,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anthropic** | [Staff+ Security Engineer, Strategic Initiatives](https://jobseveryhour.com/job/staff-security-engineer-strategic-initiatives-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $485K - $625K | 2026-12-21 |
 | **Anthropic** | [Senior Privacy Counsel, EMEA](https://jobseveryhour.com/job/senior-privacy-counsel-emea-anthropic/) | Dublin, IE | €280K - €350K | 2026-12-21 |
 | **Anthropic** | [Biosecurity Policy Lead](https://jobseveryhour.com/job/biosecurity-policy-lead-anthropic/) | Washington, DC | $295K | 2026-12-21 |
-| **Anthropic** | [Lead Privacy Counsel](https://jobseveryhour.com/job/lead-privacy-counsel-anthropic/) | San Francisco, CA | $400K | 2026-12-21 |
+| **Anthropic** | [Lead Privacy Counsel](https://jobseveryhour.com/job/lead-privacy-counsel-anthropic/) | San Francisco, CA | $400K - $460K | 2026-12-21 |
 | **Anthropic** | [Community Platform & Analytics Architect](https://jobseveryhour.com/job/community-platform-analytics-architect-anthropic/) | San Francisco, CA / New York City, NY | $260K - $325K | 2026-12-21 |
 | **Linjer** | [Operations Coordinator](https://jobseveryhour.com/job/operations-coordinator-linjer/) | Hong Kong, HK | — | 2026-12-22 |
 | **TGG Accounting** | [EHS Director - Manufacturing, RELO offered, onsite!](https://jobseveryhour.com/job/ehs-director-manufacturing-relo-offered-onsite-tgg-accounting/) | Wilsonville, Oregon, United States | $150K - $170K | 2026-12-22 |
@@ -134,11 +135,12 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Cartesia** | [Strategic Partnerships Manager](https://jobseveryhour.com/job/strategic-partnerships-manager-cartesia/) | *HQ - San Francisco, CA | $220K - $270K | 2026-12-19 |
 | **Anthropic** | [Staff+ Hypervisor Engineer, Security Labs](https://jobseveryhour.com/job/staff-hypervisor-engineer-security-labs-anthropic/) | San Francisco, CA | $405K - $485K | 2026-12-18 |
 | **Anthropic** | [Financial Controls & Governance, Corporate Controllership](https://jobseveryhour.com/job/financial-controls-governance-corporate-controllership-anthropic/) | San Francisco, CA; Seattle, WA | $310K - $385K | 2026-12-18 |
-| **William Morris Endeavor Entertainment** | [Intern, The Wall Group](https://jobseveryhour.com/job/intern-the-wall-group-william-morris-endeavor-entertainment/) | London - The Strand, United Kingdom | — | 2026-12-19 |
+| **WME** | [Intern, The Wall Group](https://jobseveryhour.com/job/intern-the-wall-group-william-morris-endeavor-entertainment/) | London - The Strand, United Kingdom | — | 2026-12-19 |
 | **Anthropic** | [Order Management Lead](https://jobseveryhour.com/job/order-management-lead-anthropic/) | San Francisco, CA; Seattle, WA | $190K - $230K | 2026-12-18 |
 | **Recidiviz** | [Director of Market Expansion](https://jobseveryhour.com/job/director-of-market-expansion-recidiviz/) | Remote | $150K | 2026-12-18 |
 | **Ennoble Care** | [Per Diem Hospice RN(Tulsa, OK)](https://jobseveryhour.com/job/per-diem-hospice-rn-tulsa-ok-ennoble-care/) | Tulsa, OK | $65 an hour | 2026-12-18 |
 | **Recidiviz** | [Senior Manager, Government Contracts & Capture](https://jobseveryhour.com/job/senior-manager-government-contracts-capture-recidiviz/) | Remote, USA | $131K | 2026-12-18 |
+| **Voltai** | [Partnerships](https://jobseveryhour.com/job/partnerships-voltai-careers/) | Palo Alto Office | — | 2026-12-18 |
 | **Anthropic** | [Site Lead, Data Center Security Operations](https://jobseveryhour.com/job/site-lead-data-center-security-operations-anthropic/) | Lubbock, Texas | $270K - $290K | 2026-12-18 |
 | **DensityAI** | [Technical Intern (Summer & Fall 2027)](https://jobseveryhour.com/job/technical-intern-summer-fall-2027-densityai/) | Mountain View, CA | $122K - $125K | 2026-12-18 |
 | **Anthropic** | [Recruiter, Public Sector](https://jobseveryhour.com/job/recruiter-public-sector-anthropic/) | Washington, DC | $240K | 2026-12-18 |
@@ -308,8 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Ennoble Care** | [Nurse Practitioner or Physician Assistant (Baltimore City)](https://jobseveryhour.com/job/nurse-practitioner-or-physician-assistant-baltimore-city-ennoble-care/) | Baltimore, MD | $120K - $140K | 2026-12-16 |
 | **Anthropic** | [Research Scientist, Life Sciences (Infectious Disease)](https://jobseveryhour.com/job/research-scientist-life-sciences-infectious-disease-anthropic/) | San Francisco, CA / New York City, NY | $300K - $320K | 2026-12-16 |
 | **Reflection AI** | [MTS - Platform Foundations, Security](https://jobseveryhour.com/job/mts-platform-foundations-security-reflectionai/) | New York, NY | — | 2026-12-16 |
-| **Ennoble Care** | [Care Coordinator, Embedded (Dayton, OH)](https://jobseveryhour.com/job/care-coordinator-embedded-cincinnati-oh-ennoble-care-2/) | Dayton, OH | $19 an hour | 2026-12-16 |
-| **Reframe Systems** | [Buyer / Planner](https://jobseveryhour.com/job/buyer-planner-reframesystems/) | Billerica, MA | $85K - $110K | 2026-12-16 |
 
 ## More
 
