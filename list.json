@@ -1,6 +1,6 @@
 {
  "title": "Jobs with Visa Sponsorship (updated daily)",
- "intro": "Open jobs whose posting says the employer sponsors work visas, read from employers' own career pages and checked every hour. Always confirm the visa type and country with the employer before you apply.",
+ "intro": "Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.",
  "feed": "https://jobseveryhour.com/api/v1/lists/visa-sponsorship.json",
  "page": "https://jobseveryhour.com/perks/visa-sponsorship/",
  "more": [
@@ -37,5 +37,96 @@
    "https://jobseveryhour.com/with-salary/"
   ]
  ],
- "repo": "Simba0315/visa-sponsorship-jobs"
+ "repo": "Simba0315/visa-sponsorship-jobs",
+ "fields": [
+  [
+   "Engineering and IT",
+   "engineer|developer|software|\\bit\\b|data|scientist|architect|security|devops|machine learning|\\bai\\b|technician"
+  ],
+  [
+   "Healthcare",
+   "nurse|\\brn\\b|physician|therap|medical|clinic|health|pharmac|dent|surg|care\\b|patholog|psych|technologist|hospital"
+  ]
+ ],
+ "rest": "Other jobs",
+ "countries": [
+  [
+   "United States",
+   [
+    "United States"
+   ]
+  ],
+  [
+   "Canada",
+   [
+    "Canada"
+   ]
+  ],
+  [
+   "United Kingdom",
+   [
+    "United Kingdom"
+   ]
+  ],
+  [
+   "Europe",
+   [
+    "Germany",
+    "France",
+    "Ireland",
+    "Netherlands",
+    "Spain",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Switzerland",
+    "Austria",
+    "Italy",
+    "Denmark",
+    "Norway",
+    "Finland",
+    "Belgium",
+    "Czechia",
+    "Romania",
+    "Ukraine",
+    "Estonia",
+    "Lithuania",
+    "Greece",
+    "Bulgaria",
+    "Hungary",
+    "Serbia",
+    "Latvia",
+    "Cyprus",
+    "Montenegro",
+    "Moldova"
+   ]
+  ],
+  [
+   "Australia and New Zealand",
+   [
+    "Australia",
+    "New Zealand"
+   ]
+  ],
+  [
+   "Asia and the Gulf",
+   [
+    "Singapore",
+    "Japan",
+    "Hong Kong",
+    "South Korea",
+    "Taiwan",
+    "Malaysia",
+    "Thailand",
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Qatar",
+    "India",
+    "China",
+    "Vietnam",
+    "Philippines",
+    "Indonesia"
+   ]
+  ]
+ ]
 }
