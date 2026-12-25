@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,582 open · 495 of the newest below · updated December 25, 2026**
+**4,567 open · 497 of the newest below · updated December 25, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,9 +13,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Engineering and IT: United States](#engineering-and-it-united-states) | 112 |
+| [Engineering and IT: United States](#engineering-and-it-united-states) | 113 |
 | [Healthcare: United States](#healthcare-united-states) | 44 |
-| [Other jobs: United States](#other-jobs-united-states) | 187 |
+| [Other jobs: United States](#other-jobs-united-states) | 188 |
 | [Canada](#canada) | 1 |
 | [United Kingdom](#united-kingdom) | 54 |
 | [Europe](#europe) | 31 |
@@ -59,6 +59,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Capital One** | [Sr. Data Analyst - Retail Bank](https://jobseveryhour.com/job/sr-data-analyst-retail-bank-capital-one-2/) | McLean, VA; Richmond, VA | $111K - $127K | Dec 21 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1" rel="nofollow">Apply</a> |
 | **Capital One** | [Manager, Data Analysis - Card](https://jobseveryhour.com/job/manager-data-analysis-card-capital-one/) | McLean, VA; Richmond, VA; Chicago, IL | $150K - $171K | Dec 21 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Data-Analysis---Card_R1008091-1" rel="nofollow">Apply</a> |
 | **McKesson** | [Data Scientist](https://jobseveryhour.com/job/data-scientist-mckesson/) | Texas, United States; Remote | $92K - $153K | Dec 21 | <a href="https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-Remote/Data-Scientist_JR0152158" rel="nofollow">Apply</a> |
+| **RTX** | [Senior Principal Software Engineer - Boeing Displays (Onsite)](https://jobseveryhour.com/job/senior-principal-software-engineer-boeing-displays-onsite-rtx/) | cedar rapids, Iowa, United States of America | $132K - $252K | Dec 19 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Senior-Principal-Software-Engineer---Boeing-Displays--Onsite-_01894501" rel="nofollow">Apply</a> |
 | **Eulerity** | [Forward Deployed Engineer Intern](https://jobseveryhour.com/job/forward-deployed-engineer-intern-eulerity/) | New York, New York | $18 - $20 an hour | Dec 18 | <a href="https://job-boards.greenhouse.io/eulerity/jobs/4737533006" rel="nofollow">Apply</a> |
 | **Eulerity** | [AI-First Product Manager Intern](https://jobseveryhour.com/job/ai-first-product-manager-intern-eulerity/) | New York, New York | $18 - $20 an hour | Dec 18 | <a href="https://job-boards.greenhouse.io/eulerity/jobs/4737530006" rel="nofollow">Apply</a> |
 | **Synthetic** | [Staff/Principal Software Engineer](https://jobseveryhour.com/job/staff-principal-software-engineer-synthetic/) | San Francisco | $300K - $350K | Dec 18 | <a href="https://jobs.ashbyhq.com/synthetic/8a6ba5a3-3e74-45fb-9b72-e373f259b1ef" rel="nofollow">Apply</a> |
@@ -89,6 +90,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **LatchBio** | [AI Biologist - Neurology (Preclinical)](https://jobseveryhour.com/job/ai-biologist-neurology-preclinical-latchbio/) | San Francisco (preferred) · Remote | $140K - $180K | Dec 15 | <a href="https://jobs.ashbyhq.com/LatchBio/02845af3-66fd-41a4-b782-9a25f16651ff" rel="nofollow">Apply</a> |
 | **LatchBio** | [AI Biologist - Neurology (Clinical Trials)](https://jobseveryhour.com/job/ai-biologist-neurology-clinical-trials-latchbio/) | San Francisco (preferred) · Remote | $140K - $180K | Dec 15 | <a href="https://jobs.ashbyhq.com/LatchBio/de3e5286-0e20-442e-a0f1-e7d0be2eab74" rel="nofollow">Apply</a> |
 | **Fal AI** | [Senior Data Scientist, Growth (Acquisition)](https://jobseveryhour.com/job/senior-data-scientist-growth-acquisition-fal-ai/) | San Francisco | $190K - $230K | Dec 15 | <a href="https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014" rel="nofollow">Apply</a> |
+| **RTX** | [Senior Avionics Systems Engineer (ONSITE)](https://jobseveryhour.com/job/senior-avionics-systems-engineer-onsite-rtx-4/) | melbourne, Florida, United States of America · and 1 more | $87K - $165K | Dec 14 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Senior-Avionics-Systems-Engineer--ONSITE-_01894674" rel="nofollow">Apply</a> |
 | **Sauna.ai** | [Forward Deployed Engineer](https://jobseveryhour.com/job/forward-deployed-engineer-sauna-ai/) | San Francisco | $150K - $250K | Dec 12 | <a href="https://jobs.ashbyhq.com/sauna.ai/aa78d487-4a6d-4445-8a6c-380e1eca0aec" rel="nofollow">Apply</a> |
 | **Wayve** | [Senior Software Engineer, Embedded Automotive Platforms](https://jobseveryhour.com/job/senior-software-engineer-embedded-automotive-platforms-wayve/) | Sunnyvale, California USA | $200K - $250K | Dec 12 | <a href="https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419" rel="nofollow">Apply</a> |
 | **LatchBio** | [Member of Technical Staff, Scientific Instrument Systems Engineering](https://jobseveryhour.com/job/member-of-technical-staff-scientific-instrument-systems-engi-latchbio/) | San Francisco, USA | — | Dec 11 | <a href="https://jobs.ashbyhq.com/LatchBio/ce2dd3d3-7602-4294-b5cd-e716127da6af" rel="nofollow">Apply</a> |
@@ -138,7 +140,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Wayve** | [Director of Security](https://jobseveryhour.com/job/director-of-security-wayve-2/) | Sunnyvale, California USA · and 1 more | $298K - $370K | Dec 1 | <a href="https://jobs.ashbyhq.com/wayve/54f088ee-89db-4f92-8bfe-bdf39bb14c2a" rel="nofollow">Apply</a> |
 | **Parallel Web Systems** | [Analytics Engineer](https://jobseveryhour.com/job/analytics-engineer-parallel/) | Palo Alto | $150K - $300K | Dec 1 | <a href="https://jobs.ashbyhq.com/parallel/31b2eb9b-4213-45f5-8fc4-2b51148460dd" rel="nofollow">Apply</a> |
 | **RTX** | [Senior Avionics Systems Engineer - GNSS (ONSITE)](https://jobseveryhour.com/job/senior-avionics-systems-engineer-gnss-onsite-rtx/) | 795 W Nasa Blvd, Melbourne, FL | $87K - $165K | Dec 1 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Senior-Avionics-Systems-Engineer---GNSS--ONSITE-_01876115" rel="nofollow">Apply</a> |
-| **RTX** | [Senior Avionics Systems Engineer (ONSITE)](https://jobseveryhour.com/job/senior-avionics-systems-engineer-onsite-rtx-2/) | 1344 S Babcock St, Melbourne, FL | $87K - $165K | Dec 1 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Senior-Avionics-Systems-Engineer--ONSITE-_01888521" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -265,6 +266,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **myKaarma** | [Customer Support Specialist](https://jobseveryhour.com/job/customer-support-specialist-mykaarma/) | Long Beach, CA; Pittsburgh, PA | $21.61 - $27.01 an hour | Dec 16 | <a href="https://ats.rippling.com/mykaarma/jobs/8ecdc2c9-287f-48dc-8f4d-e2e31875a40f" rel="nofollow">Apply</a> |
 | **The International School of San Francisco** | [French Teacher - Maternelle & Lower School](https://jobseveryhour.com/job/french-teacher-maternelle-lower-school-the-international-school-of-san-francisco/) | San Francisco, CA | $72K - $122K | Dec 17 | <a href="https://frenchamericaninternationalschool.applytojob.com/apply/a58s9p3T89/French-Teacher-Maternelle-Lower-School" rel="nofollow">Apply</a> |
 | **WSU** | [Postdoctoral Research Associate - Sustainable & Circular Polymer Materials](https://jobseveryhour.com/job/postdoctoral-research-associate-sustainable-circular-polymer-wsu/) | Pullman, WA | $62K | Dec 17 | <a href="https://wsu.wd5.myworkdayjobs.com/WSU_Jobs/job/Pullman-WA/Postdoctoral-Research-Associate---Sustainable---Circular-Polymer-Materials_R-15573" rel="nofollow">Apply</a> |
+| **RTX** | [Continuous Improvement (CI) Manager (Hybrid)](https://jobseveryhour.com/job/continuous-improvement-ci-manager-hybrid-rtx/) | troy, Ohio, United States of America; rome, New York, United States of America | $87K - $165K | Dec 17 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OH-TROY-101--101-Waco-St--WACO/Continuous-Improvement--CI--Manager--Hybrid-_01894485" rel="nofollow">Apply</a> |
 | **Voltai** | [Enterprise Program Manager](https://jobseveryhour.com/job/enterprise-program-manager-voltai-careers-2/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/de936463-b997-47e2-b614-476548912201" rel="nofollow">Apply</a> |
 | **Voltai** | [Marketing Lead](https://jobseveryhour.com/job/marketing-lead-voltai-careers/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/e0467a26-3504-48b1-b4b2-2e35a72d206b" rel="nofollow">Apply</a> |
 | **Voltai** | [Technical Program Manager](https://jobseveryhour.com/job/technical-program-manager-voltai-careers/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/5a9d1b25-d6bc-401a-8ca7-48e970634ffc" rel="nofollow">Apply</a> |
