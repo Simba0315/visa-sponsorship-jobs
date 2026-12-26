@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,578 open · 495 of the newest below · updated December 26, 2026**
+**4,568 open · 493 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,20 +13,21 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Engineering and IT: United States](#engineering-and-it-united-states) | 116 |
+| [Engineering and IT: United States](#engineering-and-it-united-states) | 113 |
 | [Healthcare: United States](#healthcare-united-states) | 44 |
-| [Other jobs: United States](#other-jobs-united-states) | 187 |
+| [Other jobs: United States](#other-jobs-united-states) | 186 |
 | [Canada](#canada) | 1 |
 | [United Kingdom](#united-kingdom) | 49 |
-| [Europe](#europe) | 31 |
+| [Europe](#europe) | 32 |
 | [Australia and New Zealand](#australia-and-new-zealand) | 5 |
-| [Asia and the Gulf](#asia-and-the-gulf) | 48 |
+| [Asia and the Gulf](#asia-and-the-gulf) | 49 |
 | [Other countries](#other-countries) | 14 |
 
 ## Engineering and IT: United States
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Anthropic** | [Legal Program Manager, AI Model Development](https://jobseveryhour.com/job/legal-program-manager-ai-model-development-anthropic/) | San Francisco, CA; New York City, NY | $180K - $225K | Dec 26 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5516474008" rel="nofollow">Apply</a> |
 | **FlowGen Labs** | [AI Strategist](https://jobseveryhour.com/job/ai-strategist-flowgen-labs-4/) | San Francisco | $200K - $375K | Dec 26 | <a href="https://jobs.ashbyhq.com/FlowGen%20Labs/3f59168d-ff0f-457a-bec5-1357fc405338" rel="nofollow">Apply</a> |
 | **FlowGen Labs** | [GTM Engineer](https://jobseveryhour.com/job/gtm-engineer-flowgen-labs-3/) | San Francisco | $150K - $250K | Dec 26 | <a href="https://jobs.ashbyhq.com/FlowGen%20Labs/f79f812f-cab5-4812-985e-b0fa6c5b2029" rel="nofollow">Apply</a> |
 | **FlowGen Labs** | [Forward Deployed Engineer](https://jobseveryhour.com/job/forward-deployed-engineer-flowgen-labs-3/) | San Francisco | $200K - $375K | Dec 26 | <a href="https://jobs.ashbyhq.com/FlowGen%20Labs/515a1d76-85d8-472d-9a38-26e0362af44c" rel="nofollow">Apply</a> |
@@ -48,9 +49,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Anthropic** | [US Public Sector Compliance, Security GRC](https://jobseveryhour.com/job/us-public-sector-compliance-security-grc-anthropic-2/) | San Francisco, CA; New York City, NY | $255K - $270K | Dec 22 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5517542008" rel="nofollow">Apply</a> |
 | **Anthropic** | [Worker Operations Manager, Human Data](https://jobseveryhour.com/job/worker-operations-manager-human-data-anthropic/) | San Francisco, CA; New York City, NY | $270K - $365K | Dec 22 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5508454008" rel="nofollow">Apply</a> |
 | **Anthropic** | [Applied AI Architect, Financial Institutions (FSI)](https://jobseveryhour.com/job/applied-ai-architect-financial-institutions-fsi-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Washington, DC | $240K - $315K | Dec 22 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5472099008" rel="nofollow">Apply</a> |
-| **Anthropic** | [IT General Controls Lead, Finance Technology](https://jobseveryhour.com/job/it-general-controls-lead-finance-technology-anthropic/) | San Francisco, CA; Seattle, WA | — | Dec 22 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5516268008" rel="nofollow">Apply</a> |
 | **OpenArt** | [Senior Security Engineer](https://jobseveryhour.com/job/senior-security-engineer-openart/) | San Carlos, California, USA | $180K - $250K | Dec 22 | <a href="https://jobs.ashbyhq.com/openart/56b06a6a-18d5-4003-a35e-a1f99e360fdb" rel="nofollow">Apply</a> |
-| **Anthropic** | [Staff+ Security Engineer, Strategic Initiatives](https://jobseveryhour.com/job/staff-security-engineer-strategic-initiatives-anthropic/) | New York City, NY; San Francisco, CA; Seattle, WA | $485K - $625K | Dec 21 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5515268008" rel="nofollow">Apply</a> |
 | **Capital One** | [Staff Full-stack Engineer (Director IC) - Enterprise Data Platform](https://jobseveryhour.com/job/staff-full-stack-engineer-director-ic-enterprise-data-platfo-capital-one/) | San Francisco, CA, United States; San Jose, CA | $294K - $335K | Dec 22 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-Full-stack-Engineer--Director-IC----Enterprise-Data-Platform_R1008094-1" rel="nofollow">Apply</a> |
 | **Verkada** | [Hardware Engineer (Summer Co-Op 2027)](https://jobseveryhour.com/job/hardware-engineer-summer-co-op-2027-verkada/) | San Mateo, CA United States | $45 an hour | Dec 21 | <a href="https://job-boards.greenhouse.io/verkada/jobs/5331186007" rel="nofollow">Apply</a> |
 | **Preference Model** | [Member of Technical Staff - Research Engineer, Evals & RL Environments](https://jobseveryhour.com/job/member-of-technical-staff-research-engineer-evals-preference-model/) | San Francisco | $200K - $350K | Dec 21 | <a href="https://jobs.ashbyhq.com/Preference-Model/abd8ec1e-9c30-404a-9045-b6114b508507" rel="nofollow">Apply</a> |
@@ -141,8 +140,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Wayve** | [Director of Security](https://jobseveryhour.com/job/director-of-security-wayve-2/) | Sunnyvale, California USA · and 1 more | $298K - $370K | Dec 1 | <a href="https://jobs.ashbyhq.com/wayve/54f088ee-89db-4f92-8bfe-bdf39bb14c2a" rel="nofollow">Apply</a> |
 | **Parallel Web Systems** | [Analytics Engineer](https://jobseveryhour.com/job/analytics-engineer-parallel/) | Palo Alto | $150K - $300K | Dec 1 | <a href="https://jobs.ashbyhq.com/parallel/31b2eb9b-4213-45f5-8fc4-2b51148460dd" rel="nofollow">Apply</a> |
 | **RTX** | [Senior Avionics Systems Engineer - GNSS (ONSITE)](https://jobseveryhour.com/job/senior-avionics-systems-engineer-gnss-onsite-rtx/) | 795 W Nasa Blvd, Melbourne, FL | $87K - $165K | Dec 1 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Senior-Avionics-Systems-Engineer---GNSS--ONSITE-_01876115" rel="nofollow">Apply</a> |
-| **HUD** | [Research Engineer, Simulation](https://jobseveryhour.com/job/research-engineer-simulation-hud/) | San Francisco | $135K - $230K | Nov 30 | <a href="https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f" rel="nofollow">Apply</a> |
-| **Periodic Labs** | [Senior Controls Engineer](https://jobseveryhour.com/job/controls-engineer-periodic-labs/) | Menlo Park, CA | $200K - $250K | Nov 30 | <a href="https://jobs.ashbyhq.com/periodic-labs/746ee2bc-86e3-4686-9d38-d15be5d69de5" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -222,7 +219,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **n8n** | [Low-touch Customer Success Manager - Remote (US Central)](https://jobseveryhour.com/job/customer-success-manager-guided-west-coast-n8n/) | Texas, United States · Remote | $106K - $117K | Dec 22 | <a href="https://jobs.ashbyhq.com/n8n/4b44cb99-be47-425c-bba6-8f9976c71ca8" rel="nofollow">Apply</a> |
 | **Legion Health** | [Head of Consumer Growth (backed by Y Combinator, $5M+ ARR, $23M+ raised)](https://jobseveryhour.com/job/head-of-consumer-growth-backed-by-y-combinator-5m-arr-23m-ra-legion-health/) | San Francisco | $190K - $300K | Dec 22 | <a href="https://jobs.ashbyhq.com/legionhealth/241da102-d6ee-4bfb-9676-d167b8390d0f" rel="nofollow">Apply</a> |
 | **Specialty1 Partners** | [Endodontist Opening](https://jobseveryhour.com/job/endodontist-opening-specialty1-partners-36/) | Mountain View, California, United States · and 10 more | — | Dec 22 | <a href="https://job-boards.greenhouse.io/specialty1/jobs/4738122006" rel="nofollow">Apply</a> |
-| **Anthropic** | [Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms](https://jobseveryhour.com/job/enforcement-lead-agentic-alignment-and-frontier-technical-ha-anthropic/) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | $245K - $285K | Dec 22 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5514581008" rel="nofollow">Apply</a> |
 | **Retell AI** | [Enterprise Account Manager](https://jobseveryhour.com/job/enterprise-account-manager-retell-ai/) | San Francisco Bay Area | $180K - $220K | Dec 21 | <a href="https://jobs.ashbyhq.com/retell-ai/9aa8d331-f2d5-4b9a-b17a-c95e217426ee" rel="nofollow">Apply</a> |
 | **myKaarma** | [Senior Product Designer](https://jobseveryhour.com/job/senior-product-designer-mykaarma/) | Long Beach, CA | $100K - $115K | Dec 21 | <a href="https://ats.rippling.com/mykaarma/jobs/fa9229d6-f62b-4aef-8ff6-6564b7292db9" rel="nofollow">Apply</a> |
 | **Retell AI** | [Senior Billing Manager](https://jobseveryhour.com/job/senior-billing-manager-retell-ai/) | San Francisco Bay Area | $190K - $290K | Dec 21 | <a href="https://jobs.ashbyhq.com/retell-ai/d878bd9b-196f-4fb6-a033-cb37eb7e7301" rel="nofollow">Apply</a> |
@@ -459,6 +455,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Anthropic** | [Commercial Counsel, EMEA](https://jobseveryhour.com/job/commercial-counsel-emea-anthropic/) | Dublin, IE | €210K - €280K | Dec 26 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5519911008" rel="nofollow">Apply</a> |
 | **Polarsteps** | [Team Lead, Editorial and Internationalization](https://jobseveryhour.com/job/team-lead-editorial-and-internationalization-polarsteps/) | Amsterdam | €85K - €95K | Dec 23 | <a href="https://jobs.ashbyhq.com/polarsteps/960fe51f-560e-4413-9255-659d4d1d0bf4" rel="nofollow">Apply</a> |
 | **n8n** | [Talent Operations & Enablement Partner](https://jobseveryhour.com/job/talent-operations-enablement-partner-n8n/) | Germany · Remote | €70K - €120K | Dec 23 | <a href="https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d" rel="nofollow">Apply</a> |
 | **BlockTech** | [Quantitative Developer, Pricing, Python](https://jobseveryhour.com/job/quantitative-developer-pricing-python-blocktech/) | Amsterdam | — | Dec 22 | <a href="https://jobs.ashbyhq.com/blocktech/15d042b3-077c-49aa-b3fc-77993ab865f3" rel="nofollow">Apply</a> |
@@ -509,6 +506,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Anthropic** | [Commercial Counsel, Japan](https://jobseveryhour.com/job/commercial-counsel-japan-anthropic/) | Tokyo, Japan | — | Dec 26 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5519906008" rel="nofollow">Apply</a> |
 | **Elevate** | [Art Teacher](https://jobseveryhour.com/job/art-teacher-elevate-19/) | Guangzhou, Guangdong Province, China · and 2 more | — | Dec 25 | <a href="https://apply.workable.com/j/5A872E05B1" rel="nofollow">Apply</a> |
 | **Elevate** | [Kindergarten English Teacher](https://jobseveryhour.com/job/kindergarten-english-teacher-elevate-70/) | Chengdu, Sichuan, China · and 1 more | — | Dec 25 | <a href="https://apply.workable.com/j/FD94ADE3E6" rel="nofollow">Apply</a> |
 | **Elevate** | [English ESL Teacher](https://jobseveryhour.com/job/english-esl-teacher-elevate-44/) | Chengdu, Sichuan, China · and 5 more | — | Dec 24 | <a href="https://apply.workable.com/j/6103DF9BB2" rel="nofollow">Apply</a> |
