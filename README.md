@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,567 open · 497 of the newest below · updated December 25, 2026**
+**4,578 open · 495 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,20 +13,21 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Engineering and IT: United States](#engineering-and-it-united-states) | 113 |
+| [Engineering and IT: United States](#engineering-and-it-united-states) | 116 |
 | [Healthcare: United States](#healthcare-united-states) | 44 |
-| [Other jobs: United States](#other-jobs-united-states) | 188 |
+| [Other jobs: United States](#other-jobs-united-states) | 187 |
 | [Canada](#canada) | 1 |
-| [United Kingdom](#united-kingdom) | 54 |
+| [United Kingdom](#united-kingdom) | 49 |
 | [Europe](#europe) | 31 |
 | [Australia and New Zealand](#australia-and-new-zealand) | 5 |
-| [Asia and the Gulf](#asia-and-the-gulf) | 47 |
+| [Asia and the Gulf](#asia-and-the-gulf) | 48 |
 | [Other countries](#other-countries) | 14 |
 
 ## Engineering and IT: United States
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **River AI** | [Infrastructure Engineer, Hardware](https://jobseveryhour.com/job/infrastructure-engineer-hardware-river-ai-inc/) | Palo Alto, CA; Austin, TX | $200K - $360K | Dec 25 | <a href="https://job-boards.greenhouse.io/riverai/jobs/4568832009" rel="nofollow">Apply</a> |
 | **HUD** | [Product Engineer](https://jobseveryhour.com/job/product-engineer-hud/) | San Francisco | $100K - $225K | Dec 24 | <a href="https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f" rel="nofollow">Apply</a> |
 | **Capital One** | [Full-stack Engineer 5](https://jobseveryhour.com/job/full-stack-engineer-5-capital-one-28/) | McLean, VA; Richmond, VA · and 9 more | $209K - $238K | Dec 24 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002483-2" rel="nofollow">Apply</a> |
 | **Vizcom** | [Research Engineer, Design to Manufacturing](https://jobseveryhour.com/job/research-engineer-design-to-manufacturing-vizcom/) | San Francisco | — | Dec 23 | <a href="https://jobs.ashbyhq.com/vizcom/ac69dcf5-c1a9-43ae-ba61-18ac42a775ce" rel="nofollow">Apply</a> |
@@ -140,6 +141,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Wayve** | [Director of Security](https://jobseveryhour.com/job/director-of-security-wayve-2/) | Sunnyvale, California USA · and 1 more | $298K - $370K | Dec 1 | <a href="https://jobs.ashbyhq.com/wayve/54f088ee-89db-4f92-8bfe-bdf39bb14c2a" rel="nofollow">Apply</a> |
 | **Parallel Web Systems** | [Analytics Engineer](https://jobseveryhour.com/job/analytics-engineer-parallel/) | Palo Alto | $150K - $300K | Dec 1 | <a href="https://jobs.ashbyhq.com/parallel/31b2eb9b-4213-45f5-8fc4-2b51148460dd" rel="nofollow">Apply</a> |
 | **RTX** | [Senior Avionics Systems Engineer - GNSS (ONSITE)](https://jobseveryhour.com/job/senior-avionics-systems-engineer-gnss-onsite-rtx/) | 795 W Nasa Blvd, Melbourne, FL | $87K - $165K | Dec 1 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Senior-Avionics-Systems-Engineer---GNSS--ONSITE-_01876115" rel="nofollow">Apply</a> |
+| **HUD** | [Research Engineer, Simulation](https://jobseveryhour.com/job/research-engineer-simulation-hud/) | San Francisco | $135K - $230K | Nov 30 | <a href="https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f" rel="nofollow">Apply</a> |
+| **Periodic Labs** | [Senior Controls Engineer](https://jobseveryhour.com/job/controls-engineer-periodic-labs/) | Menlo Park, CA | $200K - $250K | Nov 30 | <a href="https://jobs.ashbyhq.com/periodic-labs/746ee2bc-86e3-4686-9d38-d15be5d69de5" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -148,6 +151,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | **Mayo Clinic** | [Registered Nurse - General Surgery/Trauma - RN](https://jobseveryhour.com/job/registered-nurse-general-surgery-trauma-rn-mayo-clinic-3/) | Rochester, MN, United States | — | Dec 24 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398607" rel="nofollow">Apply</a> |
+| **The Wright Center Medical** | [Physician, Internal Medicine Inpatient Teaching](https://jobseveryhour.com/job/physician-internal-medicine-inpatient-teaching-the-wright-center-medical/) | Scranton, PA, USA | — | Dec 23 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/2854938" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse - Ischemic Comp Cardiology Services PCU - RN](https://jobseveryhour.com/job/registered-nurse-ischemic-comp-cardiology-services-pcu-rn-mayo-clinic/) | Rochester, MN, United States | — | Dec 23 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398543" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse – Adult Cardiac Surg/Heart Transplant ICU - RN](https://jobseveryhour.com/job/registered-nurse-adult-cardiac-surg-heart-transplant-icu-rn-mayo-clinic-2/) | Rochester, MN, United States | — | Dec 23 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398519" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse - Inpatient Surgical - RN](https://jobseveryhour.com/job/registered-nurse-inpatient-surgical-rn-mayo-clinic-2/) | Jacksonville, FL, United States · and 1 more | — | Dec 23 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398263" rel="nofollow">Apply</a> |
@@ -183,7 +187,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Lurie Children’s Hospital** | [Ambulatory Otolaryngology RN](https://jobseveryhour.com/job/ambulatory-otolaryngology-rn-lurie-children-s-hospital/) | Streeterville, Illinois, United States of America | $36 - $59.40 an hour | Dec 11 | <a href="https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Ambulatory-Otolaryngology-RN_JR2026-3156" rel="nofollow">Apply</a> |
 | **Lurie Children’s Hospital** | [Ambulatory Registered Nurse - Pulmonary/Sleep Medicine](https://jobseveryhour.com/job/ambulatory-registered-nurse-pulmonary-sleep-medicine-lurie-children-s-hospital/) | Streeterville, Illinois, United States of America | $36 - $59.40 an hour | Dec 11 | <a href="https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Ambulatory-Registered-Nurse---Pulmonary-Sleep-Medicine_JR2026-2973" rel="nofollow">Apply</a> |
 | **Tri-Cities Community Health** | [Dentist](https://jobseveryhour.com/job/dentist-tri-cities-community-health/) | Pasco, WA, USA · and 1 more | $164K - $221K | Dec 9 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510879" rel="nofollow">Apply</a> |
-| **Intermountain Health** | [Medical Oncology Physician - Cedar City, UT](https://jobseveryhour.com/job/medical-oncology-physician-cedar-city-ut-intermountain-health/) | Intermountain Health Cedar City Hospital, Cedar City, UT | — | Dec 7 | <a href="https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Cedar-City-Hospital/Physician-Oncology_R144023" rel="nofollow">Apply</a> |
 | **Ally Psychiatry** | [Adult & Geriatric Inpatient Psychiatrist, J1/H1B Welcome HCA Florida Memorial Hospital, Jacksonville FL](https://jobseveryhour.com/job/adult-geriatric-inpatient-psychiatrist-j1-h1b-welcome-hca-fl-ally-psychiatry-career-page/) | Jacksonville, FL, USA | — | Dec 4 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4472170" rel="nofollow">Apply</a> |
 | **Ally Psychiatry** | [Outpatient Psychiatrist – Mobile, AL / Spanish Fort, AL, J1 and H1b Welcome](https://jobseveryhour.com/job/outpatient-psychiatrist-mobile-al-spanish-fort-al-j1-and-h1b-ally-psychiatry-career-page/) | Spanish Fort, AL, USA | — | Dec 4 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4171758" rel="nofollow">Apply</a> |
 | **Bassett Healthcare Network** | [Hospitalist Physician](https://jobseveryhour.com/job/hospitalist-physician-bassett-healthcare-network/) | Oneonta, New York, United States | $319K | Dec 4 | <a href="https://apply.workable.com/j/6AB1A28D24" rel="nofollow">Apply</a> |
@@ -303,7 +306,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **LatchBio** | [Member of Technical Staff, Mechatronics & Laboratory Automation](https://jobseveryhour.com/job/member-of-technical-staff-mechatronics-laboratory-automation-latchbio/) | San Francisco, USA | — | Dec 11 | <a href="https://jobs.ashbyhq.com/LatchBio/4e83d9e0-9664-4017-9f9f-1630b6b559ec" rel="nofollow">Apply</a> |
 | **Transluce** | [Executive Assistant, Lab Oversight & Policy](https://jobseveryhour.com/job/executive-assistant-lab-oversight-policy-transluce/) | San Francisco, United States | $120K - $160K | Dec 11 | <a href="https://jobs.gem.com/transluce/am9icG9zdDqSdyVQuCw2Kaz6CqUtZTGU" rel="nofollow">Apply</a> |
 | **Transluce** | [Chief Operating Officer](https://jobseveryhour.com/job/chief-operating-officer-transluce/) | San Francisco, United States | $450K - $550K | Dec 11 | <a href="https://jobs.gem.com/transluce/am9icG9zdDrrKm8gMiVngXDA2YGppNiz" rel="nofollow">Apply</a> |
-| **Conduct** | [Founding Brand Designer](https://jobseveryhour.com/job/lead-brand-designer-conduct/) | NYC, US or London, UK | — | Dec 11 | <a href="https://jobs.ashbyhq.com/conduct/42e465e9-4382-4f61-aa72-09847058dca8" rel="nofollow">Apply</a> |
+| **Conduct** | [Founding Brand Designer](https://jobseveryhour.com/job/lead-brand-designer-conduct/) | NYC, US or London, UK | $180K - $220K | Dec 11 | <a href="https://jobs.ashbyhq.com/conduct/42e465e9-4382-4f61-aa72-09847058dca8" rel="nofollow">Apply</a> |
 | **DensityAI** | [Legal Counsel, Commercial](https://jobseveryhour.com/job/legal-counsel-commercial-densityai/) | Mountain View, CA | $220K - $275K | Dec 11 | <a href="https://job-boards.greenhouse.io/densityai/jobs/4548057009" rel="nofollow">Apply</a> |
 | **Prime Intellect** | [Strategic Account Executive - Inference](https://jobseveryhour.com/job/strategic-account-executive-inference-primeintellect/) | San Francisco · Remote | $225K - $300K | Dec 11 | <a href="https://jobs.ashbyhq.com/PrimeIntellect/a63006ff-12e5-4505-9622-348cc78de024" rel="nofollow">Apply</a> |
 | **Prime Intellect** | [Head of Sales - Inference](https://jobseveryhour.com/job/head-of-sales-inference-primeintellect/) | San Francisco · Remote | $275K - $420K | Dec 11 | <a href="https://jobs.ashbyhq.com/PrimeIntellect/841186aa-7e20-4be5-aca1-cb0553f9f1dd" rel="nofollow">Apply</a> |
@@ -336,7 +339,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Harry's** | [Senior Manager, Learning and Development](https://jobseveryhour.com/job/senior-manager-learning-and-development-harry-s/) | New York, NY | $140K - $150K | Dec 8 | <a href="https://job-boards.greenhouse.io/harrys/jobs/8463134" rel="nofollow">Apply</a> |
 | **Gray Swan AI** | [Strategic Partnership Manager - Frontier Labs](https://jobseveryhour.com/job/strategic-partnership-manager-frontier-labs-gray-swan-ai/) | Remote U.S. or Pittsburgh, PA | $185K - $270K | Dec 8 | <a href="https://jobs.ashbyhq.com/Gray%20Swan%20AI/e62cbf02-7ce8-4643-b69a-ee479395eb75" rel="nofollow">Apply</a> |
 | **Inferact** | [Founding Enterprise Business Development Representative](https://jobseveryhour.com/job/founding-enterprise-business-development-representative-inferact/) | San Francisco | — | Dec 8 | <a href="https://jobs.ashbyhq.com/inferact/ae4a4481-f0d0-40bc-8577-ff77ea7cc0cd" rel="nofollow">Apply</a> |
-| **Costello Medical** | [Talent Acquisition Specialist](https://jobseveryhour.com/job/talent-acquisition-advisor-costello-medical/) | Boston, Massachusetts, United States | $63K - $75K | Dec 8 | <a href="https://apply.workable.com/j/AC44056787" rel="nofollow">Apply</a> |
 | **Roswell Park Comprehensive Cancer** | [Urologist](https://jobseveryhour.com/job/urologist-roswell-park-comprehensive-cancer/) | Hospital, Buffalo, NY | — | Dec 8 | <a href="https://roswellpark.wd5.myworkdayjobs.com/Ext-RP-Faculty-Executive-Careers/job/Hospital/Urologists_R-17639" rel="nofollow">Apply</a> |
 | **Flamingo** | [Senior Talent Sourcer](https://jobseveryhour.com/job/senior-talent-sourcer-flamingo/) | New York, NY | $140K - $150K | Dec 7 | <a href="https://job-boards.greenhouse.io/flamingo/jobs/8457503" rel="nofollow">Apply</a> |
 | **Lume Deodorant** | [Senior Talent Sourcer](https://jobseveryhour.com/job/senior-talent-sourcer-lume-deodorant/) | New York, NY | $140K - $150K | Dec 7 | <a href="https://job-boards.greenhouse.io/103644278/jobs/8457492" rel="nofollow">Apply</a> |
@@ -365,7 +367,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Cambridge Boston Alignment Initiative** | [Program Lead, AIxBio](https://jobseveryhour.com/job/program-lead-aixbio-cbai/) | Cambridge, Massachusetts | $125K - $165K | Dec 2 | <a href="https://jobs.ashbyhq.com/cbai/9fff8082-6d24-4d24-8e6c-a405cc2801b3" rel="nofollow">Apply</a> |
 | **Cambridge Boston Alignment Initiative** | [Research Manager, AIxBio](https://jobseveryhour.com/job/research-manager-aixbio-cbai/) | Cambridge, Massachusetts | $120K - $160K | Dec 2 | <a href="https://jobs.ashbyhq.com/cbai/5d9439ba-1baa-4dd6-9bf7-032f1d161c88" rel="nofollow">Apply</a> |
 | **Sygaldry Technologies** | [Quantum Hardware Summer 2027 Internship Program](https://jobseveryhour.com/job/quantum-hardware-summer-2027-internship-program-sygaldry-technologies/) | Ann Arbor, MI | — | Dec 2 | <a href="https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7" rel="nofollow">Apply</a> |
-| **Conduct** | [Employer Brand Lead](https://jobseveryhour.com/job/employer-brand-strategist-conduct/) | NYC, US or London, UK | — | Dec 2 | <a href="https://jobs.ashbyhq.com/conduct/31fdc606-dece-4b88-9a96-29ecdf3caa10" rel="nofollow">Apply</a> |
+| **Conduct** | [Employer Brand Lead](https://jobseveryhour.com/job/employer-brand-strategist-conduct/) | NYC, US or London, UK | $150K - $200K | Dec 2 | <a href="https://jobs.ashbyhq.com/conduct/31fdc606-dece-4b88-9a96-29ecdf3caa10" rel="nofollow">Apply</a> |
 | **HUD** | [Brand & Visual Designer](https://jobseveryhour.com/job/brand-visual-designer-hud/) | San Francisco | $130K - $225K | Dec 2 | <a href="https://jobs.ashbyhq.com/hud/8e9bcc66-99ca-4ea1-8dc7-0dc80073a0ae" rel="nofollow">Apply</a> |
 | **Exa** | [Incentive Design Lead](https://jobseveryhour.com/job/incentive-design-lead-exa/) | San Francisco, California | $200K - $270K | Dec 2 | <a href="https://jobs.ashbyhq.com/exa/c83e5627-cb35-4640-aa13-49027a2f119c" rel="nofollow">Apply</a> |
 | **JeffreyM Consulting** | [Member of Technical Staff](https://jobseveryhour.com/job/member-of-technical-staff-jeffreym-consulting/) | San Francisco, California, United States | $120K - $190K | Dec 2 | <a href="https://apply.workable.com/j/4C6BCDA18E" rel="nofollow">Apply</a> |
@@ -412,7 +414,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Arondite** | [Go-to-market Operations](https://jobseveryhour.com/job/go-to-market-operations-arondite/) | London, England, United Kingdom | — | Dec 21 | <a href="https://apply.workable.com/j/90E147B367" rel="nofollow">Apply</a> |
 | **Graphcore** | [Director, Silicon DFT](https://jobseveryhour.com/job/director-silicon-dft-graphcore/) | Bristol, UK | — | Dec 18 | <a href="https://job-boards.greenhouse.io/graphcore/jobs/8458643002" rel="nofollow">Apply</a> |
 | **n8n** | [Partner Enablement Manager (Remote EMEA)](https://jobseveryhour.com/job/partner-enablement-manager-remote-emea-n8n/) | United Kingdom · Remote | — | Dec 18 | <a href="https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79" rel="nofollow">Apply</a> |
-| **NCR Atleos** | [Finance Analyst](https://jobseveryhour.com/job/finance-analyst-ncr-atleos/) | DUNDEE, GBR, United Kingdom | £32K - £42K | Dec 18 | <a href="https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Finance-Analyst_R1155440" rel="nofollow">Apply</a> |
 | **GE HealthCare** | [Machine Learning Engineer](https://jobseveryhour.com/job/machine-learning-engineer-ge-healthcare/) | Remote, United Kingdom, YY9 9YY | — | Dec 18 | <a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Machine-Learning-Engineer_R4050887-1" rel="nofollow">Apply</a> |
 | **Wayve** | [Senior Technical Program Manager - AV Engineering](https://jobseveryhour.com/job/senior-technical-program-manager-av-engineering-wayve/) | London, United Kingdom | — | Dec 17 | <a href="https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f" rel="nofollow">Apply</a> |
 | **Northeastern University London** | [Postdoctoral Research Associate in Reliable AI for Engineering](https://jobseveryhour.com/job/postdoctoral-research-associate-in-reliable-ai-for-engineeri-northeastern-university-london/) | London, UK | £44K - £48K | Dec 17 | <a href="https://northeastern.wd1.myworkdayjobs.com/GBR_NULondonCareers/job/London-UK/Postdoctoral-Research-Associate-in-Reliable-AI-for-Engineering_R143902" rel="nofollow">Apply</a> |
@@ -431,9 +432,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Conduct** | [GTM Engineer](https://jobseveryhour.com/job/gtm-engineer-conduct/) | London, UK | — | Dec 10 | <a href="https://jobs.ashbyhq.com/conduct/a3233cd3-c166-48b0-b66f-e6d407175e82" rel="nofollow">Apply</a> |
 | **Monzo** | [Senior Credit Analyst, Credit Decisioning Platform](https://jobseveryhour.com/job/senior-credit-analyst-credit-decisioning-platform-monzo/) | London; Remote (UK) | £76K - £108K | Dec 10 | <a href="https://job-boards.greenhouse.io/monzo/jobs/8472795" rel="nofollow">Apply</a> |
 | **Astroscale** | [Flight Software Verification & Validation (V&V) Engineer](https://jobseveryhour.com/job/flight-software-verification-validation-v-v-engineer-astroscale/) | Oxfordshire UK, Didcot, United Kingdom | — | Dec 10 | <a href="https://astroscale.bamboohr.com/careers/759" rel="nofollow">Apply</a> |
-| **NCR Atleos** | [Analysis Engineer](https://jobseveryhour.com/job/analysis-engineer-ncr-atleos/) | DUNDEE, GBR, United Kingdom | — | Dec 10 | <a href="https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Analysis-Engineer_R1155464" rel="nofollow">Apply</a> |
-| **NCR Atleos** | [Junior Software Engineer](https://jobseveryhour.com/job/junior-software-engineer-ncr-atleos-2/) | DUNDEE, GBR, United Kingdom | £28K - £30K | Dec 10 | <a href="https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Junior-Software-Engineer_R1155500" rel="nofollow">Apply</a> |
-| **NCR Atleos** | [Manufacturing Engineer (NPI)](https://jobseveryhour.com/job/manufacturing-engineer-npi-ncr-atleos/) | DUNDEE, GBR, United Kingdom | £34K - £39K | Dec 10 | <a href="https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Manufacturing-Engineer--NPI-_R1155541" rel="nofollow">Apply</a> |
 | **Plasma** | [KYB - Onboarding Analyst (Mexico)](https://jobseveryhour.com/job/kyb-onboarding-analyst-mexico-plasma/) | London, United Kingdom | $25K - $30K | Dec 8 | <a href="https://jobs.ashbyhq.com/plasma/bece97b4-eb81-490d-a11f-59e6f55b1002" rel="nofollow">Apply</a> |
 | **Plasma** | [KYB - Onboarding Analyst (Philippines)](https://jobseveryhour.com/job/kyb-onboarding-analyst-philippines-plasma/) | London, United Kingdom | $20K - $30K | Dec 8 | <a href="https://jobs.ashbyhq.com/plasma/9f386f3b-de40-4681-a346-09906599b4d0" rel="nofollow">Apply</a> |
 | **Callosum** | [Site Reliability - Member of Technical Staff](https://jobseveryhour.com/job/site-reliability-member-of-technical-staff-callosum/) | London | — | Dec 8 | <a href="https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565" rel="nofollow">Apply</a> |
@@ -452,9 +450,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Verkada** | [Technical Support Engineer (Bilingual English/Spanish)](https://jobseveryhour.com/job/technical-support-engineer-bilingual-english-spanish-verkada/) | London | — | Dec 2 | <a href="https://job-boards.greenhouse.io/verkada/jobs/5308372007" rel="nofollow">Apply</a> |
 | **Omnea** | [The Catalyst: Fast-Track Programme](https://jobseveryhour.com/job/the-catalyst-fast-track-programme-omnea/) | London | £85K - £110K | Dec 2 | <a href="https://jobs.ashbyhq.com/Omnea/2cee6c5d-dfe7-479b-894b-a76ac890a6b1" rel="nofollow">Apply</a> |
 | **Wayve** | [GRC Assurance Manager](https://jobseveryhour.com/job/grc-assurance-manager-wayve/) | London, United Kingdom | — | Dec 2 | <a href="https://jobs.ashbyhq.com/wayve/45d5bc01-c2e6-4f32-bd9e-33ff7c7d2acd" rel="nofollow">Apply</a> |
-| **NCR Atleos** | [Graduate Finance Analyst](https://jobseveryhour.com/job/graduate-finance-analyst-ncr-atleos/) | DUNDEE, United Kingdom | — | Dec 1 | <a href="https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Graduate-Finance-Analyst_R1155214-1" rel="nofollow">Apply</a> |
-| **NCR Atleos** | [Robotics & Automation Internship](https://jobseveryhour.com/job/robotics-automation-internship-ncr-atleos/) | DUNDEE, United Kingdom | — | Dec 1 | <a href="https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213" rel="nofollow">Apply</a> |
 | **Kernel** | [Sales Manager](https://jobseveryhour.com/job/sales-manager-kernel/) | London | £180K - £210K | Nov 30 | <a href="https://jobs.ashbyhq.com/kernel/2703e9f8-3bde-4437-98e6-d9c9af396551" rel="nofollow">Apply</a> |
+| **Apollo Research** | [Research Operations Manager](https://jobseveryhour.com/job/research-operations-manager-apolloresearch/) | London & San Francisco | $141K - $234K | Nov 30 | <a href="https://jobs.lever.co/apolloresearch/3e2b7ed0-ccc6-47f7-814b-43c9ce51888e" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -559,6 +556,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Appier** | [Senior Software Engineer (Ad Cloud Bidding) - Tokyo,Japan](https://jobseveryhour.com/job/senior-software-engineer-ad-cloud-bidding-tokyo-japan-appier/) | Tokyo, Japan | — | Dec 2 | <a href="https://job-boards.greenhouse.io/appier/jobs/8436955" rel="nofollow">Apply</a> |
 | **NetEase Games** | [Singularity - Level Design Expert / Lead](https://jobseveryhour.com/job/singularity-level-design-expert-lead-netease-games/) | Shanghai | — | Dec 1 | <a href="https://job-boards.greenhouse.io/neteasegames/jobs/5313914007" rel="nofollow">Apply</a> |
 | **Wayve** | [NPI Engineer](https://jobseveryhour.com/job/npi-engineer-wayve/) | Tokyo, Japan | — | Dec 1 | <a href="https://jobs.ashbyhq.com/wayve/8cc3ed6b-51dd-48cf-96c9-0fc3a9f84f2f" rel="nofollow">Apply</a> |
+| **myKaarma** | [Data Analyst](https://jobseveryhour.com/job/data-analyst-mykaarma/) | Noida, India | — | Nov 29 | <a href="https://ats.rippling.com/mykaarma/jobs/89f22afd-ec26-48b8-90d9-36f9f3f44d54" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
