@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,579 open · 493 of the newest below · updated December 27, 2026**
+**4,569 open · 493 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -147,6 +147,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Mayo Clinic** | [Registered Nurse - Campus Emergency Response Team - RN](https://jobseveryhour.com/job/registered-nurse-campus-emergency-response-team-rn-mayo-clinic-4/) | Jacksonville, FL, United States · and 2 more | — | Dec 24 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/388695" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse - General Surgery/Trauma - RN](https://jobseveryhour.com/job/registered-nurse-general-surgery-trauma-rn-mayo-clinic-3/) | Rochester, MN, United States | — | Dec 24 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398607" rel="nofollow">Apply</a> |
 | **The Wright Center Medical** | [Physician, Internal Medicine Inpatient Teaching](https://jobseveryhour.com/job/physician-internal-medicine-inpatient-teaching-the-wright-center-medical/) | Scranton, PA, USA | — | Dec 23 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/2854938" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse - Ischemic Comp Cardiology Services PCU - RN](https://jobseveryhour.com/job/registered-nurse-ischemic-comp-cardiology-services-pcu-rn-mayo-clinic/) | Rochester, MN, United States | — | Dec 23 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398543" rel="nofollow">Apply</a> |
@@ -166,7 +167,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Mayo Clinic** | [Registered Nurse - Medical Surgical - RN](https://jobseveryhour.com/job/registered-nurse-medical-surgical-rn-mayo-clinic-12/) | Austin, MN, United States · and 4 more | — | Dec 22 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/397861" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse – Inpatient Psychiatry and Psychology](https://jobseveryhour.com/job/registered-nurse-inpatient-psychiatry-and-psychology-mayo-clinic-3/) | Eau Claire, WI, United States | — | Dec 22 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398153" rel="nofollow">Apply</a> |
 | **Mayo Clinic** | [Registered Nurse - Emergency Department, Nights - RN](https://jobseveryhour.com/job/registered-nurse-emergency-department-nights-rn-mayo-clinic/) | Jacksonville, FL, United States | — | Dec 22 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398418" rel="nofollow">Apply</a> |
-| **Mayo Clinic** | [Registered Nurse Team Lead - Med/Surg - RN](https://jobseveryhour.com/job/registered-nurse-team-lead-med-surg-rn-mayo-clinic/) | Fairmont, MN, United States | — | Dec 22 | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/398424" rel="nofollow">Apply</a> |
 | **Intermountain Health** | [Physician-Nephrology PRN](https://jobseveryhour.com/job/physician-nephrology-prn-intermountain-health/) | Intermountain Health Intermountain Medical Center, Murray, UT | — | Dec 21 | <a href="https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Physician-Nephrology_R190666-1" rel="nofollow">Apply</a> |
 | **Lurie Children’s Hospital** | [Registered Nurse (RN) Resource/Float](https://jobseveryhour.com/job/registered-nurse-rn-resource-float-lurie-children-s-hospital-2/) | Streeterville, Illinois, United States of America | $39 - $64.35 an hour | Dec 21 | <a href="https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Registered-Nurse--RN--Resource-Float_JR2026-3381" rel="nofollow">Apply</a> |
 | **Intermountain Health** | [Medical Oncology - Physician](https://jobseveryhour.com/job/medical-oncology-physician-intermountain-health/) | Intermountain Health McKay-Dee Hospital, Ogden, UT | — | Dec 18 | <a href="https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-McKay-Dee-Hospital/Medical-Oncology---Physician_R191823" rel="nofollow">Apply</a> |
