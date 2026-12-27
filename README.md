@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,569 open · 493 of the newest below · updated December 27, 2026**
+**4,580 open · 493 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,11 +13,11 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Engineering and IT: United States](#engineering-and-it-united-states) | 113 |
+| [Engineering and IT: United States](#engineering-and-it-united-states) | 112 |
 | [Healthcare: United States](#healthcare-united-states) | 44 |
 | [Other jobs: United States](#other-jobs-united-states) | 186 |
 | [Canada](#canada) | 1 |
-| [United Kingdom](#united-kingdom) | 49 |
+| [United Kingdom](#united-kingdom) | 50 |
 | [Europe](#europe) | 32 |
 | [Australia and New Zealand](#australia-and-new-zealand) | 5 |
 | [Asia and the Gulf](#asia-and-the-gulf) | 49 |
@@ -139,7 +139,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Wayve** | [Director of Security](https://jobseveryhour.com/job/director-of-security-wayve-2/) | Sunnyvale, California USA · and 1 more | $298K - $370K | Dec 1 | <a href="https://jobs.ashbyhq.com/wayve/54f088ee-89db-4f92-8bfe-bdf39bb14c2a" rel="nofollow">Apply</a> |
 | **Parallel Web Systems** | [Analytics Engineer](https://jobseveryhour.com/job/analytics-engineer-parallel/) | Palo Alto | $150K - $300K | Dec 1 | <a href="https://jobs.ashbyhq.com/parallel/31b2eb9b-4213-45f5-8fc4-2b51148460dd" rel="nofollow">Apply</a> |
 | **RTX** | [Senior Avionics Systems Engineer - GNSS (ONSITE)](https://jobseveryhour.com/job/senior-avionics-systems-engineer-gnss-onsite-rtx/) | 795 W Nasa Blvd, Melbourne, FL | $87K - $165K | Dec 1 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Senior-Avionics-Systems-Engineer---GNSS--ONSITE-_01876115" rel="nofollow">Apply</a> |
-| **HUD** | [Research Engineer, Simulation](https://jobseveryhour.com/job/research-engineer-simulation-hud/) | San Francisco | $135K - $230K | Nov 30 | <a href="https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -399,6 +398,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Plasma** | [Security Engineer (Identity and Devices)](https://jobseveryhour.com/job/security-engineer-identity-and-devices-plasma/) | London, United Kingdom | — | Dec 27 | <a href="https://jobs.ashbyhq.com/plasma/e0ced930-15a1-4171-99e8-2ad783d0c2e5" rel="nofollow">Apply</a> |
 | **Costello Medical** | [Consultant - MedTech](https://jobseveryhour.com/job/consultant-medtech-costello-medical-3/) | Edinburgh, Scotland, United Kingdom | £61K - £67K | Dec 24 | <a href="https://apply.workable.com/j/D6BF19D039" rel="nofollow">Apply</a> |
 | **Wayve** | [Engineering Manager, Model Development Platform](https://jobseveryhour.com/job/engineering-manager-model-development-platform-wayve/) | London, United Kingdom | — | Dec 23 | <a href="https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb" rel="nofollow">Apply</a> |
 | **Ellison Institute of Technology** | [Postdoctoral Research Fellow, Biosensor Design & Engineering, GBI](https://jobseveryhour.com/job/postdoctoral-research-fellow-biosensor-design-engineering-gb-ellison-institute-of-technology/) | Oxford, England, United Kingdom | — | Dec 23 | <a href="https://apply.workable.com/j/C98B80A68A" rel="nofollow">Apply</a> |
