@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,580 open · 493 of the newest below · updated December 27, 2026**
+**4,562 open · 493 of the newest below · updated December 28, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,9 +13,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Engineering and IT: United States](#engineering-and-it-united-states) | 112 |
+| [Engineering and IT: United States](#engineering-and-it-united-states) | 113 |
 | [Healthcare: United States](#healthcare-united-states) | 44 |
-| [Other jobs: United States](#other-jobs-united-states) | 186 |
+| [Other jobs: United States](#other-jobs-united-states) | 185 |
 | [Canada](#canada) | 1 |
 | [United Kingdom](#united-kingdom) | 50 |
 | [Europe](#europe) | 32 |
@@ -102,6 +102,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Parallel Web Systems** | [DevRel, Content Engineer](https://jobseveryhour.com/job/devrel-content-engineer-parallel/) | San Francisco or Palo Alto | $190K - $250K | Dec 10 | <a href="https://jobs.ashbyhq.com/parallel/4fd46db2-6b6b-4369-8178-1b7e08193266" rel="nofollow">Apply</a> |
 | **JND** | [(Mid Level) Quality Technician 3 - Home Appliance Engineering Lab, Prototyping & Product Testing (18315-1)](https://jobseveryhour.com/job/mid-level-quality-technician-3-home-appliance-engineering-la-jnd/) | Pine Brook, New Jersey, United States | $37 - $39 an hour | Dec 10 | <a href="https://jnd-inc.breezy.hr/p/75c1196e88eb-mid-level-quality-technician-3-home-appliance-engineering-lab-prototyping-product-testing-18315-1" rel="nofollow">Apply</a> |
 | **JND** | [(Mid Level) Quality Technician 3 - Mobile Phone & Accessory Packaging Quality Inspection, CAPA & NCR (18229-1)](https://jobseveryhour.com/job/mid-level-quality-technician-3-mobile-phone-accessory-packag-jnd/) | Coppell, Texas, United States | $30 - $32 an hour | Dec 10 | <a href="https://jnd-inc.breezy.hr/p/12769f146734-mid-level-quality-technician-3-mobile-phone-accessory-packaging-quality-inspection-capa-ncr-18229-1" rel="nofollow">Apply</a> |
+| **RTX** | [Electrical Engineer II – Computing Products (Onsite)](https://jobseveryhour.com/job/electrical-engineer-ii-computing-products-onsite-rtx/) | cedar rapids, Iowa, United States of America | $69K - $131K | Dec 10 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Electrical-Engineer-II---Computing-Products--Onsite-_01893825" rel="nofollow">Apply</a> |
 | **Wayve** | [Full Stack Software Engineer, Evaluation Tools](https://jobseveryhour.com/job/full-stack-software-engineer-evaluation-tools-wayve/) | Sunnyvale, California USA | $210K - $251K | Dec 9 | <a href="https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31" rel="nofollow">Apply</a> |
 | **Goaly** | [AI Research Scientist Intern - Summer 2027 (PHD/MS)](https://jobseveryhour.com/job/ai-research-scientist-intern-summer-2027-phd-ms-goaly/) | Palo Alto, CA, USA | — | Dec 9 | <a href="https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363" rel="nofollow">Apply</a> |
 | **Goaly** | [Applied AI Engineer Intern — Summer 2027](https://jobseveryhour.com/job/applied-ai-engineer-intern-summer-2027-goaly/) | Palo Alto, CA, USA | — | Dec 9 | <a href="https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db" rel="nofollow">Apply</a> |
@@ -228,7 +229,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Capital One** | [Business Manager - Digital Product Strategy](https://jobseveryhour.com/job/business-manager-digital-product-strategy-capital-one/) | New York, NY; McLean, VA; Richmond, VA | $150K - $171K | Dec 21 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Manager---Digital-Product-Strategy_R249574-2" rel="nofollow">Apply</a> |
 | **Cartesia** | [Strategic Partnerships Manager](https://jobseveryhour.com/job/strategic-partnerships-manager-cartesia/) | San Francisco, CA | $220K - $270K | Dec 19 | <a href="https://jobs.ashbyhq.com/cartesia/87855ce7-539c-4064-b980-840d5e0e2a0b" rel="nofollow">Apply</a> |
 | **Voltai** | [Partnerships](https://jobseveryhour.com/job/partnerships-voltai-careers/) | Palo Alto | — | Dec 18 | <a href="https://jobs.ashbyhq.com/voltai.careers/4e8d79b3-469f-4bfc-a71c-34dd8d9a33ef" rel="nofollow">Apply</a> |
-| **DensityAI** | [Technical Intern (Summer & Fall 2027)](https://jobseveryhour.com/job/technical-intern-summer-fall-2027-densityai/) | Mountain View, CA | $122K - $125K | Dec 18 | <a href="https://job-boards.greenhouse.io/densityai/jobs/4435621009" rel="nofollow">Apply</a> |
 | **AgentMail** | [Founding Strategy & Operations Associate](https://jobseveryhour.com/job/founding-strategy-operations-associate-agentmail/) | San Francisco | $110K - $150K | Dec 18 | <a href="https://jobs.ashbyhq.com/AgentMail/6dd66701-ba88-47a9-a497-b6f23585d26e" rel="nofollow">Apply</a> |
 | **Inferact** | [Member of Technical Staff, Post-Training Infrastructure](https://jobseveryhour.com/job/member-of-technical-staff-post-training-infrastructure-inferact-2/) | San Francisco · and 1 more | $200K - $400K | Dec 18 | <a href="https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c" rel="nofollow">Apply</a> |
 | **Ballentine Partners** | [Senior Client Advisor](https://jobseveryhour.com/job/senior-client-advisor-ballentine-partners/) | Waltham, MA; Boston, MA | $165K | Dec 18 | <a href="https://ats.rippling.com/ballentine-partners/jobs/0946e8c9-2360-4f99-995e-861b620a14e4" rel="nofollow">Apply</a> |
@@ -506,9 +506,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Elevate** | [Kindergarten English Teacher](https://jobseveryhour.com/job/kindergarten-english-teacher-elevate-76/) | Shanghai, China · and 1 more | — | Dec 28 | <a href="https://apply.workable.com/j/59607E59E2" rel="nofollow">Apply</a> |
 | **Anthropic** | [Commercial Counsel, Japan](https://jobseveryhour.com/job/commercial-counsel-japan-anthropic/) | Tokyo, Japan | — | Dec 26 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5519906008" rel="nofollow">Apply</a> |
 | **Elevate** | [Art Teacher](https://jobseveryhour.com/job/art-teacher-elevate-19/) | Guangzhou, Guangdong Province, China · and 2 more | — | Dec 25 | <a href="https://apply.workable.com/j/5A872E05B1" rel="nofollow">Apply</a> |
-| **Elevate** | [Kindergarten English Teacher](https://jobseveryhour.com/job/kindergarten-english-teacher-elevate-70/) | Chengdu, Sichuan, China · and 1 more | — | Dec 25 | <a href="https://apply.workable.com/j/FD94ADE3E6" rel="nofollow">Apply</a> |
 | **Elevate** | [English ESL Teacher](https://jobseveryhour.com/job/english-esl-teacher-elevate-44/) | Chengdu, Sichuan, China · and 5 more | — | Dec 24 | <a href="https://apply.workable.com/j/6103DF9BB2" rel="nofollow">Apply</a> |
 | **Elevate** | [English Teacher](https://jobseveryhour.com/job/english-teacher-elevate-53/) | Guangzhou, Guangdong Province, China · and 3 more | — | Dec 23 | <a href="https://apply.workable.com/j/53FA052FBB" rel="nofollow">Apply</a> |
 | **Boeing** | [Senior Technical Pilot - 737](https://jobseveryhour.com/job/senior-technical-pilot-737-boeing/) | Central Singapore, Singapore | — | Dec 23 | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/SGP---Singapore-Singapore/Senior-Technical-Pilot---737_JR2026532278-2" rel="nofollow">Apply</a> |
