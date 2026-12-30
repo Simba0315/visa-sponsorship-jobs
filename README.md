@@ -2,7 +2,7 @@
 
 Open jobs whose posting says the employer sponsors work visas, by country. Always confirm the visa type with the employer before you apply.
 
-**4,548 open · 498 of the newest below · updated December 30, 2026**
+**4,538 open · 494 of the newest below · updated December 30, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/perks/visa-sponsorship/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,14 +13,14 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Engineering and IT: United States](#engineering-and-it-united-states) | 113 |
+| [Engineering and IT: United States](#engineering-and-it-united-states) | 114 |
 | [Healthcare: United States](#healthcare-united-states) | 44 |
-| [Other jobs: United States](#other-jobs-united-states) | 190 |
-| [Canada](#canada) | 1 |
+| [Other jobs: United States](#other-jobs-united-states) | 184 |
+| [Canada](#canada) | 3 |
 | [United Kingdom](#united-kingdom) | 49 |
 | [Europe](#europe) | 34 |
 | [Australia and New Zealand](#australia-and-new-zealand) | 4 |
-| [Asia and the Gulf](#asia-and-the-gulf) | 49 |
+| [Asia and the Gulf](#asia-and-the-gulf) | 48 |
 | [Other countries](#other-countries) | 14 |
 
 ## Engineering and IT: United States
@@ -38,6 +38,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **FlowGen Labs** | [Founding Research Engineer](https://jobseveryhour.com/job/founding-research-engineer-flowgen-labs-4/) | San Francisco | $200K - $375K | Dec 28 | <a href="https://jobs.ashbyhq.com/FlowGen%20Labs/71ce3a0c-17bf-4fb8-a4e5-32196bc65291" rel="nofollow">Apply</a> |
 | **FlowGen Labs** | [Staff Software Engineer](https://jobseveryhour.com/job/staff-software-engineer-flowgen-labs-4/) | San Francisco | $225K - $450K | Dec 28 | <a href="https://jobs.ashbyhq.com/FlowGen%20Labs/d8a91881-ebb5-4545-972d-9ee67a2b1f86" rel="nofollow">Apply</a> |
 | **FlowGen Labs** | [Strategic AI Partnerships Lead](https://jobseveryhour.com/job/strategic-ai-partnerships-lead-flowgen-labs-4/) | San Francisco | $300K - $450K | Dec 28 | <a href="https://jobs.ashbyhq.com/FlowGen%20Labs/aadd5fad-85da-486f-a0c6-0ef320735873" rel="nofollow">Apply</a> |
+| **Capital One** | [Director, Full-Stack Engineer](https://jobseveryhour.com/job/director-full-stack-engineer-aml-anti-money-laundering-capital-one/) | New York, NY; McLean, VA; Cambridge, MA | $269K - $307K | Dec 28 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Director--Full-Stack-Engineer---AML--Anti-Money-Laundering-_R1005391-1" rel="nofollow">Apply</a> |
 | **WSU** | [Web/Mobile Application Developer](https://jobseveryhour.com/job/web-mobile-application-developer-wsu/) | Pullman, WA | $4,942 - $6,255 a month | Dec 28 | <a href="https://wsu.wd5.myworkdayjobs.com/WSU_Jobs/job/Pullman-WA/Web-Mobile-Application-Developer_R-15917" rel="nofollow">Apply</a> |
 | **Anthropic** | [Legal Program Manager, AI Model Development](https://jobseveryhour.com/job/legal-program-manager-ai-model-development-anthropic/) | San Francisco, CA; New York City, NY | $180K - $225K | Dec 26 | <a href="https://job-boards.greenhouse.io/anthropic/jobs/5516474008" rel="nofollow">Apply</a> |
 | **River AI** | [Infrastructure Engineer, Hardware](https://jobseveryhour.com/job/infrastructure-engineer-hardware-river-ai-inc/) | Palo Alto, CA; Austin, TX | $200K - $360K | Dec 25 | <a href="https://job-boards.greenhouse.io/riverai/jobs/4568832009" rel="nofollow">Apply</a> |
@@ -190,7 +191,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Indiana Health Centers** | [Physician, Family Medicine - Logansport & Peru Clinics](https://jobseveryhour.com/job/physician-family-medicine-logansport-peru-clinics-indiana-health-centers/) | Logansport, IN, USA | — | Dec 1 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4220057" rel="nofollow">Apply</a> |
 | **Indiana Health Centers** | [Physician, Family Medicine - Bedford](https://jobseveryhour.com/job/physician-family-medicine-bedford-indiana-health-centers/) | Bedford, IN, USA | — | Dec 1 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553200" rel="nofollow">Apply</a> |
 | **Lurie Children’s Hospital** | [Registered Nurse, Dermatology](https://jobseveryhour.com/job/registered-nurse-dermatology-lurie-children-s-hospital/) | Streeterville, Chicago, IL | $36 - $59.40 an hour | Dec 1 | <a href="https://luriechildrens.wd1.myworkdayjobs.com/externalportal/job/Streeterville-Chicago-IL/Registered-Nurse--Dermatology_JR2026-3055" rel="nofollow">Apply</a> |
-| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-25/) | Stroudsburg, Pennsylvania, United States · and 7 more | — | Nov 30 | <a href="https://job-boards.greenhouse.io/specialty1/jobs/4732791006" rel="nofollow">Apply</a> |
+| **Specialty1 Partners** | [Oral Surgeon Opening](https://jobseveryhour.com/job/oral-surgeon-opening-specialty1-partners-25/) | Stroudsburg, Pennsylvania, United States · and 8 more | — | Nov 30 | <a href="https://job-boards.greenhouse.io/specialty1/jobs/4732791006" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -198,8 +199,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Superpower** | [Brand Director](https://jobseveryhour.com/job/brand-director-superpower/) | San Francisco | — | Dec 30 | <a href="https://jobs.ashbyhq.com/superpower/cff61ab3-487e-49b9-9900-18586e88bf5f" rel="nofollow">Apply</a> |
 | **myKaarma** | [Implementation Strategist](https://jobseveryhour.com/job/implementation-strategist-mykaarma/) | Remote, USA | $69K - $86K | Dec 29 | <a href="https://ats.rippling.com/mykaarma/jobs/5fefb5f4-cf71-4dae-a454-ff83f49874c5" rel="nofollow">Apply</a> |
-| **Specialty1 Partners** | [Endodontist Opening](https://jobseveryhour.com/job/endodontist-opening-specialty1-partners-37/) | Berkeley, California, United States; Orinda, California, United States · and 7 more | — | Dec 29 | <a href="https://job-boards.greenhouse.io/specialty1/jobs/4739158006" rel="nofollow">Apply</a> |
+| **Specialty1 Partners** | [Endodontist Opening](https://jobseveryhour.com/job/endodontist-opening-specialty1-partners-37/) | Berkeley, California, United States; Orinda, California, United States · and 9 more | — | Dec 29 | <a href="https://job-boards.greenhouse.io/specialty1/jobs/4739158006" rel="nofollow">Apply</a> |
 | **Preference Model** | [Member of Technical Staff - Evals & Environments, New Graduates](https://jobseveryhour.com/job/member-of-technical-staff-machine-learning-capabilities-new-preference-model/) | San Francisco | $165K - $200K | Dec 29 | <a href="https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6" rel="nofollow">Apply</a> |
 | **Cartesia** | [Sales Development Representative](https://jobseveryhour.com/job/gtm-strategist-cartesia/) | San Francisco, CA | $120K - $140K | Dec 29 | <a href="https://jobs.ashbyhq.com/cartesia/c20f4644-c543-4ae2-9a0e-bc881a52b2f3" rel="nofollow">Apply</a> |
 | **ReachMobi** | [Product Manager - HYBRID](https://jobseveryhour.com/job/product-manager-hybrid-reachmobi-2/) | Bonita Springs, Florida, United States | — | Dec 29 | <a href="https://reachmobi.bamboohr.com/careers/290" rel="nofollow">Apply</a> |
@@ -238,7 +240,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **WSU** | [Assistant Dean for Accreditation and Institutional Effectiveness, College of Medicine](https://jobseveryhour.com/job/assistant-dean-for-accreditation-and-institutional-effective-wsu/) | Spokane, WA | $135K - $270K | Dec 21 | <a href="https://wsu.wd5.myworkdayjobs.com/WSU_Jobs/job/Spokane-WA/Assistant-Dean-for-Accreditation-and-Institutional-Effectiveness---College-of-Medicine_R-15927" rel="nofollow">Apply</a> |
 | **IA Collaborative** | [Technical Product Lead, GenAI Products](https://jobseveryhour.com/job/technical-product-lead-genai-products-ia-collaborative/) | Chicago, IL, USA | — | Dec 19 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4523310" rel="nofollow">Apply</a> |
 | **Cartesia** | [Strategic Partnerships Manager](https://jobseveryhour.com/job/strategic-partnerships-manager-cartesia/) | San Francisco, CA | $220K - $270K | Dec 19 | <a href="https://jobs.ashbyhq.com/cartesia/87855ce7-539c-4064-b980-840d5e0e2a0b" rel="nofollow">Apply</a> |
-| **Voltai** | [Partnerships](https://jobseveryhour.com/job/partnerships-voltai-careers/) | Palo Alto | — | Dec 18 | <a href="https://jobs.ashbyhq.com/voltai.careers/4e8d79b3-469f-4bfc-a71c-34dd8d9a33ef" rel="nofollow">Apply</a> |
 | **AgentMail** | [Founding Strategy & Operations Associate](https://jobseveryhour.com/job/founding-strategy-operations-associate-agentmail/) | San Francisco | $110K - $150K | Dec 18 | <a href="https://jobs.ashbyhq.com/AgentMail/6dd66701-ba88-47a9-a497-b6f23585d26e" rel="nofollow">Apply</a> |
 | **Inferact** | [Member of Technical Staff, Post-Training Infrastructure](https://jobseveryhour.com/job/member-of-technical-staff-post-training-infrastructure-inferact-2/) | San Francisco · and 1 more | $200K - $400K | Dec 18 | <a href="https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c" rel="nofollow">Apply</a> |
 | **Ballentine Partners** | [Senior Client Advisor](https://jobseveryhour.com/job/senior-client-advisor-ballentine-partners/) | Waltham, MA; Boston, MA | $165K | Dec 18 | <a href="https://ats.rippling.com/ballentine-partners/jobs/0946e8c9-2360-4f99-995e-861b620a14e4" rel="nofollow">Apply</a> |
@@ -255,7 +256,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Embedding VC** | [Forward Deployed Creatives](https://jobseveryhour.com/job/forward-deployed-creatives-embedding-vc/) | San Carlos, CA | $180K - $250K | Dec 18 | <a href="https://jobs.ashbyhq.com/embedding-vc/9f962a09-2ee9-4ec3-83f7-450f60461bab" rel="nofollow">Apply</a> |
 | **Embedding VC** | [Senior Accountant](https://jobseveryhour.com/job/senior-accountant-embedding-vc/) | San Carlos, CA | $100K - $125K | Dec 18 | <a href="https://jobs.ashbyhq.com/embedding-vc/c91daade-e0e0-4fb9-b449-a0fd76862472" rel="nofollow">Apply</a> |
 | **Capital One** | [Business Director, Digital Product Strategy and Analytics (Enterprise Consumer Product)](https://jobseveryhour.com/job/business-director-digital-product-strategy-and-analytics-ent-capital-one/) | McLean, VA; New York, NY | $230K - $263K | Dec 18 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Director--Digital-Product-Strategy-and-Analytics---Enterprise-Consumer-Product-_R1008017-1" rel="nofollow">Apply</a> |
-| **Capital One** | [Senior Business Manager - Talent Acquisition Strategy & Analytics](https://jobseveryhour.com/job/senior-business-manager-talent-acquisition-strategy-analytic-capital-one/) | McLean, VA | $201K - $229K | Dec 18 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Business-Manager---Talent-Acquisition-Strategy---Analytics_R1008003-1" rel="nofollow">Apply</a> |
 | **GNW** | [Field Account Manager](https://jobseveryhour.com/job/field-account-manager-gnw/) | Remote (Minnesota) | — | Dec 18 | <a href="https://gnw.wd1.myworkdayjobs.com/GNW/job/Remote-Minnesota/Field-Account-Manager_REQ-260474-3" rel="nofollow">Apply</a> |
 | **Mistral AI** | [Account Executive - Digital Natives, US](https://jobseveryhour.com/job/account-executive-digital-natives-us-mistral-ai/) | New York · Remote | — | Dec 17 | <a href="https://jobs.ashbyhq.com/mistral.ai/3482aacf-a38f-4360-bc4d-b97e442e6167" rel="nofollow">Apply</a> |
 | **Lume Deodorant** | [Regulatory Affairs Manager](https://jobseveryhour.com/job/regulatory-affairs-manager-lume-deodorant-2/) | New York, NY | $120K - $150K | Dec 17 | <a href="https://job-boards.greenhouse.io/103644278/jobs/8499327" rel="nofollow">Apply</a> |
@@ -274,11 +274,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **myKaarma** | [Customer Support Specialist](https://jobseveryhour.com/job/customer-support-specialist-mykaarma/) | Long Beach, CA; Pittsburgh, PA | $21.61 - $27.01 an hour | Dec 16 | <a href="https://ats.rippling.com/mykaarma/jobs/8ecdc2c9-287f-48dc-8f4d-e2e31875a40f" rel="nofollow">Apply</a> |
 | **The International School of San Francisco** | [French Teacher - Maternelle & Lower School](https://jobseveryhour.com/job/french-teacher-maternelle-lower-school-the-international-school-of-san-francisco/) | San Francisco, CA | $72K - $122K | Dec 17 | <a href="https://frenchamericaninternationalschool.applytojob.com/apply/a58s9p3T89/French-Teacher-Maternelle-Lower-School" rel="nofollow">Apply</a> |
 | **RTX** | [Continuous Improvement (CI) Manager (Hybrid)](https://jobseveryhour.com/job/continuous-improvement-ci-manager-hybrid-rtx/) | troy, Ohio, United States of America; rome, New York, United States of America | $87K - $165K | Dec 17 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OH-TROY-101--101-Waco-St--WACO/Continuous-Improvement--CI--Manager--Hybrid-_01894485" rel="nofollow">Apply</a> |
-| **Voltai** | [Enterprise Program Manager](https://jobseveryhour.com/job/enterprise-program-manager-voltai-careers-2/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/de936463-b997-47e2-b614-476548912201" rel="nofollow">Apply</a> |
-| **Voltai** | [Marketing Lead](https://jobseveryhour.com/job/marketing-lead-voltai-careers/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/e0467a26-3504-48b1-b4b2-2e35a72d206b" rel="nofollow">Apply</a> |
-| **Voltai** | [Technical Program Manager](https://jobseveryhour.com/job/technical-program-manager-voltai-careers/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/5a9d1b25-d6bc-401a-8ca7-48e970634ffc" rel="nofollow">Apply</a> |
-| **Voltai** | [Operations Lead](https://jobseveryhour.com/job/operations-lead-voltai-careers/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/8b78ba2a-1c9d-49fd-9fd6-102653884333" rel="nofollow">Apply</a> |
-| **Voltai** | [Technical Recruiter](https://jobseveryhour.com/job/technical-recruiter-voltai-careers/) | Palo Alto | — | Dec 16 | <a href="https://jobs.ashbyhq.com/voltai.careers/2d2ff118-0522-4507-a332-f9c84c93415d" rel="nofollow">Apply</a> |
 | **Kodiak** | [Director of Equity Administration](https://jobseveryhour.com/job/director-of-equity-administration-kodiak/) | Mountain View, CA | $210K - $255K | Dec 15 | <a href="https://job-boards.greenhouse.io/kodiak/jobs/4555602009" rel="nofollow">Apply</a> |
 | **Intermountain Health** | [Advanced Practice Provider Neonatology](https://jobseveryhour.com/job/advanced-practice-provider-neonatology-intermountain-health-6/) | Intermountain Health Utah Valley Hospital, Provo, UT | $68.42 - $87.42 an hour | Dec 16 | <a href="https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/Advanced-Practice-Provider-Neonatology_R189185" rel="nofollow">Apply</a> |
 | **Intermountain Health** | [Part Time Advanced Practice Provider Neonatology](https://jobseveryhour.com/job/part-time-advanced-practice-provider-neonatology-intermountain-health/) | Intermountain Health Utah Valley Hospital, Provo, UT | $68.42 - $87.42 an hour | Dec 16 | <a href="https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/Part-Time-Advanced-Practice-Provider-Neonatology_R189181" rel="nofollow">Apply</a> |
@@ -396,6 +391,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | **Datatonic** | [People Ops (HR) Coordinator](https://jobseveryhour.com/job/people-operations-coordinator-datatonic/) | Canada · Remote | CA$45K - CA$55K | Dec 29 | <a href="https://jobs.ashbyhq.com/datatonic/6869934f-b701-44d8-afef-eae16d38724d" rel="nofollow">Apply</a> |
+| **Primerica - Toronto, ON** | [Independent Sales Representative](https://jobseveryhour.com/job/independent-sales-representative-primerica-toronto-on/) | Toronto, ON, Canada | — | Dec 29 | <a href="https://primericatorontoon.applytojob.com/apply/0Wj5lWJUkL/Independent-Sales-Representative" rel="nofollow">Apply</a> |
+| **Wayve** | [Machine Learning Engineer](https://jobseveryhour.com/job/machine-learning-engineer-wayve/) | Vancouver, Canada | CA$255K - CA$320K | Nov 30 | <a href="https://jobs.ashbyhq.com/wayve/aa533a2a-5875-48cf-a44b-ed615b47dc69" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -550,7 +547,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Suntech Innovation** | [Senior Java Engineer (Node.js is a plus)](https://jobseveryhour.com/job/senior-java-engineer-node-js-is-a-plus-suntech-innovation/) | UAE, Dubai, United Arab Emirates | — | Dec 10 | <a href="https://suntechinnovation.bamboohr.com/careers/252" rel="nofollow">Apply</a> |
 | **Marriott Vacations Worldwide** | [Vacation Planner (Japanese Speaking)](https://jobseveryhour.com/job/vacation-planner-japanese-speaking-marriott-vacations-worldwide/) | Bangkok, Thailand · and 1 more | — | Dec 10 | <a href="https://mymvw.wd5.myworkdayjobs.com/MVW/job/Bangkok-Direct-Sales/Telemarketing--Vacation-Planner--Japanese-Speaking_JR96497" rel="nofollow">Apply</a> |
 | **CASETiFY** | [Senior PR & Communications Manager](https://jobseveryhour.com/job/senior-pr-communications-manager-casetify/) | Kwun Tong, Hong Kong | — | Dec 9 | <a href="https://job-boards.greenhouse.io/casetify/jobs/6284936004" rel="nofollow">Apply</a> |
-| **Agoda** | [Support Associate - Vietnamese Speaking (Based in Bangkok with relocation support)](https://jobseveryhour.com/job/support-associate-vietnamese-speaking-based-in-bangkok-with-agoda-2/) | Bangkok | — | Dec 9 | <a href="https://job-boards.greenhouse.io/agoda/jobs/8462070" rel="nofollow">Apply</a> |
 | **Suntech Innovation** | [Junior Java Engineer (Node.js is a plus)](https://jobseveryhour.com/job/junior-java-engineer-node-js-is-a-plus-suntech-innovation/) | UAE, Dubai, United Arab Emirates | — | Dec 9 | <a href="https://suntechinnovation.bamboohr.com/careers/251" rel="nofollow">Apply</a> |
 | **Temple University Japan** | [HR Immigration and Visa Specialist](https://jobseveryhour.com/job/hr-immigration-and-visa-specialist-temple-university-japan/) | Tokyo, Japan | — | Dec 7 | <a href="https://tuj.bamboohr.com/careers/152" rel="nofollow">Apply</a> |
 | **Cogent Labs** | [Cloud Security & Infrastructure Engineer](https://jobseveryhour.com/job/cloud-security-infrastructure-engineer-cogent-labs/) | Minato City, Tokyo, Japan | — | Dec 4 | <a href="https://cogentlabs.breezy.hr/p/5a5ecf200f1c-cloud-security-infrastructure-engineer" rel="nofollow">Apply</a> |
